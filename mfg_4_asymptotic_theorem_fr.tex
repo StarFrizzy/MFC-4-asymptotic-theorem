@@ -27,6 +27,8 @@ sur les formes de triangles}
 \newtheorem*{mfgdef}{Définition}
 \theoremstyle{remark}
 \newtheorem*{remarque}{Remarque}
+\theoremstyle{plain}
+\newtheorem*{lemme}{Lemme}
 
 \begin{document}
 
@@ -243,6 +245,42 @@ où $\rho_X$ est la rotation qui envoie $e$ sur $X-O$~; on suppose ces formes
 emboîtées en~$\lambda$.
 \end{mfgdef}
 
+\begin{lemme}
+Soit $K$ un convexe compact contenant un disque $c+rD$, où $D$ est le disque
+unité fermé et $r>0$, et soit $L$ un convexe compact tel que
+$d_H(K,L)\le\varepsilon<r$. Alors, avec $t=\varepsilon/r$,
+\[
+(1-t)^2\operatorname{Aire}(K)\le\operatorname{Aire}(L)\le(1+t)^2\operatorname{Aire}(K).
+\]
+En particulier, l'aire est continue pour la distance de Hausdorff en tout
+convexe compact d'intérieur non vide (voir aussi~\cite{schneider}).
+\end{lemme}
+
+\begin{proof}
+L'hypothèse signifie $L\subset K+\varepsilon D$ et $K\subset L+\varepsilon D$.
+
+Majoration. Soient $k\in K$ et $b\in D$. Comme $c+rb\in K$,
+\[
+k+\varepsilon b-c=(1+t)\Bigl(\tfrac{1}{1+t}(k-c)+\tfrac{t}{1+t}\,rb\Bigr),
+\]
+et la parenthèse est une combinaison convexe de deux points de $K-c$. Donc
+$L\subset K+\varepsilon D\subset c+(1+t)(K-c)$.
+
+Minoration. Soit $K_{-\varepsilon}=\{x\mid x+\varepsilon D\subset K\}$.
+D'abord, $c+(1-t)(K-c)\subset K_{-\varepsilon}$~: pour $k\in K$ et $b\in D$,
+$c+(1-t)(k-c)+\varepsilon b=(1-t)k+t(c+rb)\in K$. Ensuite,
+$K_{-\varepsilon}\subset L$~: si $x\in K_{-\varepsilon}\setminus L$, comme $L$
+est convexe compact, il existe un vecteur unitaire~$u$ tel que
+$\langle y,u\rangle<\langle x,u\rangle$ pour tout $y\in L$~; le point
+$z=x+\varepsilon u$ est dans~$K$, donc $z=y+w$ avec $y\in L$ et
+$\lvert w\rvert\le\varepsilon$, et
+$\langle z,u\rangle\le\langle y,u\rangle+\varepsilon<\langle x,u\rangle+\varepsilon
+=\langle z,u\rangle$, ce qui est absurde. Donc $c+(1-t)(K-c)\subset L$.
+
+Une homothétie de rapport~$s$ multiplie les aires par~$s^2$, d'où les deux
+inégalités.
+\end{proof}
+
 \begin{theorem}
 \begin{enumerate}
 \item Pour toute construction telle que, pour chaque sommet~$X$,
@@ -274,8 +312,7 @@ $\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$. Comme
 $K_A(\lambda)/\lambda$ est l'image de $K_A(\lambda)$ par l'homothétie de
 centre~$O$ et de rapport $1/\lambda$,
 $\operatorname{Aire}(K_A(\lambda))=\lambda^2\operatorname{Aire}(K_A(\lambda)/\lambda)$,
-et l'aire est continue pour la distance de Hausdorff sur les
-convexes~\cite{schneider}, donc
+et d'après le lemme, appliqué à $K=K_A^\infty$ et $L=K_A(\lambda)/\lambda$,
 $\operatorname{Aire}(K_A(\lambda)/\lambda)\to\operatorname{Aire}(K_A^\infty)>0$.
 Comme $K_A(1)$ ne dépend pas de~$\lambda$, la couronne vérifie
 $\mathcal{C}_A(\lambda)=\lambda^2\bigl(\operatorname{Aire}(K_A^\infty)+o(1)\bigr)$,
