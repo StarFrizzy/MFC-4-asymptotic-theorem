@@ -252,18 +252,21 @@ angles, donc la construction est compatible avec les similitudes.
 \label{fig:ellipses-compensation}
 \end{figure}
 
-\begin{qabox}{Pourquoi un triangle obtus dans la figure~?}
-Le rapport $b$ s'écarte de~$1$ selon le facteur
-$\lvert h\rvert=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,\lvert A-B\rvert$.
-Dans un triangle aigu, $A$ et $B$ sont dans $\left]0,\pi/2\right[$, donc
-$\lvert A-B\rvert<\pi/2$ et $\lvert h\rvert<\varepsilon\pi/2$~; dans un triangle
-obtus, $\lvert A-B\rvert$ peut approcher~$\pi$, et l'on a seulement
-$\lvert h\rvert<\varepsilon\pi$. Numériquement, sur une grille de pas $1^\circ$,
-le plus grand rapport parmi les triangles aigus vaut $b\approx1{,}20$, atteint
-quand $B$ est proche d'un angle droit, contre $b\approx1{,}32$ pour le
-triangle obtus de la figure. Le triangle obtus a été choisi pour que l'ellipse
-se distingue nettement d'un disque~; la construction est la même pour tous
-les triangles.
+\begin{qabox}{Quel est le lien entre $b$ et l'allongement des ellipses~?}
+Le rapport du demi-axe perpendiculaire à $(OA)$ au demi-axe porté par $(OA)$
+vaut~$b$~: l'ellipse est allongée perpendiculairement à $(OA)$ si $b>1$, selon
+$(OA)$ si $b<1$, et c'est un disque si $b=1$. Comme $1/b=1+h$, on a $b=1$ si
+et seulement si $h=0$, c'est-à-dire $A=B$ ou un angle droit en $A$ ou en~$C$~;
+sinon, $b>1$ si et seulement si $A<B$. L'allongement $\max(b,1/b)$ est
+contrôlé par~$\lvert h\rvert$~: dans un triangle aigu, $\lvert A-B\rvert<\pi/2$,
+donc $\lvert h\rvert<\varepsilon\pi/2$ et l'allongement est inférieur à
+$1/(1-\varepsilon\pi/2)\approx1{,}46$~; dans un triangle obtus, il ne reste que
+$\lvert h\rvert<\varepsilon\pi$, ce qui donne
+$1/(1-\varepsilon\pi)\approx2{,}69$. Numériquement, sur une grille de pas
+$1^\circ$, l'allongement maximal vaut environ $1{,}20$ pour les triangles aigus
+($B$ proche d'un angle droit) et environ $1{,}47$ pour les triangles obtus
+(triangles presque aplatis)~; c'est pourquoi la figure utilise un triangle
+obtus.
 \end{qabox}
 
 

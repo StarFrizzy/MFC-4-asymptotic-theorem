@@ -252,17 +252,20 @@ angles, so the construction is compatible with similarities.
 \label{fig:ellipses-compensation}
 \end{figure}
 
-\begin{qabox}{Why an obtuse triangle in the figure?}
-The ratio $b$ differs from~$1$ by the factor
-$\lvert h\rvert=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,\lvert A-B\rvert$.
-In an acute triangle, $A$ and $B$ lie in $\left]0,\pi/2\right[$, so
-$\lvert A-B\rvert<\pi/2$ and $\lvert h\rvert<\varepsilon\pi/2$; in an obtuse
-triangle, $\lvert A-B\rvert$ can approach~$\pi$, and only
-$\lvert h\rvert<\varepsilon\pi$ holds. Numerically, on a grid of step $1^\circ$,
-the largest ratio among acute triangles is $b\approx1.20$, reached when $B$ is
-close to a right angle, against $b\approx1.32$ for the obtuse triangle of the
-figure. The obtuse triangle was chosen so that the ellipse is visibly
-different from a disc; the construction is the same for all triangles.
+\begin{qabox}{How is $b$ related to the elongation of the ellipses?}
+The ratio of the semi-axis perpendicular to $(OA)$ to the semi-axis along
+$(OA)$ is~$b$: the ellipse is elongated perpendicularly to $(OA)$ if $b>1$,
+along $(OA)$ if $b<1$, and is a disc if $b=1$. Since $1/b=1+h$, $b=1$ if and
+only if $h=0$, that is $A=B$ or a right angle at $A$ or at~$C$; otherwise
+$b>1$ if and only if $A<B$. The elongation $\max(b,1/b)$ is controlled
+by~$\lvert h\rvert$: in an acute triangle, $\lvert A-B\rvert<\pi/2$, hence
+$\lvert h\rvert<\varepsilon\pi/2$ and the elongation is less than
+$1/(1-\varepsilon\pi/2)\approx1.46$; in an obtuse triangle, only
+$\lvert h\rvert<\varepsilon\pi$ remains, which gives
+$1/(1-\varepsilon\pi)\approx2.69$. Numerically, on a grid of step $1^\circ$, the
+largest elongation is about $1.20$ for acute triangles ($B$ close to a right
+angle) and about $1.47$ for obtuse triangles (nearly flat triangles); this is
+why the figure uses an obtuse triangle.
 \end{qabox}
 
 
