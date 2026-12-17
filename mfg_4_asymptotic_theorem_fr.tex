@@ -265,8 +265,20 @@ $\lvert h\rvert<\varepsilon\pi$, ce qui donne
 $1/(1-\varepsilon\pi)\approx2{,}69$. Numériquement, sur une grille de pas
 $1^\circ$, l'allongement maximal vaut environ $1{,}20$ pour les triangles aigus
 ($B$ proche d'un angle droit) et environ $1{,}47$ pour les triangles obtus
-(triangles presque aplatis)~; c'est pourquoi la figure utilise un triangle
-obtus.
+(triangles presque aplatis)~; c'est pourquoi la figure~\ref{fig:ellipses-compensation} utilise un
+triangle obtus. Pour le triangle aigu scalène $(2\pi/9,4\pi/9,\pi/3)$,
+$b\approx1{,}135$ (figure~\ref{fig:ellipses-compensation-acute}).
+
+\begin{center}
+\IfFileExists{figures/questions/fig_ellipses_compensation_acute.pdf}{%
+  \includegraphics[width=0.55\linewidth]{questions/fig_ellipses_compensation_acute.pdf}%
+}{%
+  \fbox{\parbox{0.55\linewidth}{\centering\small
+    Figure \texttt{fig\_ellipses\_compensation\_acute.pdf} non encore générée.}}%
+}
+\captionof{figure}{Même construction pour le triangle aigu scalène $(2\pi/9,4\pi/9,\pi/3)$, avec $b(A,B,C)\approx1{,}135$ et $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/questions/fig_ellipses_compensation_acute.ipynb}{open in Colab}.}
+\label{fig:ellipses-compensation-acute}
+\end{center}
 \end{qabox}
 
 
