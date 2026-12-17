@@ -515,24 +515,31 @@ onto this plane (Figure~\ref{fig:E-orbit}).
 \end{figure}
 
 
-Two choices of~$v$ illustrate the formula. With
+\begin{qabox}{How does the compensation phenomenon translate geometrically?}
+Since the area of the triangle $OCA$ is $\tfrac12\lvert\sin 2B\rvert$, (E) reads
+$\sum\operatorname{Area}(OCA)\,u(A,B,C)=0$, the sum being taken over the three
+circular permutations: at each vertex, the deviation $u=\pi/a-\rho$ of the limit
+area from the constant case is weighted by the area of the triangle formed
+by~$O$ and the side on which the radial area of that vertex is built. A
+compensation means that a limit shape smaller than $\pi/\rho$ at one vertex
+($u>0$) is balanced by larger ones at the others ($u<0$), in proportion to these
+areas. Two choices of~$v$ illustrate the formula. With
 $v=\varepsilon\,\lvert\sin 2x\,\sin 2z\rvert\,(x-y)$, $v$ already satisfies~(E), the
 fraction vanishes and $f=v$: this is the solution of Subsection~2.4
 (Figure~\ref{fig:E-compensation}). It vanishes on the lines $x=y$, $x=\pi/2$ and
 $z=\pi/2$, but not on the line $y=\pi/2$, and takes its largest values near very
 obtuse triangles.
 
-\begin{figure}[H]
-\centering
+\begin{center}
 \IfFileExists{figures/fig_E_compensation.pdf}{%
-  \includegraphics[width=0.55\textwidth]{fig_E_compensation.pdf}%
+  \includegraphics[width=0.55\linewidth]{fig_E_compensation.pdf}%
 }{%
-  \fbox{\parbox{0.55\textwidth}{\centering\small
+  \fbox{\parbox{0.55\linewidth}{\centering\small
     Figure \texttt{fig\_E\_compensation.pdf} not yet generated.}}%
 }
-\caption{The solution $f=\varepsilon\,|\sin 2x\sin 2z|\,(x-y)$, $\varepsilon=0.2$, as a function of $(x,y)$ with $z=\pi-x-y$; zero level in black, right triangles dashed, equilateral triangle marked. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_compensation.ipynb}{open in Colab}.}
+\captionof{figure}{The solution $f=\varepsilon\,|\sin 2x\sin 2z|\,(x-y)$, $\varepsilon=0.2$, as a function of $(x,y)$ with $z=\pi-x-y$; zero level in black, right triangles dashed, equilateral triangle marked. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_compensation.ipynb}{open in Colab}.}
 \label{fig:E-compensation}
-\end{figure}
+\end{center}
 
 
 With $v(x,y,z)=x$, the projection gives
@@ -546,17 +553,17 @@ becomes small and $f$ varies sharply. A generic~$v$ thus gives a solution much
 less regular than the one of Subsection~2.4, which is a particularly simple
 choice since $v$ already satisfied~(E).
 
-\begin{figure}[H]
-\centering
+\begin{center}
 \IfFileExists{figures/fig_E_projection.pdf}{%
-  \includegraphics[width=0.95\textwidth]{fig_E_projection.pdf}%
+  \includegraphics[width=0.95\linewidth]{fig_E_projection.pdf}%
 }{%
-  \fbox{\parbox{0.95\textwidth}{\centering\small
+  \fbox{\parbox{0.95\linewidth}{\centering\small
     Figure \texttt{fig\_E\_projection.pdf} not yet generated.}}%
 }
-\caption{Left: $v(x,y,z)=x$. Right: the solution $f$ of (E) obtained from $v$ by projection; zero level in black, right triangles dashed, equilateral triangle marked. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_projection.ipynb}{open in Colab}.}
+\captionof{figure}{Left: $v(x,y,z)=x$. Right: the solution $f$ of (E) obtained from $v$ by projection; zero level in black, right triangles dashed, equilateral triangle marked. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_projection.ipynb}{open in Colab}.}
 \label{fig:E-projection}
-\end{figure}
+\end{center}
+\end{qabox}
 
 
 \begin{remark}

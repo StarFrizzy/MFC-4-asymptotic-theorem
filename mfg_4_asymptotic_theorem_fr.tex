@@ -524,24 +524,31 @@ $\bigl(v(t),v(\sigma t),v(\sigma^2 t)\bigr)$ sur ce plan
 \end{figure}
 
 
-Deux choix de~$v$ illustrent la formule. Avec
+\begin{qabox}{Comment le phénomène de compensation se traduit-il géométriquement~?}
+Comme l'aire du triangle $OCA$ vaut $\tfrac12\lvert\sin 2B\rvert$, (E) s'écrit
+$\sum\operatorname{Aire}(OCA)\,u(A,B,C)=0$, la somme portant sur les trois
+permutations circulaires~: en chaque sommet, l'écart $u=\pi/a-\rho$ de l'aire
+limite au cas constant est pondéré par l'aire du triangle formé par~$O$ et le
+côté sur lequel est construite l'aire radiale de ce sommet. Une compensation
+signifie qu'une forme limite plus petite que $\pi/\rho$ en un sommet ($u>0$) est
+équilibrée par des formes plus grandes aux autres ($u<0$), en proportion de ces
+aires. Deux choix de~$v$ illustrent la formule. Avec
 $v=\varepsilon\,\lvert\sin 2x\,\sin 2z\rvert\,(x-y)$, $v$ vérifie déjà~(E), la
 fraction est nulle et $f=v$~: c'est la solution de la sous-section~2.4
 (figure~\ref{fig:E-compensation}). Elle s'annule sur les droites $x=y$,
 $x=\pi/2$ et $z=\pi/2$, mais pas sur la droite $y=\pi/2$, et prend ses plus
 grandes valeurs près des triangles très obtus.
 
-\begin{figure}[H]
-\centering
+\begin{center}
 \IfFileExists{figures/fig_E_compensation.pdf}{%
-  \includegraphics[width=0.55\textwidth]{fig_E_compensation.pdf}%
+  \includegraphics[width=0.55\linewidth]{fig_E_compensation.pdf}%
 }{%
-  \fbox{\parbox{0.55\textwidth}{\centering\small
+  \fbox{\parbox{0.55\linewidth}{\centering\small
     Figure \texttt{fig\_E\_compensation.pdf} non encore générée.}}%
 }
-\caption{La solution $f=\varepsilon\,|\sin 2x\sin 2z|\,(x-y)$, $\varepsilon=0{,}2$, en fonction de $(x,y)$ avec $z=\pi-x-y$~; niveau zéro en noir, triangles rectangles en pointillés, triangle équilatéral marqué. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_compensation.ipynb}{open in Colab}.}
+\captionof{figure}{La solution $f=\varepsilon\,|\sin 2x\sin 2z|\,(x-y)$, $\varepsilon=0{,}2$, en fonction de $(x,y)$ avec $z=\pi-x-y$~; niveau zéro en noir, triangles rectangles en pointillés, triangle équilatéral marqué. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_compensation.ipynb}{open in Colab}.}
 \label{fig:E-compensation}
-\end{figure}
+\end{center}
 
 
 Avec $v(x,y,z)=x$, la projection donne
@@ -555,17 +562,17 @@ dénominateur devient petit et $f$ varie brutalement. Un $v$ quelconque donne do
 une solution bien moins régulière que celle de la sous-section~2.4, qui est un
 choix particulièrement simple puisque $v$ y vérifiait déjà~(E).
 
-\begin{figure}[H]
-\centering
+\begin{center}
 \IfFileExists{figures/fig_E_projection.pdf}{%
-  \includegraphics[width=0.95\textwidth]{fig_E_projection.pdf}%
+  \includegraphics[width=0.95\linewidth]{fig_E_projection.pdf}%
 }{%
-  \fbox{\parbox{0.95\textwidth}{\centering\small
+  \fbox{\parbox{0.95\linewidth}{\centering\small
     Figure \texttt{fig\_E\_projection.pdf} non encore générée.}}%
 }
-\caption{À gauche~: $v(x,y,z)=x$. À droite~: la solution $f$ de (E) obtenue à partir de $v$ par projection~; niveau zéro en noir, triangles rectangles en pointillés, triangle équilatéral marqué. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_projection.ipynb}{open in Colab}.}
+\captionof{figure}{À gauche~: $v(x,y,z)=x$. À droite~: la solution $f$ de (E) obtenue à partir de $v$ par projection~; niveau zéro en noir, triangles rectangles en pointillés, triangle équilatéral marqué. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_projection.ipynb}{open in Colab}.}
 \label{fig:E-projection}
-\end{figure}
+\end{center}
+\end{qabox}
 
 
 \begin{remarque}
