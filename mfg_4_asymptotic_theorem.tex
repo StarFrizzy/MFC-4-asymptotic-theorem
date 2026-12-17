@@ -221,10 +221,9 @@ nested for every triangle.
 with a vertex at~$A$, of area~$2$ whatever the triangle; the limit is
 $\pi/2$ times that of the circular construction.
 
-\textbf{Conclusion of the examples.} Neither the smoothness of the boundary
-(Subsection~2.2) nor the shape not being a disc (Subsection~2.3) decides: what
-matters is whether the limit shape depends on the triangle otherwise than
-through the direction of $(OA)$.
+\textbf{Conclusion of the examples.} The limit may or may not be proportional
+to that of the circular construction. By the theorem of Section~3, only the
+areas of the limit shapes matter, through equation~(E).
 \end{indraft}
 
 \section{The asymptotic theorem}
@@ -278,27 +277,50 @@ A homothety of ratio~$s$ multiplies areas by~$s^2$, which gives both
 inequalities.
 \end{proof}
 
+For a construction and a triangle $T$, we consider the following conditions.
+\begin{itemize}
+\item[(H)] For each vertex~$X$, $K_X(\lambda)/\lambda$ converges in Hausdorff
+distance, as $\lambda\to+\infty$, to a compact convex set~$K_X^\infty$ with
+non-empty interior.
+\item[(P)] There exists a constant $\rho>0$, the same for all triangles, such
+that $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ as
+$\lambda\to+\infty$.
+\item[(E)] With $a(A,B,C)=\operatorname{Area}(K_A^\infty)$ and $u=\pi/a-\rho$,
+for every triangle,
+\[
+\lvert\sin 2B\rvert\,u(A,B,C)+\lvert\sin 2C\rvert\,u(B,C,A)
++\lvert\sin 2A\rvert\,u(C,A,B)=0 .
+\]
+\end{itemize}
+By compatibility with circular permutations, the limit area at~$B$ is
+$a(B,C,A)$ and the limit area at~$C$ is $a(C,A,B)$; (H) and (E) are
+understood for every triangle.
+
 \begin{theorem}
 \begin{enumerate}
-\item For every construction such that, for each vertex~$X$,
-$K_X(\lambda)/\lambda$ converges in Hausdorff distance to a convex
-set~$K_X^\infty$ with non-empty interior,
+\item \emph{Limit.} For every construction satisfying~(H) and every
+triangle~$T$,
 \[
 \lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
-=\frac{\lvert\sin 2B\rvert}{2\operatorname{Area}(K_A^\infty)}
-+\frac{\lvert\sin 2C\rvert}{2\operatorname{Area}(K_B^\infty)}
-+\frac{\lvert\sin 2A\rvert}{2\operatorname{Area}(K_C^\infty)} .
+=\frac{\lvert\sin 2B\rvert}{2a(A,B,C)}+\frac{\lvert\sin 2C\rvert}{2a(B,C,A)}
++\frac{\lvert\sin 2A\rvert}{2a(C,A,B)} .
 \]
-\item For every construction by a convex set $K_0$ oriented by $(OX)$, the
-hypothesis of~(1) holds, with $K_X^\infty=\rho_X(K_0)$, and for every
-triangle~$T$
+\item \emph{Characterization.} For a construction satisfying~(H), condition~(P)
+holds with the constant~$\rho$ if and only if~(E) holds with this constant.
+\item \emph{Solutions of~(E).} The functions $a>0$ satisfying~(E) are exactly
+the functions $a=\pi/(\rho+u)$ with $\rho+u>0$, where
 \[
-\lim_{\lambda\to+\infty}\frac{\mathcal{F}(T,\lambda)}{\mathcal{S}(T,\lambda)}
-=\frac{\pi}{\operatorname{Area}(K_0)} .
+u(A,B,C)=v(A,B,C)-\lvert\sin 2B\rvert\,
+\frac{\lvert\sin 2B\rvert\,v(A,B,C)+\lvert\sin 2C\rvert\,v(B,C,A)
++\lvert\sin 2A\rvert\,v(C,A,B)}{\sin^2 2A+\sin^2 2B+\sin^2 2C}
 \]
-\item There exist constructions, with angular or with smooth boundary, for
-which $\mathcal{F}/\mathcal{S}$ has a limit that depends on the triangle: those
-of Subsections~2.1 and~2.2.
+and $v$ is an arbitrary function of the angles. Each of these functions~$a$ is
+the limit area of at least one construction.
+\item \emph{Constant area.} Every construction by a convex set~$K_0$ oriented by
+$(OX)$ satisfies~(H) with $a\equiv\operatorname{Area}(K_0)$, and satisfies~(P)
+with $\rho=\pi/\operatorname{Area}(K_0)$.
+\item \emph{(P) does not always hold.} The constructions of Subsections~2.1
+and~2.2 satisfy~(H) but not~(P).
 \end{enumerate}
 \end{theorem}
 
@@ -309,39 +331,78 @@ Since $K_A(\lambda)/\lambda$ is the image of $K_A(\lambda)$ by the homothety of
 centre~$O$ and ratio $1/\lambda$,
 $\operatorname{Area}(K_A(\lambda))=\lambda^2\operatorname{Area}(K_A(\lambda)/\lambda)$,
 and by the lemma, applied to $K=K_A^\infty$ and $L=K_A(\lambda)/\lambda$,
-$\operatorname{Area}(K_A(\lambda)/\lambda)\to\operatorname{Area}(K_A^\infty)>0$;
+$\operatorname{Area}(K_A(\lambda)/\lambda)\to a(A,B,C)>0$;
 this limit also follows from the continuity of area with respect to the
 Hausdorff distance on compact convex sets (see~\cite{schneider}).
 Since $K_A(1)$ does not depend on~$\lambda$, the crown satisfies
-$\mathcal{C}_A(\lambda)=\lambda^2\bigl(\operatorname{Area}(K_A^\infty)+o(1)\bigr)$,
-hence
+$\mathcal{C}_A(\lambda)=\lambda^2\bigl(a(A,B,C)+o(1)\bigr)$, hence
 \[
 \lambda\,\frac{\mathcal{A}_A(\lambda)}{\mathcal{C}_A(\lambda)}
-=\frac{\lambda(\lambda-1)\lvert\sin 2B\rvert}{2\lambda^2\bigl(\operatorname{Area}(K_A^\infty)+o(1)\bigr)}
-\longrightarrow\frac{\lvert\sin 2B\rvert}{2\operatorname{Area}(K_A^\infty)} .
+=\frac{\lambda(\lambda-1)\lvert\sin 2B\rvert}{2\lambda^2\bigl(a(A,B,C)+o(1)\bigr)}
+\longrightarrow\frac{\lvert\sin 2B\rvert}{2a(A,B,C)} .
 \]
 
-(2) The gauge~$g$ is continuous and positively homogeneous of degree~$1$. Since
+(2) By Document~2, $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}
+\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$; this
+limit is positive, since the three sines cannot vanish together for a
+triangle. Hence $\mathcal{F}/\mathcal{S}=\lambda\mathcal{F}/\lambda\mathcal{S}$
+tends to $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$, and (P) holds with
+the constant~$\rho$ if and only if, for every triangle,
+$\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. By~(1), this reads
+\[
+\frac{\lvert\sin 2B\rvert}{a(A,B,C)}+\frac{\lvert\sin 2C\rvert}{a(B,C,A)}
++\frac{\lvert\sin 2A\rvert}{a(C,A,B)}
+=\frac{\rho}{\pi}\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr),
+\]
+which is~(E) after substituting $1/a=(\rho+u)/\pi$.
+
+(3) Let $N$ be the numerator and $\Sigma=\sin^2 2A+\sin^2 2B+\sin^2 2C$ the
+denominator of the fraction, and $Q=N/\Sigma$; $\Sigma$ does not vanish for a
+triangle. $N$ and $\Sigma$ are invariant under circular permutation, hence so
+is~$Q$, and $u(B,C,A)=v(B,C,A)-\lvert\sin 2C\rvert\,Q$,
+$u(C,A,B)=v(C,A,B)-\lvert\sin 2A\rvert\,Q$. The left-hand side of~(E) is then
+$N-\Sigma Q=0$: every such~$u$ is a solution. Conversely, if $u$
+satisfies~(E), taking $v=u$ gives $N=0$, hence $Q=0$, and the formula returns
+$u$: every solution is obtained. Finally, $u=\pi/a-\rho$ is equivalent to
+$a=\pi/(\rho+u)$, and $a>0$ to $\rho+u>0$.
+
+Realization. Let $a>0$ be a solution and $b=a/\pi$. Let $K_A(\lambda)$ be the
+ellipse of centre~$A_0$, the midpoint of $[BC]$, with an axis along $(OA)$,
+semi-axes in ratio $b(A,B,C)$ (the second one perpendicular to $(OA)$), whose
+boundary passes through~$A'$; $K_B$ and $K_C$ are defined in the same way with
+$b(B,C,A)$ and $b(C,A,B)$. These ellipses are symmetric with respect to
+$(OA)$ and $b$ depends only on the angles, so the construction is compatible
+with similarities, reflections included. With $e_1=A-O$, $e_2$ the
+perpendicular unit vector and $c_i=\langle O-A_0,e_i\rangle$, the semi-axis
+along $(OA)$ is $r(\lambda)$ with
+$r(\lambda)^2=(\lambda+c_1)^2+c_2^2/b^2$. Since $\langle A,B\rangle=\cos 2C$ and
+$\langle A,C\rangle=\cos 2B$,
+$c_1+1=\langle A-A_0,A\rangle=1-\tfrac12(\cos 2B+\cos 2C)>0$, so $r$ is
+increasing and the ellipses are nested. Finally $r(\lambda)/\lambda\to1$ and,
+as in~(4) below, $K_A(\lambda)/\lambda$ converges to the ellipse of centre~$O$
+with semi-axes $1$ along $(OA)$ and $b$, whose area is $\pi b=a$.
+
+(4) The gauge~$g$ is continuous and positively homogeneous of degree~$1$. Since
 $(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
 \[
 \frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
 \longrightarrow g(e)=1 .
 \]
 Then $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, and
-for a compact set~$K$, a vector~$a$ and $t>0$, the Hausdorff distance between
-$a+tK$ and $K$ is at most $\lvert a\rvert+\lvert t-1\rvert\max_{z\in K}\lvert z\rvert$;
-hence $K_X(\lambda)/\lambda\to\rho_X(K_0)$. A rotation preserves areas, so
-$\operatorname{Area}(K_X^\infty)=\operatorname{Area}(K_0)$ for the three
-vertices, and by~(1)
-\[
-\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
-=\frac{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}{2\operatorname{Area}(K_0)} .
-\]
-Since $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}\bigl(\lvert\sin 2A\rvert
-+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$ (Document~2), the ratio tends to
-$\pi/\operatorname{Area}(K_0)$.
+for a compact set~$K$, a vector~$w$ and $s>0$, the Hausdorff distance between
+$w+sK$ and $K$ is at most $\lvert w\rvert+\lvert s-1\rvert\max_{z\in K}\lvert z\rvert$;
+hence $K_X(\lambda)/\lambda\to\rho_X(K_0)$, which is~(H), with
+$a\equiv\operatorname{Area}(K_0)$ since a rotation preserves areas. The
+corresponding $u$ is the constant $\pi/\operatorname{Area}(K_0)-\rho$; for a
+constant~$u$, the left-hand side of~(E) is
+$u\,(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert)$, which
+vanishes if and only if $u=0$, that is $\rho=\pi/\operatorname{Area}(K_0)$. We
+conclude by~(2).
 
-(3) See Subsections~2.1 and~2.2.
+(5) Both constructions satisfy~(H) (Subsections~2.1 and~2.2). For each of
+them, the ratio $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$, computed
+exactly on the full sum, takes different values for the equilateral triangle
+and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
 \end{proof}
 
 \begin{remark}

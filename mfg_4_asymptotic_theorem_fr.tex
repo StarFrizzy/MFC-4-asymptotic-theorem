@@ -221,10 +221,9 @@ emboîtés pour tout triangle.
 ayant un sommet en~$A$, d'aire~$2$ quel que soit le triangle~; la limite vaut
 $\pi/2$ fois celle de la construction circulaire.
 
-\textbf{Conclusion des exemples.} Ni la régularité du bord
-(sous-section~2.2), ni le fait que la forme ne soit pas un disque
-(sous-section~2.3) ne décident~: ce qui compte, c'est que la forme limite
-dépende du triangle autrement que par la direction de $(OA)$.
+\textbf{Conclusion des exemples.} La limite peut être proportionnelle ou non
+à celle de la construction circulaire. D'après le théorème de la section~3,
+seules comptent les aires des formes limites, à travers l'équation~(E).
 \end{indraft}
 
 \section{Le théorème asymptotique}
@@ -279,27 +278,52 @@ Une homothétie de rapport~$s$ multiplie les aires par~$s^2$, d'où les deux
 inégalités.
 \end{proof}
 
+Pour une construction et un triangle $T$, on considère les conditions
+suivantes.
+\begin{itemize}
+\item[(H)] Pour chaque sommet~$X$, $K_X(\lambda)/\lambda$ converge au sens de
+la distance de Hausdorff, quand $\lambda\to+\infty$, vers un convexe
+compact~$K_X^\infty$ d'intérieur non vide.
+\item[(P)] Il existe une constante $\rho>0$, la même pour tous les triangles,
+telle que $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ quand
+$\lambda\to+\infty$.
+\item[(E)] Avec $a(A,B,C)=\operatorname{Aire}(K_A^\infty)$ et $u=\pi/a-\rho$,
+pour tout triangle,
+\[
+\lvert\sin 2B\rvert\,u(A,B,C)+\lvert\sin 2C\rvert\,u(B,C,A)
++\lvert\sin 2A\rvert\,u(C,A,B)=0 .
+\]
+\end{itemize}
+Par compatibilité avec les permutations circulaires, l'aire limite en~$B$ est
+$a(B,C,A)$ et l'aire limite en~$C$ est $a(C,A,B)$~; (H) et (E) s'entendent
+pour tout triangle.
+
 \begin{theorem}
 \begin{enumerate}
-\item Pour toute construction telle que, pour chaque sommet~$X$,
-$K_X(\lambda)/\lambda$ converge au sens de la distance de Hausdorff vers un
-convexe~$K_X^\infty$ d'intérieur non vide,
+\item \emph{Limite.} Pour toute construction vérifiant~(H) et tout
+triangle~$T$,
 \[
 \lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
-=\frac{\lvert\sin 2B\rvert}{2\operatorname{Aire}(K_A^\infty)}
-+\frac{\lvert\sin 2C\rvert}{2\operatorname{Aire}(K_B^\infty)}
-+\frac{\lvert\sin 2A\rvert}{2\operatorname{Aire}(K_C^\infty)} .
+=\frac{\lvert\sin 2B\rvert}{2a(A,B,C)}+\frac{\lvert\sin 2C\rvert}{2a(B,C,A)}
++\frac{\lvert\sin 2A\rvert}{2a(C,A,B)} .
 \]
-\item Pour toute construction par un convexe $K_0$ orientée par $(OX)$,
-l'hypothèse de~(1) est satisfaite, avec $K_X^\infty=\rho_X(K_0)$, et pour tout
-triangle~$T$
+\item \emph{Caractérisation.} Pour une construction vérifiant~(H), la
+condition~(P) est satisfaite avec la constante~$\rho$ si et seulement si~(E)
+l'est avec cette constante.
+\item \emph{Solutions de~(E).} Les fonctions $a>0$ vérifiant~(E) sont
+exactement les fonctions $a=\pi/(\rho+u)$ telles que $\rho+u>0$, où
 \[
-\lim_{\lambda\to+\infty}\frac{\mathcal{F}(T,\lambda)}{\mathcal{S}(T,\lambda)}
-=\frac{\pi}{\operatorname{Aire}(K_0)} .
+u(A,B,C)=v(A,B,C)-\lvert\sin 2B\rvert\,
+\frac{\lvert\sin 2B\rvert\,v(A,B,C)+\lvert\sin 2C\rvert\,v(B,C,A)
++\lvert\sin 2A\rvert\,v(C,A,B)}{\sin^2 2A+\sin^2 2B+\sin^2 2C}
 \]
-\item Il existe des constructions, à bord anguleux ou à bord lisse, pour
-lesquelles $\mathcal{F}/\mathcal{S}$ a une limite qui dépend du triangle~:
-celles des sous-sections~2.1 et~2.2.
+et $v$ est une fonction quelconque des angles. Chacune de ces fonctions~$a$
+est l'aire limite d'au moins une construction.
+\item \emph{Aire constante.} Toute construction par un convexe~$K_0$ orientée
+par $(OX)$ vérifie~(H) avec $a\equiv\operatorname{Aire}(K_0)$, et vérifie~(P)
+avec $\rho=\pi/\operatorname{Aire}(K_0)$.
+\item \emph{(P) n'est pas toujours vérifiée.} Les constructions des
+sous-sections~2.1 et~2.2 vérifient~(H) mais pas~(P).
 \end{enumerate}
 \end{theorem}
 
@@ -311,39 +335,80 @@ $K_A(\lambda)/\lambda$ est l'image de $K_A(\lambda)$ par l'homothétie de
 centre~$O$ et de rapport $1/\lambda$,
 $\operatorname{Aire}(K_A(\lambda))=\lambda^2\operatorname{Aire}(K_A(\lambda)/\lambda)$,
 et d'après le lemme, appliqué à $K=K_A^\infty$ et $L=K_A(\lambda)/\lambda$,
-$\operatorname{Aire}(K_A(\lambda)/\lambda)\to\operatorname{Aire}(K_A^\infty)>0$~;
+$\operatorname{Aire}(K_A(\lambda)/\lambda)\to a(A,B,C)>0$~;
 cette limite découle aussi de la continuité de l'aire pour la distance de
 Hausdorff sur les convexes compacts (voir~\cite{schneider}).
 Comme $K_A(1)$ ne dépend pas de~$\lambda$, la couronne vérifie
-$\mathcal{C}_A(\lambda)=\lambda^2\bigl(\operatorname{Aire}(K_A^\infty)+o(1)\bigr)$,
-d'où
+$\mathcal{C}_A(\lambda)=\lambda^2\bigl(a(A,B,C)+o(1)\bigr)$, d'où
 \[
 \lambda\,\frac{\mathcal{A}_A(\lambda)}{\mathcal{C}_A(\lambda)}
-=\frac{\lambda(\lambda-1)\lvert\sin 2B\rvert}{2\lambda^2\bigl(\operatorname{Aire}(K_A^\infty)+o(1)\bigr)}
-\longrightarrow\frac{\lvert\sin 2B\rvert}{2\operatorname{Aire}(K_A^\infty)} .
+=\frac{\lambda(\lambda-1)\lvert\sin 2B\rvert}{2\lambda^2\bigl(a(A,B,C)+o(1)\bigr)}
+\longrightarrow\frac{\lvert\sin 2B\rvert}{2a(A,B,C)} .
 \]
 
-(2) La jauge~$g$ est continue et positivement homogène de degré~$1$. Comme
+(2) D'après le document~2, $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}
+\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$~;
+cette limite est strictement positive, car les trois sinus ne peuvent pas
+s'annuler ensemble pour un triangle. Donc
+$\mathcal{F}/\mathcal{S}=\lambda\mathcal{F}/\lambda\mathcal{S}$ tend vers
+$\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$, et (P) est satisfaite avec la
+constante~$\rho$ si et seulement si, pour tout triangle,
+$\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. D'après~(1), cela s'écrit
+\[
+\frac{\lvert\sin 2B\rvert}{a(A,B,C)}+\frac{\lvert\sin 2C\rvert}{a(B,C,A)}
++\frac{\lvert\sin 2A\rvert}{a(C,A,B)}
+=\frac{\rho}{\pi}\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr),
+\]
+c'est-à-dire~(E) après substitution de $1/a=(\rho+u)/\pi$.
+
+(3) Soient $N$ le numérateur et $\Sigma=\sin^2 2A+\sin^2 2B+\sin^2 2C$ le
+dénominateur de la fraction, et $Q=N/\Sigma$~; $\Sigma$ ne s'annule pas pour
+un triangle. $N$ et $\Sigma$ sont invariants par permutation circulaire, donc
+$Q$ aussi, et $u(B,C,A)=v(B,C,A)-\lvert\sin 2C\rvert\,Q$,
+$u(C,A,B)=v(C,A,B)-\lvert\sin 2A\rvert\,Q$. Le membre de gauche de~(E) vaut
+alors $N-\Sigma Q=0$~: tout tel~$u$ est solution. Réciproquement, si $u$
+vérifie~(E), le choix $v=u$ donne $N=0$, donc $Q=0$, et la formule redonne
+$u$~: on obtient toutes les solutions. Enfin, $u=\pi/a-\rho$ équivaut à
+$a=\pi/(\rho+u)$, et $a>0$ à $\rho+u>0$.
+
+Réalisation. Soient $a>0$ une solution et $b=a/\pi$. Soit $K_A(\lambda)$
+l'ellipse de centre~$A_0$, milieu de $[BC]$, d'axe porté par $(OA)$, de
+demi-axes dans le rapport $b(A,B,C)$ (le second perpendiculaire à $(OA)$),
+dont le bord passe par~$A'$~; $K_B$ et $K_C$ sont définis de même avec
+$b(B,C,A)$ et $b(C,A,B)$. Ces ellipses sont symétriques par rapport à $(OA)$
+et $b$ ne dépend que des angles, donc la construction est compatible avec les
+similitudes, réflexions comprises. Avec $e_1=A-O$, $e_2$ le vecteur unitaire
+perpendiculaire et $c_i=\langle O-A_0,e_i\rangle$, le demi-axe porté par
+$(OA)$ vaut $r(\lambda)$ avec $r(\lambda)^2=(\lambda+c_1)^2+c_2^2/b^2$. Comme
+$\langle A,B\rangle=\cos 2C$ et $\langle A,C\rangle=\cos 2B$,
+$c_1+1=\langle A-A_0,A\rangle=1-\tfrac12(\cos 2B+\cos 2C)>0$, donc $r$ est
+croissant et les ellipses sont emboîtées. Enfin $r(\lambda)/\lambda\to1$ et,
+comme en~(4) ci-dessous, $K_A(\lambda)/\lambda$ converge vers l'ellipse de
+centre~$O$ de demi-axes $1$ selon $(OA)$ et $b$, d'aire $\pi b=a$.
+
+(4) La jauge~$g$ est continue et positivement homogène de degré~$1$. Comme
 $(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
 \[
 \frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
 \longrightarrow g(e)=1 .
 \]
 Alors $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, et,
-pour un compact~$K$, un vecteur~$a$ et $t>0$, la distance de Hausdorff entre
-$a+tK$ et $K$ est au plus $\lvert a\rvert+\lvert t-1\rvert\max_{z\in K}\lvert z\rvert$~;
-donc $K_X(\lambda)/\lambda\to\rho_X(K_0)$. Une rotation conserve les aires,
-donc $\operatorname{Aire}(K_X^\infty)=\operatorname{Aire}(K_0)$ pour les trois
-sommets, et d'après~(1)
-\[
-\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
-=\frac{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}{2\operatorname{Aire}(K_0)} .
-\]
-Comme $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}\bigl(\lvert\sin 2A\rvert
-+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$ (document~2), le rapport tend
-vers $\pi/\operatorname{Aire}(K_0)$.
+pour un compact~$K$, un vecteur~$w$ et $s>0$, la distance de Hausdorff entre
+$w+sK$ et $K$ est au plus $\lvert w\rvert+\lvert s-1\rvert\max_{z\in K}\lvert z\rvert$~;
+donc $K_X(\lambda)/\lambda\to\rho_X(K_0)$, ce qui est~(H), avec
+$a\equiv\operatorname{Aire}(K_0)$ puisqu'une rotation conserve les aires. La
+fonction $u$ correspondante est la constante
+$\pi/\operatorname{Aire}(K_0)-\rho$~; pour une constante~$u$, le membre de
+gauche de~(E) vaut
+$u\,(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert)$, qui
+s'annule si et seulement si $u=0$, c'est-à-dire
+$\rho=\pi/\operatorname{Aire}(K_0)$. On conclut par~(2).
 
-(3) Voir les sous-sections~2.1 et~2.2.
+(5) Les deux constructions vérifient~(H) (sous-sections~2.1 et~2.2). Pour
+chacune, le rapport $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$, calculé
+exactement sur la somme complète, prend des valeurs différentes pour le
+triangle équilatéral et pour le triangle $(5\pi/12,\pi/3,\pi/4)$~; il n'est
+donc pas constant.
 \end{proof}
 
 \begin{remarque}
