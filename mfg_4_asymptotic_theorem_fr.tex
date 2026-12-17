@@ -19,6 +19,13 @@ sur les formes de triangles}
 % First-level sections start on a new page (this document only)
 \AddToHook{cmd/section/before}{\clearpage}
 
+\theoremstyle{plain}
+\newtheorem*{theorem}{Théorème}
+\theoremstyle{definition}
+\newtheorem*{mfgdef}{Définition}
+\theoremstyle{remark}
+\newtheorem*{remarque}{Remarque}
+
 \begin{document}
 
 \maketitle
@@ -42,85 +49,279 @@ question reste ouverte.
 
 \clearpage
 
-\section{Comportement asymptotique d'une construction}
-
-\subsection{La fonctionnelle limite}
+\section{Rappel}
 
 \begin{inprogress}
-À rédiger.
+La construction circulaire (document~2) et la construction elliptique
+(document~3) se comportent de la même façon quand $\lambda\to+\infty$~: leurs
+fonctionnelles décroissent comme $1/\lambda$, et $\lambda\,\mathcal{F}(T,\lambda)$
+a la même limite pour les deux, à savoir
+$\frac{1}{2\pi}\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$,
+la limite de $\lambda\,\mathcal{S}(T,\lambda)$. Cela pose la question de
+caractériser les constructions dont la fonctionnelle est, quand
+$\lambda\to+\infty$, proportionnelle à celle de la construction circulaire, et
+celles dont la fonctionnelle ne l'est pas.
 \end{inprogress}
 
-\subsection{Les constructions circulaire et elliptique}
+\section{Exemples}
 
 \begin{inprogress}
-À rédiger.
-\end{inprogress}
-
-\subsection{Un contre-exemple~: la construction par carrés}
-
-\begin{inprogress}
-À rédiger.
-\end{inprogress}
-
-
-\section{Vers une caractérisation}
-
-\subsection{Constructions de même limite que la construction circulaire}
-
-\begin{inprogress}
-À rédiger. Éléments établis à ce stade~:
+Dans toute cette section, on prend $O$ comme origine, de sorte que
+$\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$~; $A_0$ est le milieu
+de~$[BC]$, $u$ un vecteur unitaire de $(BC)$ et $v$ le vecteur unitaire
+perpendiculaire à $(BC)$ dirigé vers~$A$. Dans le repère $(A_0;u,v)$~:
 \begin{itemize}
-\item Toute construction par disques (disque de centre $f(B,C,O)$ dont le
-bord passe par $A'$, quelle que soit la règle~$f$) a exactement la limite de
-la construction circulaire~: le rayon $r(\lambda)=|A'-A_0|$ vérifie
-$r(\lambda)/\lambda\to OA=1$.
-\item Constructions par une forme fixe orientée par $(OA)$~: si $K_A(\lambda)$
-est l'image, centrée en $A_0$, d'un convexe fixe $K_0$ à centre de symétrie,
-tourné pour qu'une direction de référence de $K_0$ soit celle de $(OA)$, et
-mis à l'échelle pour que son bord passe par $A'$, alors $K_A(\lambda)/\lambda$
-converge vers une copie de $K_0$ dont l'aire ne dépend pas du triangle, et la
-limite vaut $\pi/\operatorname{Aire}(K_0)$ fois celle de la construction
-circulaire. Exemple~: le carré de centre $A_0$ dont les diagonales sont
-parallèle et perpendiculaire à $(OA)$, passant par $A'$ (aire limite~$2$,
-facteur $\pi/2$)~; emboîtement~: la demi-diagonale vaut
-$|c_1+\lambda|+|c_2|$ avec $c_1+1=1-\tfrac12(\cos 2B+\cos 2C)\ge 0$.
+\item le point $O$ est sur la médiatrice de $[BC]$, à la distance signée
+$\cos A$ de $(BC)$, donc $O-A_0=(\cos A)\,v$~;
+\item la hauteur du triangle issue de~$A$ vaut
+$h=\langle A-A_0,v\rangle=2\sin B\sin C$, d'où
+$\langle A-O,v\rangle=2\sin B\sin C-\cos A=\cos(B-C)$, puisque
+$\cos A=-\cos(B+C)=\sin B\sin C-\cos B\cos C$~; comme $\lvert A-O\rvert=1$, on
+obtient $\langle A-O,u\rangle=\pm\sin(B-C)$.
 \end{itemize}
+Comme $A'=\lambda A$, le point $A'-A_0=\lambda(A-O)+(O-A_0)$ a pour coordonnées
+\begin{equation}\label{eq:coords}
+x(\lambda)=\pm\lambda\sin(B-C),\qquad y(\lambda)=\cos A+\lambda\cos(B-C).
+\end{equation}
+Enfin, pour toute construction, l'aire radiale vaut
+$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$~: son calcul
+dans le document~2 ne fait intervenir que $O$, $A$, $A'$ et~$C$, et non les
+formes~$K$. Il en va de même en $B$ et $C$ par permutation circulaire.
 \end{inprogress}
 
-\subsection{Constructions d'une autre limite}
+\subsection{Carrés parallèles au côté opposé}
 
 \begin{inprogress}
-À rédiger. Exemples établis à ce stade~:
-\begin{itemize}
-\item La construction par carrés parallèles au côté opposé
-(sous-section~1.3).
-\item Ellipses de forme fixe~: l'ellipse de centre $A_0$, d'axes dans le
-rapport~$2$, de grand axe perpendiculaire à $(BC)$, passant par $A'$.
-L'ellipse limite a pour aire $2\pi b^2$ avec
-$b^2=\sin^2\theta+\tfrac14\cos^2\theta$, $\theta=|B-C|$~; le rapport limite à
-la fonctionnelle circulaire vaut~$2$ pour le triangle équilatéral et
-$\frac{2}{3+\sqrt3}\bigl(\frac{76+52\sqrt3}{73}+\frac87\bigr)\approx 1{,}4445$
-pour $(75^\circ,60^\circ,45^\circ)$, donc la limite n'est pas
-proportionnelle. L'emboîtement vaut pour tout triangle~: avec $\delta=B-C$, le demi-petit
-axe vérifie $b(\lambda)^2=\lambda^2\sin^2\delta+\tfrac14(\cos A+\lambda\cos\delta)^2$,
-dont la dérivée vaut
-$\tfrac12\bigl(\lambda(1+3\sin^2\delta)+\cos A\cos\delta\bigr)\ge\tfrac12\bigl(1-|\cos A\cos\delta|\bigr)\ge0$
-pour $\lambda\ge1$. Avec le grand axe parallèle à $(BC)$, l'emboîtement échoue
-pour certains triangles obtus.
-\item Ni la régularité du bord, ni le fait que la forme soit un disque ou non
-ne décident~: ce qui compte, c'est que la forme limite dépende du triangle
-autrement que par la direction de $(OA)$.
-\end{itemize}
+\textbf{Construction.} $K_A(\lambda)$ est le carré de centre~$A_0$, de côtés
+parallèles et perpendiculaires à $(BC)$, dont le bord passe par~$A'$
+(figure~\ref{fig:squares-side})~; $K_B$ et $K_C$ sont définis de même à partir
+de $[CA]$ et $[AB]$. Ces carrés ne sont définis qu'à partir de $A_0$, de $(BC)$
+et de $A'$, donc compatibles avec les similitudes. Leur demi-côté vaut
+$s(\lambda)=\max\bigl(\lvert x(\lambda)\rvert,\lvert y(\lambda)\rvert\bigr)$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_squares_side.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_squares_side.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_squares\_side.pdf} non encore générée.}}%
+}
+\caption{Carrés de centre $A_0$, de côtés parallèles et perpendiculaires à $(BC)$, passant par $A$ ($K_A(1)$) et par $A'$ ($K_A(\lambda)$), pour $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_squares_side.ipynb}{open in Colab}.}
+\label{fig:squares-side}
+\end{figure}
+
+\textbf{Emboîtement.} $\lvert x(\lambda)\rvert$ est croissant. Si
+$\cos(B-C)\ge0$, $y(\lambda)$ est croissant avec $y(1)=h>0$, donc $s$ est
+croissant. Si $\cos(B-C)<0$, on pose $\delta=\lvert B-C\rvert\in
+\left]\pi/2,\pi\right[$~; alors
+$\lvert x(1)\rvert-y(1)=\sin\delta-\cos\delta-\cos A
+=\sqrt2\sin(\delta-\pi/4)-\cos A\ge 1-\cos A\ge0$. Sur l'intervalle où
+$\lvert y\rvert$ décroît, $\lvert x\rvert$ croît à partir d'une valeur au moins
+égale à $\lvert y\rvert$, donc $s=\lvert x\rvert$ y est croissant~; ensuite, les
+deux sont croissants. Les carrés sont donc emboîtés pour tout triangle.
+
+\textbf{Limite.} $s(\lambda)=\lambda\,s_A+O(1)$ avec
+$s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)\ge1/\sqrt2$,
+donc la couronne vaut $4\bigl(s(\lambda)^2-s(1)^2\bigr)=4\lambda^2s_A^2+O(\lambda)$
+et
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}
+=\frac18\left(\frac{\lvert\sin 2B\rvert}{s_A^2}+\frac{\lvert\sin 2C\rvert}{s_B^2}
++\frac{\lvert\sin 2A\rvert}{s_C^2}\right),
+\]
+où $s_B$ et $s_C$ sont définis à partir de $C-A$ et $A-B$. Le rapport limite à
+la construction circulaire vaut $\pi/4$ pour le triangle équilatéral et
+$\frac{\pi(3\sqrt3-1)}{3(3+\sqrt3)}$ pour le triangle
+$(5\pi/12,\pi/3,\pi/4)$~; ces deux nombres sont égaux si et seulement si
+$9\sqrt3=13$, ce qui est faux. La limite n'est donc pas proportionnelle à celle
+de la construction circulaire.
 \end{inprogress}
 
-\subsection{Cas ouverts}
+\subsection{Ellipses de forme fixe}
 
 \begin{inprogress}
-À rédiger. Compensations possibles entre les trois termes quand les aires
-limites dépendent du triangle~; constructions pour lesquelles
-$K_A(\lambda)/\lambda$ n'a pas de limite.
+\textbf{Construction.} $K_A(\lambda)$ est l'ellipse de centre~$A_0$, d'axes
+dans le rapport~$2$, de grand axe perpendiculaire à $(BC)$, dont le bord passe
+par~$A'$ (figure~\ref{fig:ellipses-fixed}). Son demi-petit axe~$b(\lambda)$
+vérifie $b(\lambda)^2=x(\lambda)^2+\tfrac14y(\lambda)^2$. Son bord est lisse.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_ellipses_fixed.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_ellipses_fixed.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_ellipses\_fixed.pdf} non encore générée.}}%
+}
+\caption{Ellipses de centre $A_0$, d'axes dans le rapport~$2$, de grand axe perpendiculaire à $(BC)$, passant par $A$ et par $A'$, pour $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_ellipses_fixed.ipynb}{open in Colab}.}
+\label{fig:ellipses-fixed}
+\end{figure}
+
+\textbf{Emboîtement.} Avec $\delta=B-C$,
+\[
+\frac{\mathrm{d}}{\mathrm{d}\lambda}\,b(\lambda)^2
+=\tfrac12\bigl(\lambda(1+3\sin^2\delta)+\cos A\cos\delta\bigr)
+\ge\tfrac12\bigl(1-\lvert\cos A\cos\delta\rvert\bigr)\ge0
+\qquad(\lambda\ge1),
+\]
+donc les ellipses sont emboîtées pour tout triangle. (Avec le grand axe
+parallèle à $(BC)$, l'emboîtement échoue pour certains triangles obtus.)
+
+\textbf{Limite.} $b(\lambda)^2=\lambda^2b_A^2+O(\lambda)$ avec
+$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, et l'ellipse limite a pour aire
+$2\pi b_A^2$. Le rapport limite à la construction circulaire vaut
+\[
+\rho(T)=\frac{\dfrac{\lvert\sin 2B\rvert}{2b_A^2}+\dfrac{\lvert\sin 2C\rvert}{2b_B^2}
++\dfrac{\lvert\sin 2A\rvert}{2b_C^2}}{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}.
+\]
+Il vaut $2$ pour le triangle équilatéral et
+$\frac{2}{3+\sqrt3}\bigl(\frac{76+52\sqrt3}{73}+\frac87\bigr)$ pour
+$(5\pi/12,\pi/3,\pi/4)$~; l'égalité signifierait $-417=147\sqrt3$. La limite
+n'est donc pas proportionnelle à celle de la construction circulaire, bien que
+le bord soit lisse.
 \end{inprogress}
 
+\subsection{Carrés orientés par \texorpdfstring{$(OA)$}{(OA)}}
+
+\begin{inprogress}
+\textbf{Construction.} $K_A(\lambda)$ est le carré de centre~$A_0$, de
+diagonales parallèle et perpendiculaire à $(OA)$, dont le bord passe par~$A'$
+(figure~\ref{fig:squares-oa}). Avec $e_1=A-O$ et $e_2$ le vecteur unitaire
+perpendiculaire, sa demi-diagonale vaut
+\[
+s(\lambda)=\lvert\langle A'-A_0,e_1\rangle\rvert+\lvert\langle A'-A_0,e_2\rangle\rvert
+=\lvert c_1+\lambda\rvert+\lvert c_2\rvert,
+\qquad c_i=\langle O-A_0,e_i\rangle .
+\]
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_squares_oa.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_squares_oa.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_squares\_oa.pdf} non encore générée.}}%
+}
+\caption{Carrés de centre $A_0$, de diagonales parallèle et perpendiculaire à $(OA)$, passant par $A$ et par $A'$, pour $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_squares_oa.ipynb}{open in Colab}.}
+\label{fig:squares-oa}
+\end{figure}
+
+\textbf{Emboîtement.} Comme $\langle A,B\rangle=\cos 2C$ et
+$\langle A,C\rangle=\cos 2B$,
+$c_1+1=\langle A-A_0,A\rangle=1-\tfrac12(\cos 2B+\cos 2C)>0$~; donc
+$s(\lambda)=c_1+\lambda+\lvert c_2\rvert$ est croissant, et les carrés sont
+emboîtés pour tout triangle.
+
+\textbf{Limite.} $K_A(\lambda)/\lambda$ converge vers le carré de centre~$O$
+ayant un sommet en~$A$, d'aire~$2$ quel que soit le triangle~; la limite vaut
+$\pi/2$ fois celle de la construction circulaire.
+
+\textbf{Conclusion des exemples.} Ni la régularité du bord
+(sous-section~2.2), ni le fait que la forme soit un disque
+(sous-section~2.3) ne décident~: ce qui compte, c'est que la forme limite
+dépende du triangle autrement que par la direction de $(OA)$.
+\end{inprogress}
+
+\section{Le théorème asymptotique}
+
+\begin{inprogress}
+\begin{mfgdef}
+Soit $K_0$ un convexe compact d'intérieur non vide, symétrique par rapport à
+l'origine et par rapport à une droite $\mathbb{R}e$, où $e$ est un vecteur
+unitaire situé sur le bord de~$K_0$~; soit $g$ sa jauge,
+$g(z)=\inf\{t>0\mid z\in tK_0\}$. Étant donnée une règle~$f$, la
+\emph{construction par $K_0$ orientée par $(OX)$} est définie, pour un
+sommet~$X$ suivi de $Y$ et~$Z$, par
+\[
+K_X(\lambda)=X_0+r_X(\lambda)\,\rho_X(K_0),\qquad
+X_0=f(Y,Z,O),\qquad r_X(\lambda)=g\bigl(\rho_X^{-1}(X'-X_0)\bigr),
+\]
+où $\rho_X$ est la rotation qui envoie $e$ sur $X-O$~; on suppose ces formes
+emboîtées en~$\lambda$.
+\end{mfgdef}
+
+\begin{theorem}
+\begin{enumerate}
+\item Pour toute construction telle que, pour chaque sommet~$X$,
+$K_X(\lambda)/\lambda$ converge au sens de la distance de Hausdorff vers un
+convexe~$K_X^\infty$ d'intérieur non vide,
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
+=\frac{\lvert\sin 2B\rvert}{2\operatorname{Aire}(K_A^\infty)}
++\frac{\lvert\sin 2C\rvert}{2\operatorname{Aire}(K_B^\infty)}
++\frac{\lvert\sin 2A\rvert}{2\operatorname{Aire}(K_C^\infty)} .
+\]
+\item Pour toute construction par un convexe $K_0$ orientée par $(OX)$,
+l'hypothèse de~(1) est satisfaite, avec $K_X^\infty=\rho_X(K_0)$, et pour tout
+triangle~$T$
+\[
+\lim_{\lambda\to+\infty}\frac{\mathcal{F}(T,\lambda)}{\mathcal{S}(T,\lambda)}
+=\frac{\pi}{\operatorname{Aire}(K_0)} .
+\]
+\item Il existe des constructions, à bord anguleux ou à bord lisse, pour
+lesquelles $\mathcal{F}/\mathcal{S}$ a une limite qui dépend du triangle~:
+celles des sous-sections~2.1 et~2.2.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) On traite le sommet~$A$~; $B$ et $C$ s'en déduisent par permutation
+circulaire. L'aire radiale vaut
+$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$. Comme
+$K_A(\lambda)/\lambda$ est l'image de $K_A(\lambda)$ par l'homothétie de
+centre~$O$ et de rapport $1/\lambda$,
+$\operatorname{Aire}(K_A(\lambda))=\lambda^2\operatorname{Aire}(K_A(\lambda)/\lambda)$,
+et l'aire est continue pour la distance de Hausdorff sur les
+convexes~\cite{schneider}, donc
+$\operatorname{Aire}(K_A(\lambda)/\lambda)\to\operatorname{Aire}(K_A^\infty)>0$.
+Comme $K_A(1)$ ne dépend pas de~$\lambda$, la couronne vérifie
+$\mathcal{C}_A(\lambda)=\lambda^2\bigl(\operatorname{Aire}(K_A^\infty)+o(1)\bigr)$,
+d'où
+\[
+\lambda\,\frac{\mathcal{A}_A(\lambda)}{\mathcal{C}_A(\lambda)}
+=\frac{\lambda(\lambda-1)\lvert\sin 2B\rvert}{2\lambda^2\bigl(\operatorname{Aire}(K_A^\infty)+o(1)\bigr)}
+\longrightarrow\frac{\lvert\sin 2B\rvert}{2\operatorname{Aire}(K_A^\infty)} .
+\]
+
+(2) La jauge~$g$ est continue et positivement homogène de degré~$1$. Comme
+$(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
+\[
+\frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
+\longrightarrow g(e)=1 .
+\]
+Alors $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, et,
+pour un compact~$K$, un vecteur~$a$ et $t>0$, la distance de Hausdorff entre
+$a+tK$ et $K$ est au plus $\lvert a\rvert+\lvert t-1\rvert\max_{z\in K}\lvert z\rvert$~;
+donc $K_X(\lambda)/\lambda\to\rho_X(K_0)$. Une rotation conserve les aires,
+donc $\operatorname{Aire}(K_X^\infty)=\operatorname{Aire}(K_0)$ pour les trois
+sommets, et d'après~(1)
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
+=\frac{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}{2\operatorname{Aire}(K_0)} .
+\]
+Comme $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}\bigl(\lvert\sin 2A\rvert
++\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$ (document~2), le rapport tend
+vers $\pi/\operatorname{Aire}(K_0)$.
+
+(3) Voir les sous-sections~2.1 et~2.2.
+\end{proof}
+
+\begin{remarque}
+Toute construction par disques (quelle que soit la règle~$f$) est une
+construction par le disque unité orientée par $(OX)$, de rapport~$1$. La
+construction elliptique n'est pas de cette forme, car ses ellipses changent de
+forme avec~$\lambda$, mais sa forme limite est aussi le disque unité
+(document~3), de sorte que~(1) donne aussi le rapport~$1$.
+\end{remarque}
+\end{inprogress}
+
+\begin{thebibliography}{9}
+\bibitem{schneider}
+R.~Schneider, \emph{Convex Bodies: The Brunn--Minkowski Theory}, 2nd ed.,
+Encyclopedia of Mathematics and its Applications~151, Cambridge University
+Press, 2014.
+\end{thebibliography}
 
 \printeditnotes
 

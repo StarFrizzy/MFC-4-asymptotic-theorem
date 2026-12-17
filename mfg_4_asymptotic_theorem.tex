@@ -6,6 +6,11 @@
 % First-level sections start on a new page (this document only)
 \AddToHook{cmd/section/before}{\clearpage}
 
+\theoremstyle{plain}
+\newtheorem*{theorem}{Theorem}
+\theoremstyle{definition}
+\newtheorem*{mfgdef}{Definition}
+
 \begin{document}
 
 \maketitle
@@ -46,85 +51,279 @@ question reste ouverte.
 
 \clearpage
 
-\section{Asymptotic behaviour of a construction}
-
-\subsection{The limit functional}
+\section{Recall}
 
 \begin{inprogress}
-To be written.
+The circular construction (Document~2) and the elliptic construction
+(Document~3) behave in the same way as $\lambda\to+\infty$: their functionals
+decrease like $1/\lambda$, and $\lambda\,\mathcal{F}(T,\lambda)$ has the same
+limit for both, namely
+$\frac{1}{2\pi}\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$,
+the limit of $\lambda\,\mathcal{S}(T,\lambda)$. This raises the question of
+characterizing the constructions whose functional is, as $\lambda\to+\infty$,
+proportional to that of the circular construction, and those whose functional
+is not.
 \end{inprogress}
 
-\subsection{The circular and elliptic constructions}
+\section{Examples}
 
 \begin{inprogress}
-To be written.
-\end{inprogress}
-
-\subsection{A counter-example: the construction by squares}
-
-\begin{inprogress}
-To be written.
-\end{inprogress}
-
-
-\section{Towards a characterization}
-
-\subsection{Constructions with the circular limit}
-
-\begin{inprogress}
-To be written. Elements established so far:
+Throughout this section, $O$ is taken as origin, so that
+$\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$; $A_0$ is the midpoint
+of~$[BC]$, $u$ a unit vector along $(BC)$ and $v$ the unit vector
+perpendicular to $(BC)$ pointing towards~$A$. In the frame $(A_0;u,v)$:
 \begin{itemize}
-\item Every construction by discs (disc of centre $f(B,C,O)$ whose boundary
-passes through $A'$, whatever the rule~$f$) has exactly the limit of the
-circular construction: the radius $r(\lambda)=|A'-A_0|$ satisfies
-$r(\lambda)/\lambda\to OA=1$.
-\item Constructions by a fixed shape oriented by $(OA)$: if $K_A(\lambda)$ is
-the image, centred at $A_0$, of a fixed centrally symmetric convex body $K_0$,
-turned so that a reference direction of $K_0$ is that of $(OA)$, and scaled so
-that its boundary passes through $A'$, then $K_A(\lambda)/\lambda$ converges to
-a copy of $K_0$ whose area does not depend on the triangle, and the limit is
-$\pi/\operatorname{Area}(K_0)$ times that of the circular construction.
-Example: the square of centre $A_0$ whose diagonals are parallel and
-perpendicular to $(OA)$, through $A'$ (limit area~$2$, factor $\pi/2$);
-nestedness: the half-diagonal equals $|c_1+\lambda|+|c_2|$ with
-$c_1+1=1-\tfrac12(\cos 2B+\cos 2C)\ge 0$.
+\item the point $O$ lies on the perpendicular bisector of $[BC]$, at signed
+distance $\cos A$ from $(BC)$, so that $O-A_0=(\cos A)\,v$;
+\item the height of the triangle from~$A$ is
+$h=\langle A-A_0,v\rangle=2\sin B\sin C$, hence
+$\langle A-O,v\rangle=2\sin B\sin C-\cos A=\cos(B-C)$, using
+$\cos A=-\cos(B+C)=\sin B\sin C-\cos B\cos C$; since $\lvert A-O\rvert=1$, we
+get $\langle A-O,u\rangle=\pm\sin(B-C)$.
 \end{itemize}
+Since $A'=\lambda A$, the point $A'-A_0=\lambda(A-O)+(O-A_0)$ has coordinates
+\begin{equation}\label{eq:coords}
+x(\lambda)=\pm\lambda\sin(B-C),\qquad y(\lambda)=\cos A+\lambda\cos(B-C).
+\end{equation}
+Finally, for every construction, the radial area is
+$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$: its
+computation in Document~2 involves only $O$, $A$, $A'$ and~$C$, not the
+shapes~$K$. The same holds at $B$ and $C$ by circular permutation.
 \end{inprogress}
 
-\subsection{Constructions with another limit}
+\subsection{Squares parallel to the opposite side}
 
 \begin{inprogress}
-To be written. Examples established so far:
-\begin{itemize}
-\item The construction by squares parallel to the opposite side
-(Subsection~1.3).
-\item Ellipses of fixed shape: the ellipse of centre $A_0$, with axes in
-ratio~$2$, major axis perpendicular to $(BC)$, through $A'$. The limit ellipse
-has area $2\pi b^2$ with $b^2=\sin^2\theta+\tfrac14\cos^2\theta$,
-$\theta=|B-C|$; the limit ratio to the circular functional equals~$2$ for the
-equilateral triangle and
-$\frac{2}{3+\sqrt3}\bigl(\frac{76+52\sqrt3}{73}+\frac87\bigr)\approx 1.4445$
-for $(75^\circ,60^\circ,45^\circ)$, hence the limit is not proportional.
-Nestedness holds for every triangle: with $\delta=B-C$, the half minor axis
-satisfies $b(\lambda)^2=\lambda^2\sin^2\delta+\tfrac14(\cos A+\lambda\cos\delta)^2$,
-whose derivative is
-$\tfrac12\bigl(\lambda(1+3\sin^2\delta)+\cos A\cos\delta\bigr)\ge\tfrac12\bigl(1-|\cos A\cos\delta|\bigr)\ge0$
-for $\lambda\ge1$. With the major axis parallel to $(BC)$, nestedness fails
-for some obtuse triangles.
-\item Neither the smoothness of the boundary nor the shape being a disc or not
-decides: what matters is whether the limit shape depends on the triangle
-otherwise than through the direction of $(OA)$.
-\end{itemize}
+\textbf{Construction.} $K_A(\lambda)$ is the square of centre~$A_0$, with sides
+parallel and perpendicular to $(BC)$, whose boundary passes through~$A'$
+(Figure~\ref{fig:squares-side}); $K_B$ and $K_C$ are defined in the same way
+from $[CA]$ and $[AB]$. These squares are defined from $A_0$, $(BC)$ and $A'$
+only, hence compatible with similarities. Their half-side is
+$s(\lambda)=\max\bigl(\lvert x(\lambda)\rvert,\lvert y(\lambda)\rvert\bigr)$.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_squares_side.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_squares_side.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_squares\_side.pdf} not yet generated.}}%
+}
+\caption{Squares of centre $A_0$ with sides parallel and perpendicular to $(BC)$, through $A$ ($K_A(1)$) and through $A'$ ($K_A(\lambda)$), for $\lambda=1.4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_squares_side.ipynb}{open in Colab}.}
+\label{fig:squares-side}
+\end{figure}
+
+\textbf{Nestedness.} $\lvert x(\lambda)\rvert$ is non-decreasing. If
+$\cos(B-C)\ge0$, then $y(\lambda)$ is non-decreasing with $y(1)=h>0$, so
+$s$ is non-decreasing. If $\cos(B-C)<0$, set $\delta=\lvert B-C\rvert\in
+\left]\pi/2,\pi\right[$; then
+$\lvert x(1)\rvert-y(1)=\sin\delta-\cos\delta-\cos A
+=\sqrt2\sin(\delta-\pi/4)-\cos A\ge 1-\cos A\ge0$. On the interval where
+$\lvert y\rvert$ decreases, $\lvert x\rvert$ increases from a value at least
+$\lvert y\rvert$, so $s=\lvert x\rvert$ is non-decreasing there; afterwards both
+are non-decreasing. Hence the squares are nested for every triangle.
+
+\textbf{Limit.} $s(\lambda)=\lambda\,s_A+O(1)$ with
+$s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)\ge1/\sqrt2$,
+so the crown equals $4\bigl(s(\lambda)^2-s(1)^2\bigr)=4\lambda^2s_A^2+O(\lambda)$
+and
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}
+=\frac18\left(\frac{\lvert\sin 2B\rvert}{s_A^2}+\frac{\lvert\sin 2C\rvert}{s_B^2}
++\frac{\lvert\sin 2A\rvert}{s_C^2}\right),
+\]
+where $s_B$, $s_C$ are defined from $C-A$ and $A-B$. The limit ratio to the
+circular construction equals $\pi/4$ for the equilateral triangle and
+$\frac{\pi(3\sqrt3-1)}{3(3+\sqrt3)}$ for the triangle
+$(5\pi/12,\pi/3,\pi/4)$; these two numbers are equal if and only if
+$9\sqrt3=13$, which is false. The limit is therefore not proportional to that
+of the circular construction.
 \end{inprogress}
 
-\subsection{Open cases}
+\subsection{Ellipses of fixed shape}
 
 \begin{inprogress}
-To be written. Possible compensations between the three terms when the limit
-areas depend on the triangle; constructions for which $K_A(\lambda)/\lambda$
-has no limit.
+\textbf{Construction.} $K_A(\lambda)$ is the ellipse of centre~$A_0$, with
+axes in ratio~$2$, major axis perpendicular to $(BC)$, whose boundary passes
+through~$A'$ (Figure~\ref{fig:ellipses-fixed}). Its half minor axis~$b(\lambda)$
+satisfies $b(\lambda)^2=x(\lambda)^2+\tfrac14y(\lambda)^2$. Its boundary is
+smooth.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_ellipses_fixed.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_ellipses_fixed.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_ellipses\_fixed.pdf} not yet generated.}}%
+}
+\caption{Ellipses of centre $A_0$, axes in ratio~$2$, major axis perpendicular to $(BC)$, through $A$ and through $A'$, for $\lambda=1.4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_ellipses_fixed.ipynb}{open in Colab}.}
+\label{fig:ellipses-fixed}
+\end{figure}
+
+\textbf{Nestedness.} With $\delta=B-C$,
+\[
+\frac{\mathrm{d}}{\mathrm{d}\lambda}\,b(\lambda)^2
+=\tfrac12\bigl(\lambda(1+3\sin^2\delta)+\cos A\cos\delta\bigr)
+\ge\tfrac12\bigl(1-\lvert\cos A\cos\delta\rvert\bigr)\ge0
+\qquad(\lambda\ge1),
+\]
+so the ellipses are nested for every triangle. (With the major axis parallel
+to $(BC)$ instead, nestedness fails for some obtuse triangles.)
+
+\textbf{Limit.} $b(\lambda)^2=\lambda^2b_A^2+O(\lambda)$ with
+$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, and the limit ellipse has area
+$2\pi b_A^2$. The limit ratio to the circular construction is
+\[
+\rho(T)=\frac{\dfrac{\lvert\sin 2B\rvert}{2b_A^2}+\dfrac{\lvert\sin 2C\rvert}{2b_B^2}
++\dfrac{\lvert\sin 2A\rvert}{2b_C^2}}{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}.
+\]
+It equals $2$ for the equilateral triangle and
+$\frac{2}{3+\sqrt3}\bigl(\frac{76+52\sqrt3}{73}+\frac87\bigr)$ for
+$(5\pi/12,\pi/3,\pi/4)$; equality would mean $-417=147\sqrt3$. The limit is
+therefore not proportional to that of the circular construction, although the
+boundary is smooth.
 \end{inprogress}
 
+\subsection{Squares oriented by \texorpdfstring{$(OA)$}{(OA)}}
+
+\begin{inprogress}
+\textbf{Construction.} $K_A(\lambda)$ is the square of centre~$A_0$, with
+diagonals parallel and perpendicular to $(OA)$, whose boundary passes
+through~$A'$ (Figure~\ref{fig:squares-oa}). With $e_1=A-O$ and $e_2$ the
+perpendicular unit vector, its half-diagonal is
+\[
+s(\lambda)=\lvert\langle A'-A_0,e_1\rangle\rvert+\lvert\langle A'-A_0,e_2\rangle\rvert
+=\lvert c_1+\lambda\rvert+\lvert c_2\rvert,
+\qquad c_i=\langle O-A_0,e_i\rangle .
+\]
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_squares_oa.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_squares_oa.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_squares\_oa.pdf} not yet generated.}}%
+}
+\caption{Squares of centre $A_0$ with diagonals parallel and perpendicular to $(OA)$, through $A$ and through $A'$, for $\lambda=1.4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_squares_oa.ipynb}{open in Colab}.}
+\label{fig:squares-oa}
+\end{figure}
+
+\textbf{Nestedness.} Since $\langle A,B\rangle=\cos 2C$ and
+$\langle A,C\rangle=\cos 2B$,
+$c_1+1=\langle A-A_0,A\rangle=1-\tfrac12(\cos 2B+\cos 2C)>0$; hence
+$s(\lambda)=c_1+\lambda+\lvert c_2\rvert$ is increasing, and the squares are
+nested for every triangle.
+
+\textbf{Limit.} $K_A(\lambda)/\lambda$ converges to the square of centre~$O$
+with a vertex at~$A$, of area~$2$ whatever the triangle; the limit is
+$\pi/2$ times that of the circular construction.
+
+\textbf{Conclusion of the examples.} Neither the smoothness of the boundary
+(Subsection~2.2) nor the shape being a disc (Subsection~2.3) decides: what
+matters is whether the limit shape depends on the triangle otherwise than
+through the direction of $(OA)$.
+\end{inprogress}
+
+\section{The asymptotic theorem}
+
+\begin{inprogress}
+\begin{mfgdef}
+Let $K_0$ be a compact convex set with non-empty interior, symmetric with
+respect to the origin and to a line $\mathbb{R}e$, where $e$ is a unit vector
+on the boundary of~$K_0$; let $g$ be its gauge,
+$g(z)=\inf\{t>0\mid z\in tK_0\}$. Given a rule~$f$, the \emph{construction by
+$K_0$ oriented by $(OX)$} is defined, for a vertex~$X$ followed by $Y$ and~$Z$,
+by
+\[
+K_X(\lambda)=X_0+r_X(\lambda)\,\rho_X(K_0),\qquad
+X_0=f(Y,Z,O),\qquad r_X(\lambda)=g\bigl(\rho_X^{-1}(X'-X_0)\bigr),
+\]
+where $\rho_X$ is the rotation that maps $e$ to $X-O$; we assume these shapes
+nested in~$\lambda$.
+\end{mfgdef}
+
+\begin{theorem}
+\begin{enumerate}
+\item For every construction such that, for each vertex~$X$,
+$K_X(\lambda)/\lambda$ converges in Hausdorff distance to a convex
+set~$K_X^\infty$ with non-empty interior,
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
+=\frac{\lvert\sin 2B\rvert}{2\operatorname{Area}(K_A^\infty)}
++\frac{\lvert\sin 2C\rvert}{2\operatorname{Area}(K_B^\infty)}
++\frac{\lvert\sin 2A\rvert}{2\operatorname{Area}(K_C^\infty)} .
+\]
+\item For every construction by a convex set $K_0$ oriented by $(OX)$, the
+hypothesis of~(1) holds, with $K_X^\infty=\rho_X(K_0)$, and for every
+triangle~$T$
+\[
+\lim_{\lambda\to+\infty}\frac{\mathcal{F}(T,\lambda)}{\mathcal{S}(T,\lambda)}
+=\frac{\pi}{\operatorname{Area}(K_0)} .
+\]
+\item There exist constructions, with angular or with smooth boundary, for
+which $\mathcal{F}/\mathcal{S}$ has a limit that depends on the triangle: those
+of Subsections~2.1 and~2.2.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) We treat the vertex~$A$; $B$ and $C$ follow by circular permutation. The
+radial area is $\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$.
+Since $K_A(\lambda)/\lambda$ is the image of $K_A(\lambda)$ by the homothety of
+centre~$O$ and ratio $1/\lambda$,
+$\operatorname{Area}(K_A(\lambda))=\lambda^2\operatorname{Area}(K_A(\lambda)/\lambda)$,
+and the area is continuous with respect to the Hausdorff distance on convex
+sets~\cite{schneider}, so
+$\operatorname{Area}(K_A(\lambda)/\lambda)\to\operatorname{Area}(K_A^\infty)>0$.
+Since $K_A(1)$ does not depend on~$\lambda$, the crown satisfies
+$\mathcal{C}_A(\lambda)=\lambda^2\bigl(\operatorname{Area}(K_A^\infty)+o(1)\bigr)$,
+hence
+\[
+\lambda\,\frac{\mathcal{A}_A(\lambda)}{\mathcal{C}_A(\lambda)}
+=\frac{\lambda(\lambda-1)\lvert\sin 2B\rvert}{2\lambda^2\bigl(\operatorname{Area}(K_A^\infty)+o(1)\bigr)}
+\longrightarrow\frac{\lvert\sin 2B\rvert}{2\operatorname{Area}(K_A^\infty)} .
+\]
+
+(2) The gauge~$g$ is continuous and positively homogeneous of degree~$1$. Since
+$(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
+\[
+\frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
+\longrightarrow g(e)=1 .
+\]
+Then $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, and
+for a compact set~$K$, a vector~$a$ and $t>0$, the Hausdorff distance between
+$a+tK$ and $K$ is at most $\lvert a\rvert+\lvert t-1\rvert\max_{z\in K}\lvert z\rvert$;
+hence $K_X(\lambda)/\lambda\to\rho_X(K_0)$. A rotation preserves areas, so
+$\operatorname{Area}(K_X^\infty)=\operatorname{Area}(K_0)$ for the three
+vertices, and by~(1)
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
+=\frac{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}{2\operatorname{Area}(K_0)} .
+\]
+Since $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}\bigl(\lvert\sin 2A\rvert
++\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$ (Document~2), the ratio tends to
+$\pi/\operatorname{Area}(K_0)$.
+
+(3) See Subsections~2.1 and~2.2.
+\end{proof}
+
+\begin{remark}
+Every construction by discs (whatever the rule~$f$) is a construction by the
+unit disc oriented by $(OX)$, with ratio~$1$. The elliptic construction is not
+of this form, since its ellipses change shape with~$\lambda$, but its limit
+shape is also the unit disc (Document~3), so that~(1) gives the ratio~$1$ as
+well.
+\end{remark}
+\end{inprogress}
+
+\begin{thebibliography}{9}
+\bibitem{schneider}
+R.~Schneider, \emph{Convex Bodies: The Brunn--Minkowski Theory}, 2nd ed.,
+Encyclopedia of Mathematics and its Applications~151, Cambridge University
+Press, 2014.
+\end{thebibliography}
 
 \printeditnotes
 
