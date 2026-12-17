@@ -101,8 +101,12 @@ $b^2=\sin^2\theta+\tfrac14\cos^2\theta$, $\theta=|B-C|$~; le rapport limite à
 la fonctionnelle circulaire vaut~$2$ pour le triangle équilatéral et
 $\frac{2}{3+\sqrt3}\bigl(\frac{76+52\sqrt3}{73}+\frac87\bigr)\approx 1{,}4445$
 pour $(75^\circ,60^\circ,45^\circ)$, donc la limite n'est pas
-proportionnelle. Emboîtement vérifié seulement numériquement~; avec le grand
-axe parallèle à $(BC)$, l'emboîtement échoue pour certains triangles obtus.
+proportionnelle. L'emboîtement vaut pour tout triangle~: avec $\delta=B-C$, le demi-petit
+axe vérifie $b(\lambda)^2=\lambda^2\sin^2\delta+\tfrac14(\cos A+\lambda\cos\delta)^2$,
+dont la dérivée vaut
+$\tfrac12\bigl(\lambda(1+3\sin^2\delta)+\cos A\cos\delta\bigr)\ge\tfrac12\bigl(1-|\cos A\cos\delta|\bigr)\ge0$
+pour $\lambda\ge1$. Avec le grand axe parallèle à $(BC)$, l'emboîtement échoue
+pour certains triangles obtus.
 \item Ni la régularité du bord, ni le fait que la forme soit un disque ou non
 ne décident~: ce qui compte, c'est que la forme limite dépende du triangle
 autrement que par la direction de $(OA)$.
