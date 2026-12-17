@@ -252,6 +252,20 @@ angles, so the construction is compatible with similarities.
 \label{fig:ellipses-compensation}
 \end{figure}
 
+\begin{qabox}{Why an obtuse triangle in the figure?}
+The ratio $b$ differs from~$1$ by the factor
+$\lvert h\rvert=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,\lvert A-B\rvert$.
+In an acute triangle, $A$ and $B$ lie in $\left]0,\pi/2\right[$, so
+$\lvert A-B\rvert<\pi/2$ and $\lvert h\rvert<\varepsilon\pi/2$; in an obtuse
+triangle, $\lvert A-B\rvert$ can approach~$\pi$, and only
+$\lvert h\rvert<\varepsilon\pi$ holds. Numerically, on a grid of step $1^\circ$,
+the largest ratio among acute triangles is $b\approx1.20$, reached when $B$ is
+close to a right angle, against $b\approx1.32$ for the obtuse triangle of the
+figure. The obtuse triangle was chosen so that the ellipse is visibly
+different from a disc; the construction is the same for all triangles.
+\end{qabox}
+
+
 \textbf{Nestedness.} With the notation of Subsection~2.3, the semi-axis along
 $(OA)$ is $r(\lambda)$ with $r(\lambda)^2=(\lambda+c_1)^2+c_2^2/b^2$; since
 $c_1+1>0$, $r$ is increasing, and the ellipses are nested for every triangle.

@@ -252,6 +252,21 @@ angles, donc la construction est compatible avec les similitudes.
 \label{fig:ellipses-compensation}
 \end{figure}
 
+\begin{qabox}{Pourquoi un triangle obtus dans la figure~?}
+Le rapport $b$ s'écarte de~$1$ selon le facteur
+$\lvert h\rvert=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,\lvert A-B\rvert$.
+Dans un triangle aigu, $A$ et $B$ sont dans $\left]0,\pi/2\right[$, donc
+$\lvert A-B\rvert<\pi/2$ et $\lvert h\rvert<\varepsilon\pi/2$~; dans un triangle
+obtus, $\lvert A-B\rvert$ peut approcher~$\pi$, et l'on a seulement
+$\lvert h\rvert<\varepsilon\pi$. Numériquement, sur une grille de pas $1^\circ$,
+le plus grand rapport parmi les triangles aigus vaut $b\approx1{,}20$, atteint
+quand $B$ est proche d'un angle droit, contre $b\approx1{,}32$ pour le
+triangle obtus de la figure. Le triangle obtus a été choisi pour que l'ellipse
+se distingue nettement d'un disque~; la construction est la même pour tous
+les triangles.
+\end{qabox}
+
+
 \textbf{Emboîtement.} Avec les notations de la sous-section~2.3, le demi-axe
 porté par $(OA)$ vaut $r(\lambda)$ avec $r(\lambda)^2=(\lambda+c_1)^2+c_2^2/b^2$~;
 comme $c_1+1>0$, $r$ est croissant, et les ellipses sont emboîtées pour tout
