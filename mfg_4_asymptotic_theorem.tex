@@ -490,6 +490,75 @@ exactly on the full sum, takes different values for the equilateral triangle
 and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
 \end{proof}
 
+\paragraph{The solutions of (E).}
+Write $t=(x,y,z)$ for $(A,B,C)$, $\sigma(x,y,z)=(y,z,x)$, $p(x,y,z)=\lvert\sin 2y\rvert$
+and $f=u$; equation~(E) reads
+\[
+p(t)\,f(t)+p(\sigma t)\,f(\sigma t)+p(\sigma^2 t)\,f(\sigma^2 t)=0 .
+\]
+For a fixed triangle~$t$, it only involves the triplet
+$\bigl(f(t),f(\sigma t),f(\sigma^2 t)\bigr)$, which must lie in the plane of
+$\mathbb{R}^3$ orthogonal to $\bigl(p(t),p(\sigma t),p(\sigma^2 t)\bigr)$; the formula
+of point~(3) is the orthogonal projection of $\bigl(v(t),v(\sigma t),v(\sigma^2 t)\bigr)$
+onto this plane (Figure~\ref{fig:E-orbit}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_E_orbit.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_E_orbit.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_E\_orbit.pdf} not yet generated.}}%
+}
+\caption{For the triangle $t=(2\pi/9,4\pi/9,\pi/3)$: the plane of the triplets $(f(t),f(\sigma t),f(\sigma^2 t))$ satisfying (E), orthogonal to $(p(t),p(\sigma t),p(\sigma^2 t))$, and the projection $f$ of a triplet $v$ onto it. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_orbit.ipynb}{open in Colab}.}
+\label{fig:E-orbit}
+\end{figure}
+
+
+Two choices of~$v$ illustrate the formula. With
+$v=\varepsilon\,\lvert\sin 2x\,\sin 2z\rvert\,(x-y)$, $v$ already satisfies~(E), the
+fraction vanishes and $f=v$: this is the solution of Subsection~2.4
+(Figure~\ref{fig:E-compensation}). It vanishes on the lines $x=y$, $x=\pi/2$ and
+$z=\pi/2$, but not on the line $y=\pi/2$, and takes its largest values near very
+obtuse triangles.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_E_compensation.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_E_compensation.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_E\_compensation.pdf} not yet generated.}}%
+}
+\caption{The solution $f=\varepsilon\,|\sin 2x\sin 2z|\,(x-y)$, $\varepsilon=0.2$, as a function of $(x,y)$ with $z=\pi-x-y$; zero level in black, right triangles dashed, equilateral triangle marked. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_compensation.ipynb}{open in Colab}.}
+\label{fig:E-compensation}
+\end{figure}
+
+
+With $v(x,y,z)=x$, the projection gives
+\[
+f=x-\lvert\sin 2y\rvert\,\frac{x\,\lvert\sin 2y\rvert+y\,\lvert\sin 2z\rvert+z\,\lvert\sin 2x\rvert}{\sin^2 2x+\sin^2 2y+\sin^2 2z}
+\]
+(Figure~\ref{fig:E-projection}). On the line $y=\pi/2$, where $p$ vanishes, $f=v=x$;
+at the equilateral triangle, $f=0$, as (E) requires; near the degenerate shapes
+where the three sines vanish together, such as $(\pi/2,\pi/2,0)$, the denominator
+becomes small and $f$ varies sharply. A generic~$v$ thus gives a solution much
+less regular than the one of Subsection~2.4, which is a particularly simple
+choice since $v$ already satisfied~(E).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_E_projection.pdf}{%
+  \includegraphics[width=0.95\textwidth]{fig_E_projection.pdf}%
+}{%
+  \fbox{\parbox{0.95\textwidth}{\centering\small
+    Figure \texttt{fig\_E\_projection.pdf} not yet generated.}}%
+}
+\caption{Left: $v(x,y,z)=x$. Right: the solution $f$ of (E) obtained from $v$ by projection; zero level in black, right triangles dashed, equilateral triangle marked. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_projection.ipynb}{open in Colab}.}
+\label{fig:E-projection}
+\end{figure}
+
+
 \begin{remark}
 Every construction by discs (whatever the rule~$f$) is a construction by the
 unit disc oriented by $(OX)$, with ratio~$1$. The elliptic construction is not

@@ -498,6 +498,76 @@ triangle équilatéral et pour le triangle $(5\pi/12,\pi/3,\pi/4)$~; il n'est
 donc pas constant.
 \end{proof}
 
+\paragraph{Les solutions de (E).}
+Notons $t=(x,y,z)$ pour $(A,B,C)$, $\sigma(x,y,z)=(y,z,x)$,
+$p(x,y,z)=\lvert\sin 2y\rvert$ et $f=u$~; l'équation~(E) s'écrit
+\[
+p(t)\,f(t)+p(\sigma t)\,f(\sigma t)+p(\sigma^2 t)\,f(\sigma^2 t)=0 .
+\]
+Pour un triangle~$t$ fixé, elle ne porte que sur le triplet
+$\bigl(f(t),f(\sigma t),f(\sigma^2 t)\bigr)$, qui doit appartenir au plan de
+$\mathbb{R}^3$ orthogonal à $\bigl(p(t),p(\sigma t),p(\sigma^2 t)\bigr)$~; la formule
+du point~(3) est la projection orthogonale de
+$\bigl(v(t),v(\sigma t),v(\sigma^2 t)\bigr)$ sur ce plan
+(figure~\ref{fig:E-orbit}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_E_orbit.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_E_orbit.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_E\_orbit.pdf} non encore générée.}}%
+}
+\caption{Pour le triangle $t=(2\pi/9,4\pi/9,\pi/3)$~: le plan des triplets $(f(t),f(\sigma t),f(\sigma^2 t))$ vérifiant (E), orthogonal à $(p(t),p(\sigma t),p(\sigma^2 t))$, et la projection $f$ d'un triplet $v$ sur ce plan. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_orbit.ipynb}{open in Colab}.}
+\label{fig:E-orbit}
+\end{figure}
+
+
+Deux choix de~$v$ illustrent la formule. Avec
+$v=\varepsilon\,\lvert\sin 2x\,\sin 2z\rvert\,(x-y)$, $v$ vérifie déjà~(E), la
+fraction est nulle et $f=v$~: c'est la solution de la sous-section~2.4
+(figure~\ref{fig:E-compensation}). Elle s'annule sur les droites $x=y$,
+$x=\pi/2$ et $z=\pi/2$, mais pas sur la droite $y=\pi/2$, et prend ses plus
+grandes valeurs près des triangles très obtus.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_E_compensation.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_E_compensation.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_E\_compensation.pdf} non encore générée.}}%
+}
+\caption{La solution $f=\varepsilon\,|\sin 2x\sin 2z|\,(x-y)$, $\varepsilon=0{,}2$, en fonction de $(x,y)$ avec $z=\pi-x-y$~; niveau zéro en noir, triangles rectangles en pointillés, triangle équilatéral marqué. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_compensation.ipynb}{open in Colab}.}
+\label{fig:E-compensation}
+\end{figure}
+
+
+Avec $v(x,y,z)=x$, la projection donne
+\[
+f=x-\lvert\sin 2y\rvert\,\frac{x\,\lvert\sin 2y\rvert+y\,\lvert\sin 2z\rvert+z\,\lvert\sin 2x\rvert}{\sin^2 2x+\sin^2 2y+\sin^2 2z}
+\]
+(figure~\ref{fig:E-projection}). Sur la droite $y=\pi/2$, où $p$ s'annule,
+$f=v=x$~; au triangle équilatéral, $f=0$, comme l'impose~(E)~; près des formes
+dégénérées où les trois sinus s'annulent ensemble, comme $(\pi/2,\pi/2,0)$, le
+dénominateur devient petit et $f$ varie brutalement. Un $v$ quelconque donne donc
+une solution bien moins régulière que celle de la sous-section~2.4, qui est un
+choix particulièrement simple puisque $v$ y vérifiait déjà~(E).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_E_projection.pdf}{%
+  \includegraphics[width=0.95\textwidth]{fig_E_projection.pdf}%
+}{%
+  \fbox{\parbox{0.95\textwidth}{\centering\small
+    Figure \texttt{fig\_E\_projection.pdf} non encore générée.}}%
+}
+\caption{À gauche~: $v(x,y,z)=x$. À droite~: la solution $f$ de (E) obtenue à partir de $v$ par projection~; niveau zéro en noir, triangles rectangles en pointillés, triangle équilatéral marqué. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_projection.ipynb}{open in Colab}.}
+\label{fig:E-projection}
+\end{figure}
+
+
 \begin{remarque}
 Toute construction par disques (quelle que soit la règle~$f$) est une
 construction par le disque unité orientée par $(OX)$, de rapport~$1$. La
