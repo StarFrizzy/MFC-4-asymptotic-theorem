@@ -490,7 +490,7 @@ exactly on the full sum, takes different values for the equilateral triangle
 and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
 \end{proof}
 
-\paragraph{The solutions of (E).}
+\begin{qabox}{How to solve (E)?}
 Write $t=(x,y,z)$ for $(A,B,C)$, $\sigma(x,y,z)=(y,z,x)$, $p(x,y,z)=\lvert\sin 2y\rvert$
 and $f=u$; equation~(E) reads
 \[
@@ -502,18 +502,17 @@ $\mathbb{R}^3$ orthogonal to $\bigl(p(t),p(\sigma t),p(\sigma^2 t)\bigr)$; the f
 of point~(3) is the orthogonal projection of $\bigl(v(t),v(\sigma t),v(\sigma^2 t)\bigr)$
 onto this plane (Figure~\ref{fig:E-orbit}).
 
-\begin{figure}[H]
-\centering
-\IfFileExists{figures/fig_E_orbit.pdf}{%
-  \includegraphics[width=0.55\textwidth]{fig_E_orbit.pdf}%
+\begin{center}
+\IfFileExists{figures/questions/fig_E_orbit.pdf}{%
+  \includegraphics[width=0.55\linewidth]{questions/fig_E_orbit.pdf}%
 }{%
-  \fbox{\parbox{0.55\textwidth}{\centering\small
+  \fbox{\parbox{0.55\linewidth}{\centering\small
     Figure \texttt{fig\_E\_orbit.pdf} not yet generated.}}%
 }
-\caption{For the triangle $t=(2\pi/9,4\pi/9,\pi/3)$: the plane of the triplets $(f(t),f(\sigma t),f(\sigma^2 t))$ satisfying (E), orthogonal to $(p(t),p(\sigma t),p(\sigma^2 t))$, and the projection $f$ of a triplet $v$ onto it. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_E_orbit.ipynb}{open in Colab}.}
+\captionof{figure}{For the triangle $t=(2\pi/9,4\pi/9,\pi/3)$: the plane of the triplets $(f(t),f(\sigma t),f(\sigma^2 t))$ satisfying (E), orthogonal to $(p(t),p(\sigma t),p(\sigma^2 t))$, and the projection $f$ of a triplet $v$ onto it. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/questions/fig_E_orbit.ipynb}{open in Colab}.}
 \label{fig:E-orbit}
-\end{figure}
-
+\end{center}
+\end{qabox}
 
 \begin{qabox}{How does the compensation phenomenon translate geometrically?}
 Since the area of the triangle $OCA$ is $\tfrac12\lvert\sin 2B\rvert$, (E) reads
