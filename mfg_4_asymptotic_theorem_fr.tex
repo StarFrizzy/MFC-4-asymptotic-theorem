@@ -221,9 +221,66 @@ emboîtés pour tout triangle.
 ayant un sommet en~$A$, d'aire~$2$ quel que soit le triangle~; la limite vaut
 $\pi/2$ fois celle de la construction circulaire.
 
+\end{indraft}
+
+\subsection{Ellipses orientées par \texorpdfstring{$(OA)$}{(OA)} à aires compensées}
+
+\begin{indraft}
+\textbf{Construction.} Soient $\varepsilon=0{,}2$ et
+\[
+b(A,B,C)=\frac{1}{1+h(A,B,C)},\qquad
+h(A,B,C)=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,(A-B).
+\]
+$K_A(\lambda)$ est l'ellipse de centre~$A_0$, d'axe porté par $(OA)$, de
+demi-axes dans le rapport $b(A,B,C)$ (le second perpendiculaire à $(OA)$),
+dont le bord passe par~$A'$ (figure~\ref{fig:ellipses-compensation})~; $K_B$ et
+$K_C$ sont définis de même avec $b(B,C,A)$ et $b(C,A,B)$. Comme
+$\lvert h\rvert\le\varepsilon\pi<1$, le rapport $b$ est compris entre
+$1/(1+\varepsilon\pi)\approx0{,}61$ et $1/(1-\varepsilon\pi)\approx2{,}69$. Les
+ellipses sont symétriques par rapport à $(OA)$ et $b$ ne dépend que des
+angles, donc la construction est compatible avec les similitudes.
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_ellipses_compensation.pdf}{%
+  \includegraphics[width=0.55\textwidth]{fig_ellipses_compensation.pdf}%
+}{%
+  \fbox{\parbox{0.55\textwidth}{\centering\small
+    Figure \texttt{fig\_ellipses\_compensation.pdf} non encore générée.}}%
+}
+\caption{Ellipses de centre $A_0$, d'axe porté par $(OA)$, d'axes dans le rapport $b(A,B,C)\approx1{,}318$, passant par $A$ et par $A'$, pour le triangle $(\pi/6,23\pi/36,7\pi/36)$ et $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_ellipses_compensation.ipynb}{open in Colab}.}
+\label{fig:ellipses-compensation}
+\end{figure}
+
+\textbf{Emboîtement.} Avec les notations de la sous-section~2.3, le demi-axe
+porté par $(OA)$ vaut $r(\lambda)$ avec $r(\lambda)^2=(\lambda+c_1)^2+c_2^2/b^2$~;
+comme $c_1+1>0$, $r$ est croissant, et les ellipses sont emboîtées pour tout
+triangle.
+
+\textbf{Limite.} $r(\lambda)/\lambda\to1$, donc $K_A(\lambda)/\lambda$ converge
+vers l'ellipse de centre~$O$ de demi-axes $1$ selon $(OA)$ et~$b$, d'aire
+$\pi b(A,B,C)=\pi/(1+h(A,B,C))$. Les aires limites dépendent du triangle et
+du sommet~: pour le triangle $(\pi/6,23\pi/36,7\pi/36)$, les rapports en $A$,
+$B$, $C$ valent environ $1{,}318$, $0{,}844$ et $0{,}988$. Pourtant,
+\[
+\lvert\sin 2B\rvert\,h(A,B,C)+\lvert\sin 2C\rvert\,h(B,C,A)+\lvert\sin 2A\rvert\,h(C,A,B)
+=\varepsilon P\bigl[(A-B)+(B-C)+(C-A)\bigr]=0,
+\]
+avec $P=\lvert\sin 2A\sin 2B\sin 2C\rvert$, de sorte que
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}
+=\frac{1}{2\pi}\bigl(\lvert\sin 2B\rvert(1+h(A,B,C))+\lvert\sin 2C\rvert(1+h(B,C,A))
++\lvert\sin 2A\rvert(1+h(C,A,B))\bigr)
+=\lim_{\lambda\to+\infty}\lambda\,\mathcal{S}.
+\]
+La limite est exactement celle de la construction circulaire, bien que les
+aires limites ne soient pas constantes~: les écarts aux trois sommets se
+compensent.
+
 \textbf{Conclusion des exemples.} La limite peut être proportionnelle ou non
-à celle de la construction circulaire. D'après le théorème de la section~3,
-seules comptent les aires des formes limites, à travers l'équation~(E).
+à celle de la construction circulaire, y compris avec des aires limites
+variables (sous-section~2.4). D'après le théorème de la section~3, seules
+comptent les aires des formes limites, à travers l'équation~(E).
 \end{indraft}
 
 \section{Le théorème asymptotique}
