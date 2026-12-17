@@ -1,1 +1,1 @@
-# MFG-4-rectangular-construction
+# MFG-4-asymptotic-theorem
