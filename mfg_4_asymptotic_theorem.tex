@@ -173,7 +173,7 @@ so the ellipses are nested for every triangle. (With the major axis parallel
 to $(BC)$ instead, nestedness fails for some obtuse triangles.)
 
 \textbf{Limit.} $b(\lambda)^2=\lambda^2b_A^2+O(\lambda)$ with
-$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, and the limit ellipse has area
+$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, and the symbolic shape is an ellipse of area
 $2\pi b_A^2$. The limit ratio to the circular construction is
 \[
 \rho(T)=\frac{\dfrac{\lvert\sin 2B\rvert}{2b_A^2}+\dfrac{\lvert\sin 2C\rvert}{2b_B^2}
@@ -307,7 +307,7 @@ areas are not constant: the deviations at the three vertices compensate.
 
 \textbf{Conclusion of the examples.} The limit may or may not be proportional
 to that of the circular construction, including with limit areas that vary
-(Subsection~2.4). By the theorem of Section~3, only the areas of the limit
+(Subsection~2.4). By the theorem of Section~3, only the areas of the symbolic
 shapes matter, through equation~(E).
 \end{indraft}
 
@@ -362,11 +362,23 @@ A homothety of ratio~$s$ multiplies areas by~$s^2$, which gives both
 inequalities.
 \end{proof}
 
+\begin{mfgdef}
+For $\lambda\ge1$, the reduced shape $K_X(\lambda)/\lambda$ is the image of
+$K_X(\lambda)$ under the homothety of centre~$O$ and ratio~$1/\lambda$. Since
+$X'=O+\lambda(X-O)$, its boundary passes through~$X$, and its centre of symmetry
+$O+(X_0-O)/\lambda$ tends to~$O$. When $K_X(\lambda)/\lambda$ converges in
+Hausdorff distance, as $\lambda\to+\infty$, to a compact convex set~$K_X^\infty$
+with non-empty interior, $K_X^\infty$ is called the \emph{symbolic shape} of the
+construction at the vertex~$X$, and $\operatorname{Area}(K_X^\infty)$ its
+\emph{limit area}. The symbolic shape is drawn on a figure of its own, separate
+from that of the construction, whose only origin is denoted~$O_\infty$.
+\end{mfgdef}
+
 For a construction and a triangle $T$, we consider the following conditions.
 \begin{itemize}
 \item[(H)] For each vertex~$X$, $K_X(\lambda)/\lambda$ converges in Hausdorff
 distance, as $\lambda\to+\infty$, to a compact convex set~$K_X^\infty$ with
-non-empty interior.
+non-empty interior, the symbolic shape at~$X$.
 \item[(P)] There exists a constant $\rho>0$, the same for all triangles, such
 that $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ as
 $\lambda\to+\infty$.
@@ -520,7 +532,7 @@ $\sum\operatorname{Area}(OCA)\,u(A,B,C)=0$, the sum being taken over the three
 circular permutations: at each vertex, the deviation $u=\pi/a-\rho$ of the limit
 area from the constant case is weighted by the area of the triangle formed
 by~$O$ and the side on which the radial area of that vertex is built. A
-compensation means that a limit shape smaller than $\pi/\rho$ at one vertex
+compensation means that a symbolic shape smaller than $\pi/\rho$ at one vertex
 ($u>0$) is balanced by larger ones at the others ($u<0$), in proportion to these
 areas. Two choices of~$v$ illustrate the formula. With
 $v=\varepsilon\,\lvert\sin 2x\,\sin 2z\rvert\,(x-y)$, $v$ already satisfies~(E), the
@@ -568,7 +580,7 @@ choice since $v$ already satisfied~(E).
 \begin{remark}
 Every construction by discs (whatever the rule~$f$) is a construction by the
 unit disc oriented by $(OX)$, with ratio~$1$. The elliptic construction is not
-of this form, since its ellipses change shape with~$\lambda$, but its limit
+of this form, since its ellipses change shape with~$\lambda$, but its symbolic
 shape is also the unit disc (Document~3), so that~(1) gives the ratio~$1$ as
 well.
 \end{remark}

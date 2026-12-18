@@ -173,7 +173,7 @@ donc les ellipses sont emboîtées pour tout triangle. (Avec le grand axe
 parallèle à $(BC)$, l'emboîtement échoue pour certains triangles obtus.)
 
 \textbf{Limite.} $b(\lambda)^2=\lambda^2b_A^2+O(\lambda)$ avec
-$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, et l'ellipse limite a pour aire
+$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, et la forme symbolique est une ellipse d'aire
 $2\pi b_A^2$. Le rapport limite à la construction circulaire vaut
 \[
 \rho(T)=\frac{\dfrac{\lvert\sin 2B\rvert}{2b_A^2}+\dfrac{\lvert\sin 2C\rvert}{2b_B^2}
@@ -310,7 +310,7 @@ compensent.
 \textbf{Conclusion des exemples.} La limite peut être proportionnelle ou non
 à celle de la construction circulaire, y compris avec des aires limites
 variables (sous-section~2.4). D'après le théorème de la section~3, seules
-comptent les aires des formes limites, à travers l'équation~(E).
+comptent les aires des formes symboliques, à travers l'équation~(E).
 \end{indraft}
 
 \section{Le théorème asymptotique}
@@ -365,12 +365,25 @@ Une homothétie de rapport~$s$ multiplie les aires par~$s^2$, d'où les deux
 inégalités.
 \end{proof}
 
+\begin{mfgdef}
+Pour $\lambda\ge1$, la forme réduite $K_X(\lambda)/\lambda$ est l'image de
+$K_X(\lambda)$ par l'homothétie de centre~$O$ et de rapport~$1/\lambda$. Comme
+$X'=O+\lambda(X-O)$, son bord passe par~$X$, et son centre de symétrie
+$O+(X_0-O)/\lambda$ tend vers~$O$. Lorsque $K_X(\lambda)/\lambda$ converge au sens
+de la distance de Hausdorff, quand $\lambda\to+\infty$, vers un convexe
+compact~$K_X^\infty$ d'intérieur non vide, $K_X^\infty$ est appelé la
+\emph{forme symbolique} de la construction au sommet~$X$, et
+$\operatorname{Aire}(K_X^\infty)$ son \emph{aire limite}. La forme symbolique se
+dessine sur une figure à part, distincte de celle de la construction, dont
+l'unique origine est notée~$O_\infty$.
+\end{mfgdef}
+
 Pour une construction et un triangle $T$, on considère les conditions
 suivantes.
 \begin{itemize}
 \item[(H)] Pour chaque sommet~$X$, $K_X(\lambda)/\lambda$ converge au sens de
 la distance de Hausdorff, quand $\lambda\to+\infty$, vers un convexe
-compact~$K_X^\infty$ d'intérieur non vide.
+compact~$K_X^\infty$ d'intérieur non vide, la forme symbolique en~$X$.
 \item[(P)] Il existe une constante $\rho>0$, la même pour tous les triangles,
 telle que $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ quand
 $\lambda\to+\infty$.
@@ -529,7 +542,7 @@ $\sum\operatorname{Aire}(OCA)\,u(A,B,C)=0$, la somme portant sur les trois
 permutations circulaires~: en chaque sommet, l'écart $u=\pi/a-\rho$ de l'aire
 limite au cas constant est pondéré par l'aire du triangle formé par~$O$ et le
 côté sur lequel est construite l'aire radiale de ce sommet. Une compensation
-signifie qu'une forme limite plus petite que $\pi/\rho$ en un sommet ($u>0$) est
+signifie qu'une forme symbolique plus petite que $\pi/\rho$ en un sommet ($u>0$) est
 équilibrée par des formes plus grandes aux autres ($u<0$), en proportion de ces
 aires. Deux choix de~$v$ illustrent la formule. Avec
 $v=\varepsilon\,\lvert\sin 2x\,\sin 2z\rvert\,(x-y)$, $v$ vérifie déjà~(E), la
@@ -578,7 +591,7 @@ choix particulièrement simple puisque $v$ y vérifiait déjà~(E).
 Toute construction par disques (quelle que soit la règle~$f$) est une
 construction par le disque unité orientée par $(OX)$, de rapport~$1$. La
 construction elliptique n'est pas de cette forme, car ses ellipses changent de
-forme avec~$\lambda$, mais sa forme limite est aussi le disque unité
+forme avec~$\lambda$, mais sa forme symbolique est aussi le disque unité
 (document~3), de sorte que~(1) donne aussi le rapport~$1$.
 \end{remarque}
 \end{indraft}
