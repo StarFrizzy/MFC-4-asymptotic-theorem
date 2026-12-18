@@ -91,24 +91,10 @@ symbolique indépendante du triangle.
 \section{Exemples}
 
 \begin{indraft}
-Dans toute cette section, on prend $O$ comme origine, de sorte que
-$\lvert A\rvert=\lvert B\rvert=\lvert C\rvert=1$~; $A_0$ est le milieu
-de~$[BC]$, $u$ un vecteur unitaire de $(BC)$ et $v$ le vecteur unitaire
-perpendiculaire à $(BC)$ dirigé vers~$A$. Dans le repère $(A_0;u,v)$~:
-\begin{itemize}
-\item le point $O$ est sur la médiatrice de $[BC]$, à la distance signée
-$\cos A$ de $(BC)$, donc $O-A_0=(\cos A)\,v$~;
-\item la hauteur du triangle issue de~$A$ vaut
-$h=\langle A-A_0,v\rangle=2\sin B\sin C$, d'où
-$\langle A-O,v\rangle=2\sin B\sin C-\cos A=\cos(B-C)$, puisque
-$\cos A=-\cos(B+C)=\sin B\sin C-\cos B\cos C$~; comme $\lvert A-O\rvert=1$, on
-obtient $\langle A-O,u\rangle=\pm\sin(B-C)$.
-\end{itemize}
-Comme $A'=\lambda A$, le point $A'-A_0=\lambda(A-O)+(O-A_0)$ a pour coordonnées
-\begin{equation}\label{eq:coords}
-x(\lambda)=\pm\lambda\sin(B-C),\qquad y(\lambda)=\cos A+\lambda\cos(B-C).
-\end{equation}
-Enfin, pour toute construction, l'aire radiale vaut
+Les quatre constructions de cette section sont définies dans le document~0,
+section~3 (\emph{Exemples de constructions}), avec le repère $(A_0;u,v)$ et les
+coordonnées $x(\lambda)$, $y(\lambda)$ de $A'-A_0$ qui y sont introduits~; $O$
+est pris pour origine. Pour toute construction, l'aire radiale vaut
 $\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$~: son calcul
 dans le document~2 ne fait intervenir que $O$, $A$, $A'$ et~$C$, et non les
 formes~$K$. Il en va de même en $B$ et $C$ par permutation circulaire.
@@ -117,34 +103,7 @@ formes~$K$. Il en va de même en $B$ et $C$ par permutation circulaire.
 \subsection{Carrés parallèles au côté opposé}
 
 \begin{indraft}
-\textbf{Construction.} $K_A(\lambda)$ est le carré de centre~$A_0$, de côtés
-parallèles et perpendiculaires à $(BC)$, dont le bord passe par~$A'$
-(figure~\ref{fig:squares-side})~; $K_B$ et $K_C$ sont définis de même à partir
-de $[CA]$ et $[AB]$. Ces carrés ne sont définis qu'à partir de $A_0$, de $(BC)$
-et de $A'$, donc compatibles avec les similitudes. Leur demi-côté vaut
-$s(\lambda)=\max\bigl(\lvert x(\lambda)\rvert,\lvert y(\lambda)\rvert\bigr)$.
-
-\begin{figure}[H]
-\centering
-\IfFileExists{figures/fig_squares_side.pdf}{%
-  \includegraphics[width=0.55\textwidth]{fig_squares_side.pdf}%
-}{%
-  \fbox{\parbox{0.55\textwidth}{\centering\small
-    Figure \texttt{fig\_squares\_side.pdf} non encore générée.}}%
-}
-\caption{Carrés de centre $A_0$, de côtés parallèles et perpendiculaires à $(BC)$, passant par $A$ ($K_A(1)$) et par $A'$ ($K_A(\lambda)$), pour $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_squares_side.ipynb}{open in Colab}.}
-\label{fig:squares-side}
-\end{figure}
-
-\textbf{Emboîtement.} $\lvert x(\lambda)\rvert$ est croissant. Si
-$\cos(B-C)\ge0$, $y(\lambda)$ est croissant avec $y(1)=h>0$, donc $s$ est
-croissant. Si $\cos(B-C)<0$, on pose $\delta=\lvert B-C\rvert\in
-\left]\pi/2,\pi\right[$~; alors
-$\lvert x(1)\rvert-y(1)=\sin\delta-\cos\delta-\cos A
-=\sqrt2\sin(\delta-\pi/4)-\cos A\ge 1-\cos A\ge0$. Sur l'intervalle où
-$\lvert y\rvert$ décroît, $\lvert x\rvert$ croît à partir d'une valeur au moins
-égale à $\lvert y\rvert$, donc $s=\lvert x\rvert$ y est croissant~; ensuite, les
-deux sont croissants. Les carrés sont donc emboîtés pour tout triangle.
+La construction est définie dans le document~0, sous-section~3.1 (définition, figure et emboîtement).
 
 \textbf{Limite.} $s(\lambda)=\lambda\,s_A+O(1)$ avec
 $s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)\ge1/\sqrt2$,
@@ -166,32 +125,7 @@ de la construction circulaire.
 \subsection{Ellipses de forme fixe}
 
 \begin{indraft}
-\textbf{Construction.} $K_A(\lambda)$ est l'ellipse de centre~$A_0$, d'axes
-dans le rapport~$2$, de grand axe perpendiculaire à $(BC)$, dont le bord passe
-par~$A'$ (figure~\ref{fig:ellipses-fixed}). Son demi-petit axe~$b(\lambda)$
-vérifie $b(\lambda)^2=x(\lambda)^2+\tfrac14y(\lambda)^2$. Son bord est lisse.
-
-\begin{figure}[H]
-\centering
-\IfFileExists{figures/fig_ellipses_fixed.pdf}{%
-  \includegraphics[width=0.55\textwidth]{fig_ellipses_fixed.pdf}%
-}{%
-  \fbox{\parbox{0.55\textwidth}{\centering\small
-    Figure \texttt{fig\_ellipses\_fixed.pdf} non encore générée.}}%
-}
-\caption{Ellipses de centre $A_0$, d'axes dans le rapport~$2$, de grand axe perpendiculaire à $(BC)$, passant par $A$ et par $A'$, pour $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_ellipses_fixed.ipynb}{open in Colab}.}
-\label{fig:ellipses-fixed}
-\end{figure}
-
-\textbf{Emboîtement.} Avec $\delta=B-C$,
-\[
-\frac{\mathrm{d}}{\mathrm{d}\lambda}\,b(\lambda)^2
-=\tfrac12\bigl(\lambda(1+3\sin^2\delta)+\cos A\cos\delta\bigr)
-\ge\tfrac12\bigl(1-\lvert\cos A\cos\delta\rvert\bigr)\ge0
-\qquad(\lambda\ge1),
-\]
-donc les ellipses sont emboîtées pour tout triangle. (Avec le grand axe
-parallèle à $(BC)$, l'emboîtement échoue pour certains triangles obtus.)
+La construction est définie dans le document~0, sous-section~3.2 (définition, figure et emboîtement).
 
 \textbf{Limite.} $b(\lambda)^2=\lambda^2b_A^2+O(\lambda)$ avec
 $b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, et la forme symbolique est une ellipse d'aire
@@ -210,33 +144,7 @@ le bord soit lisse.
 \subsection{Carrés orientés par \texorpdfstring{$(OA)$}{(OA)}}
 
 \begin{indraft}
-\textbf{Construction.} $K_A(\lambda)$ est le carré de centre~$A_0$, de
-diagonales parallèle et perpendiculaire à $(OA)$, dont le bord passe par~$A'$
-(figure~\ref{fig:squares-oa}). Avec $e_1=A-O$ et $e_2$ le vecteur unitaire
-perpendiculaire, sa demi-diagonale vaut
-\[
-s(\lambda)=\lvert\langle A'-A_0,e_1\rangle\rvert+\lvert\langle A'-A_0,e_2\rangle\rvert
-=\lvert c_1+\lambda\rvert+\lvert c_2\rvert,
-\qquad c_i=\langle O-A_0,e_i\rangle .
-\]
-
-\begin{figure}[H]
-\centering
-\IfFileExists{figures/fig_squares_oa.pdf}{%
-  \includegraphics[width=0.55\textwidth]{fig_squares_oa.pdf}%
-}{%
-  \fbox{\parbox{0.55\textwidth}{\centering\small
-    Figure \texttt{fig\_squares\_oa.pdf} non encore générée.}}%
-}
-\caption{Carrés de centre $A_0$, de diagonales parallèle et perpendiculaire à $(OA)$, passant par $A$ et par $A'$, pour $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_squares_oa.ipynb}{open in Colab}.}
-\label{fig:squares-oa}
-\end{figure}
-
-\textbf{Emboîtement.} Comme $\langle A,B\rangle=\cos 2C$ et
-$\langle A,C\rangle=\cos 2B$,
-$c_1+1=\langle A-A_0,A\rangle=1-\tfrac12(\cos 2B+\cos 2C)>0$~; donc
-$s(\lambda)=c_1+\lambda+\lvert c_2\rvert$ est croissant, et les carrés sont
-emboîtés pour tout triangle.
+La construction est définie dans le document~0, sous-section~3.3 (définition, figure et emboîtement).
 
 \textbf{Limite.} $K_A(\lambda)/\lambda$ converge vers le carré de centre~$O$
 ayant un sommet en~$A$, d'aire~$2$ quel que soit le triangle~; la limite vaut
@@ -247,31 +155,7 @@ $\pi/2$ fois celle de la construction circulaire.
 \subsection{Ellipses orientées par \texorpdfstring{$(OA)$}{(OA)} à aires compensées}
 
 \begin{indraft}
-\textbf{Construction.} Soient $\varepsilon=0{,}2$ et
-\[
-b(A,B,C)=\frac{1}{1+h(A,B,C)},\qquad
-h(A,B,C)=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,(A-B).
-\]
-$K_A(\lambda)$ est l'ellipse de centre~$A_0$, d'axe porté par $(OA)$, de
-demi-axes dans le rapport $b(A,B,C)$ (le second perpendiculaire à $(OA)$),
-dont le bord passe par~$A'$ (figure~\ref{fig:ellipses-compensation})~; $K_B$ et
-$K_C$ sont définis de même avec $b(B,C,A)$ et $b(C,A,B)$. Comme
-$\lvert h\rvert\le\varepsilon\pi<1$, le rapport $b$ est compris entre
-$1/(1+\varepsilon\pi)\approx0{,}61$ et $1/(1-\varepsilon\pi)\approx2{,}69$. Les
-ellipses sont symétriques par rapport à $(OA)$ et $b$ ne dépend que des
-angles, donc la construction est compatible avec les similitudes.
-
-\begin{figure}[H]
-\centering
-\IfFileExists{figures/fig_ellipses_compensation.pdf}{%
-  \includegraphics[width=0.55\textwidth]{fig_ellipses_compensation.pdf}%
-}{%
-  \fbox{\parbox{0.55\textwidth}{\centering\small
-    Figure \texttt{fig\_ellipses\_compensation.pdf} non encore générée.}}%
-}
-\caption{Ellipses de centre $A_0$, d'axe porté par $(OA)$, d'axes dans le rapport $b(A,B,C)\approx1{,}318$, passant par $A$ et par $A'$, pour le triangle $(\pi/6,23\pi/36,7\pi/36)$ et $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_ellipses_compensation.ipynb}{open in Colab}.}
-\label{fig:ellipses-compensation}
-\end{figure}
+La construction est définie dans le document~0, sous-section~3.4 (définition, figure et emboîtement).
 
 \begin{qabox}{Quel est le lien entre $b$ et l'allongement des ellipses~?}
 Le rapport du demi-axe perpendiculaire à $(OA)$ au demi-axe porté par $(OA)$
@@ -286,7 +170,7 @@ $\lvert h\rvert<\varepsilon\pi$, ce qui donne
 $1/(1-\varepsilon\pi)\approx2{,}69$. Numériquement, sur une grille de pas
 $1^\circ$, l'allongement maximal vaut environ $1{,}20$ pour les triangles aigus
 ($B$ proche d'un angle droit) et environ $1{,}47$ pour les triangles obtus
-(triangles presque aplatis)~; c'est pourquoi la figure~\ref{fig:ellipses-compensation} utilise un
+(triangles presque aplatis)~; c'est pourquoi la la figure du document~0, sous-section~3.4, utilise un
 triangle obtus. Pour le triangle aigu scalène $(2\pi/9,4\pi/9,\pi/3)$,
 $b\approx1{,}135$ (figure~\ref{fig:ellipses-compensation-acute}).
 
@@ -302,11 +186,6 @@ $b\approx1{,}135$ (figure~\ref{fig:ellipses-compensation-acute}).
 \end{center}
 \end{qabox}
 
-
-\textbf{Emboîtement.} Avec les notations de la sous-section~2.3, le demi-axe
-porté par $(OA)$ vaut $r(\lambda)$ avec $r(\lambda)^2=(\lambda+c_1)^2+c_2^2/b^2$~;
-comme $c_1+1>0$, $r$ est croissant, et les ellipses sont emboîtées pour tout
-triangle.
 
 \textbf{Limite.} $r(\lambda)/\lambda\to1$, donc $K_A(\lambda)/\lambda$ converge
 vers l'ellipse de centre~$O$ de demi-axes $1$ selon $(OA)$ et~$b$, d'aire
