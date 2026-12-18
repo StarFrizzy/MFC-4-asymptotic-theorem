@@ -325,6 +325,61 @@ with $P=\lvert\sin 2A\sin 2B\sin 2C\rvert$, so that
 The limit is exactly that of the circular construction, although the symbolic
 areas are not constant: the deviations at the three vertices compensate.
 
+\begin{qabox}{How can the symbolic shapes be made more distinct at the three vertices?}
+For the triangle $(2\pi/9,4\pi/9,\pi/3)$, the ratios $b(B,C,A)$ and $b(C,A,B)$
+are close to~$1$: at~$B$ and at~$C$, the symbolic shapes can hardly be told
+apart from the unit disc (Subsection~2.5). The compensation only uses the fact
+that the three differences $A-B$, $B-C$, $C-A$ add up to zero. It is therefore
+kept if $A-B$ is replaced by $g(A)-g(B)$, for any function~$g$ on $[0,\pi]$:
+\[
+h_g(A,B,C)=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,\bigl(g(A)-g(B)\bigr),\qquad
+b_g(A,B,C)=\frac{1}{1+h_g(A,B,C)},
+\]
+since
+$\lvert\sin 2B\rvert\,h_g(A,B,C)+\lvert\sin 2C\rvert\,h_g(B,C,A)+\lvert\sin 2A\rvert\,h_g(C,A,B)
+=\varepsilon P\bigl[(g(A)-g(B))+(g(B)-g(C))+(g(C)-g(A))\bigr]=0$.
+With $g(x)=x$, this is the ratio~$b$ above. A function that varies fast
+around~$\pi/3$, together with a larger~$\varepsilon$, moves the ratios further
+from~$1$; we take
+\[
+g(x)=\sin\Bigl(\tfrac32\bigl(x-\tfrac\pi3\bigr)\Bigr)=-\cos\tfrac{3x}{2},\qquad
+\varepsilon=0.6 .
+\]
+For the triangle $(2\pi/9,4\pi/9,\pi/3)$, $g(2\pi/9)=-\tfrac12$, $g(\pi/3)=0$,
+$g(4\pi/9)=\tfrac12$, hence
+\[
+b_g(A,B,C)=\frac{1}{1-\varepsilon\frac{\sqrt3}{2}\sin\frac{4\pi}{9}},\qquad
+b_g(B,C,A)=\frac{1}{1+\frac{\varepsilon}{2}\sin\frac{\pi}{9}\sin\frac{4\pi}{9}},\qquad
+b_g(C,A,B)=\frac{1}{1+\varepsilon\frac{\sqrt3}{4}\sin\frac{\pi}{9}}.
+\]
+
+\textbf{The ratio $b_g$ is defined.} We show $1+h_g(A,B,C)>0$; the other
+vertices follow by circular permutation. If $g(A)\ge g(B)$, then $h_g\ge0$.
+Otherwise, since $\lvert\sin 2C\rvert\le1$ and $g(B)\le1$,
+$g(B)-g(A)\le1+\cos\tfrac{3A}{2}=2\cos^2\tfrac{3A}{4}$, hence
+$h_g(A,B,C)\ge-\varepsilon f(A)$ with $f(A)=2\lvert\sin 2A\rvert\cos^2\tfrac{3A}{4}$.
+On $[0,\pi/4]$, $\sin 2A$ increases and $\cos^2\tfrac{3A}{4}$ decreases, so on an
+interval $[a,b]\subset[0,\pi/4]$, $f\le2\sin 2b\,\cos^2\tfrac{3a}{4}$; on
+$[\pi/4,\pi/2]$, $f\le2\cos^2\tfrac{3\pi}{16}$; on $[\pi/2,\pi]$,
+$\cos^2\tfrac{3A}{4}\le\tfrac12$, so $f\le1$:
+\begin{center}
+\begin{tabular}{lll}
+interval & bound & value\\\hline
+$[0,\,0.4]$ & $2\sin 0.8$ & $1.435$\\
+$[0.4,\,0.5]$ & $2\sin 1\,\cos^2 0.3$ & $1.536$\\
+$[0.5,\,0.6]$ & $2\sin 1.2\,\cos^2 0.375$ & $1.614$\\
+$[0.6,\,\pi/4]$ & $2\cos^2 0.45$ & $1.622$\\
+$[\pi/4,\,\pi/2]$ & $2\cos^2\frac{3\pi}{16}$ & $1.383$\\
+$[\pi/2,\,\pi]$ & $1$ & $1$
+\end{tabular}
+\end{center}
+Hence $f\le1.622$ and $h_g\ge-0.6\times1.622=-0.973>-1$. Numerically, the
+condition $1+h_g>0$ holds up to $\varepsilon\approx0.697$.
+
+This ratio $b_g$ is used for the figure and the animation of these ellipses in
+Subsection~2.5.
+\end{qabox}
+
 \textbf{Conclusion of the examples.} The limit may or may not be proportional
 to that of the circular construction, including with symbolic areas that vary
 (Subsection~2.4). By the theorem of Section~3, only the areas of the symbolic
@@ -483,10 +538,12 @@ with the sides of the triangle and their sizes change.
 \end{figure}
 
 \textbf{Ellipses oriented by $(OA)$ with compensating areas (Subsection~2.4).}
-The symbolic shape at~$A$ is the ellipse of centre~$O_\infty$ with semi-axes $1$
-along~$(OA)$ and $b(A,B,C)$. The three ellipses
-differ from the unit disc only through $b\neq1$; their deviations from it
-compensate in the limit of~$\lambda\mathcal{F}$.
+For this figure and its animation, the ratio~$b$ is replaced by the ratio~$b_g$
+of the question box of Subsection~2.4, with
+$g(x)=\sin\bigl(\tfrac32(x-\tfrac\pi3)\bigr)$ and $\varepsilon=0.6$, which makes the
+three symbolic shapes more distinct. The symbolic shape at~$A$ is the ellipse of
+centre~$O_\infty$ with semi-axes $1$ along~$(OA)$ and $b_g(A,B,C)$; the deviations
+from the unit disc still compensate in the limit of~$\lambda\mathcal{F}$.
 \begin{figure}[H]
 \centering
 \IfFileExists{figures/fig_sym_ellipses_compensation.pdf}{%
@@ -495,7 +552,7 @@ compensate in the limit of~$\lambda\mathcal{F}$.
   \fbox{\parbox{0.9\textwidth}{\centering\small
     Figure \texttt{fig\_sym\_ellipses\_compensation.pdf} not yet generated.}}%
 }
-\caption{Ellipses oriented by $(OA)$ with compensating areas, triangle $(2\pi/9,4\pi/9,\pi/3)$: $\lambda=1.4$ (left), symbolic shapes (right). Notebook (animation): \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_ellipses_compensation.ipynb}{open in Colab}.}
+\caption{Ellipses oriented by $(OA)$ with compensating areas, ratio~$b_g$ of the question box of Subsection~2.4, triangle $(2\pi/9,4\pi/9,\pi/3)$: $\lambda=1.4$ (left), symbolic shapes (right). Notebook (animation): \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_ellipses_compensation.ipynb}{open in Colab}.}
 \label{fig:sym-ellipses-compensation}
 \end{figure}
 
