@@ -372,7 +372,20 @@ des isocèles $A=B$, à $E+s(P_1-E)$, sur la droite des isocèles $A=C$, et sa
 première coordonnée est $A=\tfrac{\pi}{3}(1-s)$. Quand $s$ croît, le point fait
 $N$ allers ou retours entre les deux droites d'isocèles pendant que $A$ décroît
 de $\pi/3$ à~$0$~; les points de rebroussement sont des triangles isocèles. Le
-parcours est lisse~: le triangle et les formes varient continûment.
+parcours est lisse~: le triangle et les formes varient continûment
+(figure~\ref{fig:path}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_path.pdf}{%
+  \includegraphics[width=0.4\textwidth]{fig_path.pdf}%
+}{%
+  \fbox{\parbox{0.4\textwidth}{\centering\small
+    Figure \texttt{fig\_path.pdf} not yet generated.}}%
+}
+\caption{Parcours des animations dans le domaine d'étude, tracé avec $N=6$ passages pour la lisibilité (les animations utilisent $N=24$)~: départ en~$E$ (point rouge), points de rebroussement sur les droites d'isocèles $A=B$ et $A=C$ (points bleus), flèches dans le sens du parcours~; en pointillés, les triangles rectangles. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_path.ipynb}{open in Colab}.}
+\label{fig:path}
+\end{figure}
 
 \textbf{Paramètres des notebooks.} Ils sont fixés dans la première cellule~:
 \begin{itemize}

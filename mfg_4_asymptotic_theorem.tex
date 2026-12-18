@@ -367,7 +367,20 @@ isosceles line $A=B$, to $E+s(P_1-E)$, on the isosceles line $A=C$, and its
 first coordinate is $A=\tfrac{\pi}{3}(1-s)$. As $s$ increases, the point goes
 back and forth $N$ times between the two isosceles lines while $A$ decreases
 from $\pi/3$ to~$0$; the turning points are isosceles triangles. The path is
-smooth, so the triangle and the shapes change continuously.
+smooth, so the triangle and the shapes change continuously
+(Figure~\ref{fig:path}).
+
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_path.pdf}{%
+  \includegraphics[width=0.4\textwidth]{fig_path.pdf}%
+}{%
+  \fbox{\parbox{0.4\textwidth}{\centering\small
+    Figure \texttt{fig\_path.pdf} not yet generated.}}%
+}
+\caption{Path of the animations in the study domain, drawn with $N=6$ passes for legibility (the animations use $N=24$): start at~$E$ (red dot), turning points on the isosceles lines $A=B$ and $A=C$ (blue dots), arrows in the direction of travel; dashed: right triangles. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_path.ipynb}{open in Colab}.}
+\label{fig:path}
+\end{figure}
 
 \textbf{Parameters of the notebooks.} They are set in the first cell:
 \begin{itemize}
