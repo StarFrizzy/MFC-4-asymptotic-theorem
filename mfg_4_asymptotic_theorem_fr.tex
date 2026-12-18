@@ -53,7 +53,7 @@ question reste ouverte.
 
 \clearpage
 
-\section{Rappel}
+\section{Prolégomènes}
 
 \begin{indraft}
 La construction circulaire (document~2) et la construction elliptique
@@ -65,6 +65,27 @@ la limite de $\lambda\,\mathcal{S}(T,\lambda)$. Cela pose la question de
 caractériser les constructions dont la fonctionnelle est, quand
 $\lambda\to+\infty$, proportionnelle à celle de la construction circulaire, et
 celles dont la fonctionnelle ne l'est pas.
+
+\begin{mfgdef}
+Pour $\lambda\ge1$, $K_X(\lambda)/\lambda$, la \emph{transformée normalisée en~$\lambda$}, désigne l'image de
+$K_X(\lambda)$ par l'homothétie de centre~$O$ et de rapport~$1/\lambda$. Comme
+$X'=O+\lambda(X-O)$, son bord passe par~$X$, et son centre de symétrie
+$O+(X_0-O)/\lambda$ tend vers~$O$. Lorsque $K_X(\lambda)/\lambda$ converge au sens
+de la distance de Hausdorff, quand $\lambda\to+\infty$, vers un convexe
+compact~$K_X^\infty$ d'intérieur non vide, $K_X^\infty$ est appelé la
+\emph{forme symbolique} de la construction au sommet~$X$, et
+$\operatorname{Aire}(K_X^\infty)$ son \emph{aire symbolique}. La forme symbolique se
+dessine sur une figure à part, distincte de celle de la construction, dont
+l'unique origine est notée~$O_\infty$.
+\end{mfgdef}
+
+Dans chacune des constructions étudiées, la forme symbolique garde le même type
+quel que soit le triangle (carré, ellipse, \dots), et ce type ne dépend que
+d'un paramètre (la taille du carré, ou le second demi-axe de l'ellipse lorsque
+le premier est fixé). L'aire symbolique détermine alors la forme symbolique, à
+rotation près~: une aire symbolique indépendante du triangle revient à une forme
+symbolique indépendante du triangle.
+
 \end{indraft}
 
 \section{Exemples}
@@ -317,7 +338,7 @@ comptent les aires des formes symboliques, à travers l'équation~(E).
 
 \begin{indraft}
 Pour chaque construction, une animation montre comment les formes $K_X(\lambda)$
-et les formes symboliques $K_X^\infty$ (définies à la section~3) varient avec le
+et les formes symboliques $K_X^\infty$ (section~1) varient avec le
 triangle. Les animations ne peuvent pas figurer dans ce document~: chacune est
 produite par un notebook, et une image fixe est donnée ci-dessous pour le
 triangle scalène acutangle $(2\pi/9,4\pi/9,\pi/3)$, le même pour toutes les
@@ -528,26 +549,6 @@ $\langle z,u\rangle\le\langle y,u\rangle+\varepsilon<\langle x,u\rangle+\varepsi
 Une homothétie de rapport~$s$ multiplie les aires par~$s^2$, d'où les deux
 inégalités.
 \end{proof}
-
-\begin{mfgdef}
-Pour $\lambda\ge1$, $K_X(\lambda)/\lambda$, la \emph{transformée normalisée en~$\lambda$}, désigne l'image de
-$K_X(\lambda)$ par l'homothétie de centre~$O$ et de rapport~$1/\lambda$. Comme
-$X'=O+\lambda(X-O)$, son bord passe par~$X$, et son centre de symétrie
-$O+(X_0-O)/\lambda$ tend vers~$O$. Lorsque $K_X(\lambda)/\lambda$ converge au sens
-de la distance de Hausdorff, quand $\lambda\to+\infty$, vers un convexe
-compact~$K_X^\infty$ d'intérieur non vide, $K_X^\infty$ est appelé la
-\emph{forme symbolique} de la construction au sommet~$X$, et
-$\operatorname{Aire}(K_X^\infty)$ son \emph{aire symbolique}. La forme symbolique se
-dessine sur une figure à part, distincte de celle de la construction, dont
-l'unique origine est notée~$O_\infty$.
-\end{mfgdef}
-
-Dans chacune des constructions étudiées, la forme symbolique garde le même type
-quel que soit le triangle (carré, ellipse, \dots), et ce type ne dépend que
-d'un paramètre (la taille du carré, ou le second demi-axe de l'ellipse lorsque
-le premier est fixé). L'aire symbolique détermine alors la forme symbolique, à
-rotation près~: une aire symbolique indépendante du triangle revient à une forme
-symbolique indépendante du triangle.
 
 Pour une construction et un triangle $T$, on considère les conditions
 suivantes.

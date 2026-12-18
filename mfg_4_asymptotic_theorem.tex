@@ -52,7 +52,7 @@ question reste ouverte.
 
 \clearpage
 
-\section{Recall}
+\section{Prolegomena}
 
 \begin{indraft}
 The circular construction (Document~2) and the elliptic construction
@@ -64,6 +64,26 @@ the limit of $\lambda\,\mathcal{S}(T,\lambda)$. This raises the question of
 characterizing the constructions whose functional is, as $\lambda\to+\infty$,
 proportional to that of the circular construction, and those whose functional
 is not.
+
+\begin{mfgdef}
+For $\lambda\ge1$, $K_X(\lambda)/\lambda$, the \emph{$\lambda$-normalized transform}, denotes the image of
+$K_X(\lambda)$ under the homothety of centre~$O$ and ratio~$1/\lambda$. Since
+$X'=O+\lambda(X-O)$, its boundary passes through~$X$, and its centre of symmetry
+$O+(X_0-O)/\lambda$ tends to~$O$. When $K_X(\lambda)/\lambda$ converges in
+Hausdorff distance, as $\lambda\to+\infty$, to a compact convex set~$K_X^\infty$
+with non-empty interior, $K_X^\infty$ is called the \emph{symbolic shape} of the
+construction at the vertex~$X$, and $\operatorname{Area}(K_X^\infty)$ its
+\emph{symbolic area}. The symbolic shape is drawn on a figure of its own, separate
+from that of the construction, whose only origin is denoted~$O_\infty$.
+\end{mfgdef}
+
+In each of the constructions studied here, the symbolic shape keeps the same
+type whatever the triangle (square, ellipse, \dots), and this type depends on a
+single parameter (the size of the square, or the second semi-axis of the ellipse
+when the first one is fixed). The symbolic area then determines the symbolic
+shape, up to rotation: a symbolic area independent of the triangle amounts to a
+symbolic shape independent of the triangle.
+
 \end{indraft}
 
 \section{Examples}
@@ -315,7 +335,7 @@ shapes matter, through equation~(E).
 
 \begin{indraft}
 For each construction, an animation shows how the shapes $K_X(\lambda)$ and the
-symbolic shapes $K_X^\infty$ (defined in Section~3) change with the triangle.
+symbolic shapes $K_X^\infty$ (Section~1) change with the triangle.
 The animations cannot be included in this document: each one is produced by a
 notebook, and a static frame is given below for the scalene acute triangle
 $(2\pi/9,4\pi/9,\pi/3)$, the same for all the constructions.
@@ -521,25 +541,6 @@ $\langle z,u\rangle\le\langle y,u\rangle+\varepsilon<\langle x,u\rangle+\varepsi
 A homothety of ratio~$s$ multiplies areas by~$s^2$, which gives both
 inequalities.
 \end{proof}
-
-\begin{mfgdef}
-For $\lambda\ge1$, $K_X(\lambda)/\lambda$, the \emph{$\lambda$-normalized transform}, denotes the image of
-$K_X(\lambda)$ under the homothety of centre~$O$ and ratio~$1/\lambda$. Since
-$X'=O+\lambda(X-O)$, its boundary passes through~$X$, and its centre of symmetry
-$O+(X_0-O)/\lambda$ tends to~$O$. When $K_X(\lambda)/\lambda$ converges in
-Hausdorff distance, as $\lambda\to+\infty$, to a compact convex set~$K_X^\infty$
-with non-empty interior, $K_X^\infty$ is called the \emph{symbolic shape} of the
-construction at the vertex~$X$, and $\operatorname{Area}(K_X^\infty)$ its
-\emph{symbolic area}. The symbolic shape is drawn on a figure of its own, separate
-from that of the construction, whose only origin is denoted~$O_\infty$.
-\end{mfgdef}
-
-In each of the constructions studied here, the symbolic shape keeps the same
-type whatever the triangle (square, ellipse, \dots), and this type depends on a
-single parameter (the size of the square, or the second semi-axis of the ellipse
-when the first one is fixed). The symbolic area then determines the symbolic
-shape, up to rotation: a symbolic area independent of the triangle amounts to a
-symbolic shape independent of the triangle.
 
 For a construction and a triangle $T$, we consider the following conditions.
 \begin{itemize}
