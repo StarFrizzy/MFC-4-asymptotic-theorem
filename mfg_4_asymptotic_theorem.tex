@@ -311,6 +311,166 @@ to that of the circular construction, including with symbolic areas that vary
 shapes matter, through equation~(E).
 \end{indraft}
 
+\subsection{Visualizations of the symbolic shapes}
+
+\begin{indraft}
+For each construction, an animation shows how the shapes $K_X(\lambda)$ and the
+symbolic shapes $K_X^\infty$ (defined in Section~3) change with the triangle.
+The animations cannot be included in this document: each one is produced by a
+notebook, and a static frame is given below for the scalene acute triangle
+$(2\pi/9,4\pi/9,\pi/3)$, the same for all the constructions.
+
+\textbf{Panels.} Each frame has three panels.
+\begin{itemize}
+\item Left: the study domain in the plane $(A,B)$, that is the two Weyl chambers
+$A\le B$, $A\le C$, a triangle with vertices $E=(\pi/3,\pi/3)$, $P_0=(0,0)$ and
+$P_1=(0,\pi)$; the dashed segments are the right triangles. The path is drawn,
+and a dot marks the current triangle.
+\item Middle: the construction for $\lambda=1.4$: circumcircle, centre~$O$,
+triangle $ABC$ and the shapes $K_A(\lambda)$, $K_B(\lambda)$, $K_C(\lambda)$.
+\item Right: the symbolic construction ($\lambda=\infty$): unit circle centred
+at~$O_\infty$, the triangle reported as a landmark, and the symbolic shapes
+$K_A^\infty$, $K_B^\infty$, $K_C^\infty$. Since the boundary of
+$K_X(\lambda)/\lambda$ passes through~$X$, the boundary of $K_X^\infty$ passes
+through the vertex~$X$ of the reported triangle. The symbolic shapes are drawn
+in blue for an acute triangle, in orange for an obtuse one, in purple for a
+right one.
+\end{itemize}
+
+\textbf{Path.} The path starts from the equilateral triangle~$E$:
+\[
+P(s)=E+s\,\bigl[(1-t)(P_0-E)+t\,(P_1-E)\bigr],\qquad
+t=\tfrac12\bigl(1-\cos(\pi N s)\bigr),\qquad s\in[0,1].
+\]
+For fixed~$s$, the point lies on the segment joining $E+s(P_0-E)$, on the
+isosceles line $A=B$, to $E+s(P_1-E)$, on the isosceles line $A=C$, and its
+first coordinate is $A=\tfrac{\pi}{3}(1-s)$. As $s$ increases, the point goes
+back and forth $N$ times between the two isosceles lines while $A$ decreases
+from $\pi/3$ to~$0$; the turning points are isosceles triangles. The path is
+smooth, so the triangle and the shapes change continuously.
+
+\textbf{Parameters of the notebooks.} They are set in the first cell:
+\begin{itemize}
+\item \texttt{LAM} $=1.4$: value of~$\lambda$ in the middle panel;
+\item \texttt{N} $=24$: number of passes between the two isosceles lines;
+\item \texttt{STEP} $=1^\circ$: the path is resampled with this arc-length step,
+one frame per step; the degenerate end ($A<0.5^\circ$) is left out;
+\item \texttt{FPS} $=30$: frames per second of the video;
+\item \texttt{PAUSE} $=2$\,s: the video stops on the equilateral triangle and on
+each isosceles turning point;
+\item \texttt{COLORS}: colours of the symbolic shapes (acute, obtuse, right);
+\item \texttt{TRIANGLE} $=(40^\circ,80^\circ,60^\circ)$: the triangle of the
+static frame (figure notebooks only).
+\end{itemize}
+The frame of the middle panel is the same for the whole video.
+
+\textbf{Circular construction.} The shapes $K_A(\lambda)=K_B(\lambda)=K_C(\lambda)$
+are the disc of centre~$O$ and radius~$\lambda$. The symbolic shape is the unit
+disc, the same at the three vertices and for every triangle.
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_sym_circle.pdf}{%
+  \includegraphics[width=\textwidth]{fig_sym_circle.pdf}%
+}{%
+  \fbox{\parbox{0.9\textwidth}{\centering\small
+    Figure \texttt{fig\_sym\_circle.pdf} not yet generated.}}%
+}
+\caption{Circular construction, triangle $(2\pi/9,4\pi/9,\pi/3)$: path (left), $\lambda=1.4$ (middle), symbolic shapes (right). Notebooks: figure \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_sym_circle.ipynb}{open in Colab}; animation \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_circle.ipynb}{open in Colab}.}
+\label{fig:sym-circle}
+\end{figure}
+
+\textbf{Elliptic construction.} $K_A(\lambda)$ is the ellipse of foci $B$ and
+$C$ whose boundary passes through~$A'$. As $\lambda$ increases, the ellipses
+become rounder, and the symbolic shape is the unit disc at the three vertices,
+for every triangle (Document~3).
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_sym_elliptic.pdf}{%
+  \includegraphics[width=\textwidth]{fig_sym_elliptic.pdf}%
+}{%
+  \fbox{\parbox{0.9\textwidth}{\centering\small
+    Figure \texttt{fig\_sym\_elliptic.pdf} not yet generated.}}%
+}
+\caption{Elliptic construction, triangle $(2\pi/9,4\pi/9,\pi/3)$: path (left), $\lambda=1.4$ (middle), symbolic shapes (right). Notebooks: figure \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_sym_elliptic.ipynb}{open in Colab}; animation \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_elliptic.ipynb}{open in Colab}.}
+\label{fig:sym-elliptic}
+\end{figure}
+
+\textbf{Squares parallel to the opposite side (Subsection~2.1).} The symbolic
+shape at~$A$ is the square of centre~$O_\infty$ with sides parallel and
+perpendicular to~$(BC)$ and half-side
+$s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)$. Along the
+path, the three squares turn with the sides of the triangle and their sizes
+change.
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_sym_squares_side.pdf}{%
+  \includegraphics[width=\textwidth]{fig_sym_squares_side.pdf}%
+}{%
+  \fbox{\parbox{0.9\textwidth}{\centering\small
+    Figure \texttt{fig\_sym\_squares\_side.pdf} not yet generated.}}%
+}
+\caption{Squares parallel to the opposite side, triangle $(2\pi/9,4\pi/9,\pi/3)$: path (left), $\lambda=1.4$ (middle), symbolic shapes (right). Notebooks: figure \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_sym_squares_side.ipynb}{open in Colab}; animation \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_squares_side.ipynb}{open in Colab}.}
+\label{fig:sym-squares-side}
+\end{figure}
+
+\textbf{Squares oriented by $(OA)$ (Subsection~2.3).} The symbolic shape at~$A$
+is the square of centre~$O_\infty$ and half-diagonal~$1$ with a vertex at~$A$.
+Along the path, the three squares only turn with the vertices: the symbolic
+shape is the same for every triangle, up to rotation.
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_sym_squares_oa.pdf}{%
+  \includegraphics[width=\textwidth]{fig_sym_squares_oa.pdf}%
+}{%
+  \fbox{\parbox{0.9\textwidth}{\centering\small
+    Figure \texttt{fig\_sym\_squares\_oa.pdf} not yet generated.}}%
+}
+\caption{Squares oriented by $(OA)$, triangle $(2\pi/9,4\pi/9,\pi/3)$: path (left), $\lambda=1.4$ (middle), symbolic shapes (right). Notebooks: figure \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_sym_squares_oa.ipynb}{open in Colab}; animation \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_squares_oa.ipynb}{open in Colab}.}
+\label{fig:sym-squares-oa}
+\end{figure}
+
+\textbf{Ellipses of fixed shape (Subsection~2.2).} The symbolic shape at~$A$ is
+the ellipse of centre~$O_\infty$, with major axis perpendicular to~$(BC)$ and
+semi-axes $b_A$ and~$2b_A$, where
+$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$. Along the path, the three ellipses turn
+with the sides of the triangle and their sizes change.
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_sym_ellipses_fixed.pdf}{%
+  \includegraphics[width=\textwidth]{fig_sym_ellipses_fixed.pdf}%
+}{%
+  \fbox{\parbox{0.9\textwidth}{\centering\small
+    Figure \texttt{fig\_sym\_ellipses\_fixed.pdf} not yet generated.}}%
+}
+\caption{Ellipses of fixed shape, triangle $(2\pi/9,4\pi/9,\pi/3)$: path (left), $\lambda=1.4$ (middle), symbolic shapes (right). Notebooks: figure \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_sym_ellipses_fixed.ipynb}{open in Colab}; animation \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_ellipses_fixed.ipynb}{open in Colab}.}
+\label{fig:sym-ellipses-fixed}
+\end{figure}
+
+\textbf{Ellipses oriented by $(OA)$ with compensating areas (Subsection~2.4).}
+The symbolic shape at~$A$ is the ellipse of centre~$O_\infty$ with semi-axes $1$
+along~$(OA)$ and $b(A,B,C)$. The three ellipses
+differ from the unit disc only through $b\neq1$; their deviations from it
+compensate in the limit of~$\lambda\mathcal{F}$.
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_sym_ellipses_compensation.pdf}{%
+  \includegraphics[width=\textwidth]{fig_sym_ellipses_compensation.pdf}%
+}{%
+  \fbox{\parbox{0.9\textwidth}{\centering\small
+    Figure \texttt{fig\_sym\_ellipses\_compensation.pdf} not yet generated.}}%
+}
+\caption{Ellipses oriented by $(OA)$ with compensating areas, triangle $(2\pi/9,4\pi/9,\pi/3)$: path (left), $\lambda=1.4$ (middle), symbolic shapes (right). Notebooks: figure \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_sym_ellipses_compensation.ipynb}{open in Colab}; animation \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_ellipses_compensation.ipynb}{open in Colab}.}
+\label{fig:sym-ellipses-compensation}
+\end{figure}
+
+\textbf{Ellipses oriented by $(OA)$ of fixed shape.} This construction is not
+studied in this document. If the ratio of the axes is a constant $b\neq1$, the
+symbolic shape at~$A$ is the ellipse of centre~$O_\infty$ with semi-axes $1$
+along~$(OA)$ and~$b$, the same for every triangle up to rotation; by point~(4)
+of the theorem of Section~3,
+$\lim_{\lambda\to+\infty}\lambda\mathcal{F}=\frac1b\lim_{\lambda\to+\infty}\lambda\mathcal{S}$.
+\end{indraft}
+
 \section{The asymptotic theorem}
 
 \begin{indraft}
