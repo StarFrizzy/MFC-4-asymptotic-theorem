@@ -8,7 +8,8 @@
 \AddToHook{cmd/section/before}{\clearpage}
 
 \theoremstyle{plain}
-\newtheorem*{theorem}{Theorem}
+\newtheorem{theorem}{Theorem}
+\newtheorem*{corollary}{Corollary}
 \theoremstyle{definition}
 \newtheorem*{mfgdef}{Definition}
 
@@ -438,8 +439,8 @@ from the unit disc still compensate in the limit of~$\lambda\mathcal{F}$.
 \textbf{Ellipses oriented by $(OA)$ of fixed shape.} This construction is not
 studied in this document. If the ratio of the axes is a constant $b\neq1$, the
 symbolic shape at~$A$ is the ellipse of centre~$O_\infty$ with semi-axes $1$
-along~$(OA)$ and~$b$, the same for every triangle up to rotation; by point~(4)
-of the theorem of Section~3,
+along~$(OA)$ and~$b$, the same for every triangle up to rotation; by the corollary
+of Section~3,
 $\lim_{\lambda\to+\infty}\lambda\mathcal{F}=\frac1b\lim_{\lambda\to+\infty}\lambda\mathcal{S}$.
 \end{indraft}
 
@@ -514,36 +515,18 @@ By compatibility with circular permutations, the symbolic area at~$B$ is
 $a(B,C,A)$ and the symbolic area at~$C$ is $a(C,A,B)$; (H) and (E) are
 understood for every triangle.
 
-\begin{theorem}
-\begin{enumerate}
-\item \emph{Limit.} For every construction satisfying~(H) and every
+\begin{theorem}[Limit]
+For every construction satisfying~(H) and every
 triangle~$T$,
 \[
 \lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
 =\frac{\lvert\sin 2B\rvert}{2a(A,B,C)}+\frac{\lvert\sin 2C\rvert}{2a(B,C,A)}
 +\frac{\lvert\sin 2A\rvert}{2a(C,A,B)} .
 \]
-\item \emph{Characterization.} For a construction satisfying~(H), condition~(P)
-holds with the constant~$\rho$ if and only if~(E) holds with this constant.
-\item \emph{Solutions of~(E).} The functions $a>0$ satisfying~(E) are exactly
-the functions $a=\pi/(\rho+u)$ with $\rho+u>0$, where
-\[
-u(A,B,C)=v(A,B,C)-\lvert\sin 2B\rvert\,
-\frac{\lvert\sin 2B\rvert\,v(A,B,C)+\lvert\sin 2C\rvert\,v(B,C,A)
-+\lvert\sin 2A\rvert\,v(C,A,B)}{\sin^2 2A+\sin^2 2B+\sin^2 2C}
-\]
-and $v$ is an arbitrary function of the angles. Each of these functions~$a$ is
-the symbolic area of at least one construction.
-\item \emph{Constant area.} Every construction by a convex set~$K_0$ oriented by
-$(OX)$ satisfies~(H) with $a\equiv\operatorname{Area}(K_0)$, and satisfies~(P)
-with $\rho=\pi/\operatorname{Area}(K_0)$.
-\item \emph{(P) does not always hold.} The constructions of Subsections~2.1
-and~2.2 satisfy~(H) but not~(P).
-\end{enumerate}
 \end{theorem}
 
 \begin{proof}
-(1) We treat the vertex~$A$; $B$ and $C$ follow by circular permutation. The
+We treat the vertex~$A$; $B$ and $C$ follow by circular permutation. The
 radial area is $\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$.
 Since $K_A(\lambda)/\lambda$ is the image of $K_A(\lambda)$ by the homothety of
 centre~$O$ and ratio $1/\lambda$,
@@ -559,14 +542,33 @@ $\mathcal{C}_A(\lambda)=\lambda^2\bigl(a(A,B,C)+o(1)\bigr)$, hence
 =\frac{\lambda(\lambda-1)\lvert\sin 2B\rvert}{2\lambda^2\bigl(a(A,B,C)+o(1)\bigr)}
 \longrightarrow\frac{\lvert\sin 2B\rvert}{2a(A,B,C)} .
 \]
+\end{proof}
 
-(2) By Document~2, $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}
+\begin{theorem}[Characterization]
+For a construction satisfying~(H):
+\begin{enumerate}
+\item For a construction satisfying~(H), condition~(P)
+holds with the constant~$\rho$ if and only if~(E) holds with this constant.
+\item The functions $a>0$ satisfying~(E) are exactly
+the functions $a=\pi/(\rho+u)$ with $\rho+u>0$, where
+\[
+u(A,B,C)=v(A,B,C)-\lvert\sin 2B\rvert\,
+\frac{\lvert\sin 2B\rvert\,v(A,B,C)+\lvert\sin 2C\rvert\,v(B,C,A)
++\lvert\sin 2A\rvert\,v(C,A,B)}{\sin^2 2A+\sin^2 2B+\sin^2 2C}
+\]
+and $v$ is an arbitrary function of the angles. Each of these functions~$a$ is
+the symbolic area of at least one construction.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) By Document~2, $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}
 \bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$; this
 limit is positive, since the three sines cannot vanish together for a
 triangle. Hence $\mathcal{F}/\mathcal{S}=\lambda\mathcal{F}/\lambda\mathcal{S}$
 tends to $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$, and (P) holds with
 the constant~$\rho$ if and only if, for every triangle,
-$\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. By~(1), this reads
+$\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. By Theorem~1, this reads
 \[
 \frac{\lvert\sin 2B\rvert}{a(A,B,C)}+\frac{\lvert\sin 2C\rvert}{a(B,C,A)}
 +\frac{\lvert\sin 2A\rvert}{a(C,A,B)}
@@ -574,7 +576,7 @@ $\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. By~(1), this reads
 \]
 which is~(E) after substituting $1/a=(\rho+u)/\pi$.
 
-(3) Let $N$ be the numerator and $\Sigma=\sin^2 2A+\sin^2 2B+\sin^2 2C$ the
+(2) Let $N$ be the numerator and $\Sigma=\sin^2 2A+\sin^2 2B+\sin^2 2C$ the
 denominator of the fraction, and $Q=N/\Sigma$; $\Sigma$ does not vanish for a
 triangle. $N$ and $\Sigma$ are invariant under circular permutation, hence so
 is~$Q$, and $u(B,C,A)=v(B,C,A)-\lvert\sin 2C\rvert\,Q$,
@@ -597,10 +599,18 @@ $r(\lambda)^2=(\lambda+c_1)^2+c_2^2/b^2$. Since $\langle A,B\rangle=\cos 2C$ and
 $\langle A,C\rangle=\cos 2B$,
 $c_1+1=\langle A-A_0,A\rangle=1-\tfrac12(\cos 2B+\cos 2C)>0$, so $r$ is
 increasing and the ellipses are nested. Finally $r(\lambda)/\lambda\to1$ and,
-as in~(4) below, $K_A(\lambda)/\lambda$ converges to the ellipse of centre~$O$
+as in the proof of the corollary below, $K_A(\lambda)/\lambda$ converges to the ellipse of centre~$O$
 with semi-axes $1$ along $(OA)$ and $b$, whose area is $\pi b=a$.
+\end{proof}
 
-(4) The gauge~$g$ is continuous and positively homogeneous of degree~$1$. Since
+\begin{corollary}[Constant area]
+Every construction by a convex set~$K_0$ oriented by
+$(OX)$ satisfies~(H) with $a\equiv\operatorname{Area}(K_0)$, and satisfies~(P)
+with $\rho=\pi/\operatorname{Area}(K_0)$.
+\end{corollary}
+
+\begin{proof}
+The gauge~$g$ is continuous and positively homogeneous of degree~$1$. Since
 $(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
 \[
 \frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
@@ -616,12 +626,14 @@ constant~$u$, the left-hand side of~(E) is
 $u\,(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert)$, which
 vanishes if and only if $u=0$, that is $\rho=\pi/\operatorname{Area}(K_0)$. We
 conclude by~(2).
-
-(5) Both constructions satisfy~(H) (Subsections~2.1 and~2.2). For each of
-them, the ratio $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$, computed
-exactly on the full sum, takes different values for the equilateral triangle
-and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
 \end{proof}
+
+\begin{remark}[(P) does not always hold]
+The constructions of Subsections~2.1 and~2.2 satisfy~(H) but not~(P). Indeed,
+for each of them, the ratio $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$,
+computed exactly on the full sum, takes different values for the equilateral
+triangle and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
+\end{remark}
 
 \begin{qabox}{How to solve (E)?}
 Write $t=(x,y,z)$ for $(A,B,C)$, $\sigma(x,y,z)=(y,z,x)$, $p(x,y,z)=\lvert\sin 2y\rvert$
@@ -632,7 +644,7 @@ p(t)\,f(t)+p(\sigma t)\,f(\sigma t)+p(\sigma^2 t)\,f(\sigma^2 t)=0 .
 For a fixed triangle~$t$, it only involves the triplet
 $\bigl(f(t),f(\sigma t),f(\sigma^2 t)\bigr)$, which must lie in the plane of
 $\mathbb{R}^3$ orthogonal to $\bigl(p(t),p(\sigma t),p(\sigma^2 t)\bigr)$; the formula
-of point~(3) is the orthogonal projection of $\bigl(v(t),v(\sigma t),v(\sigma^2 t)\bigr)$
+of point~(2) of Theorem~2 is the orthogonal projection of $\bigl(v(t),v(\sigma t),v(\sigma^2 t)\bigr)$
 onto this plane (Figure~\ref{fig:E-orbit}).
 
 \begin{center}

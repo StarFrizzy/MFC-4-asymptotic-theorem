@@ -22,7 +22,8 @@ sur les formes de triangles}
 \AddToHook{cmd/section/before}{\clearpage}
 
 \theoremstyle{plain}
-\newtheorem*{theorem}{Théorème}
+\newtheorem{theorem}{Théorème}
+\newtheorem*{corollary}{Corollaire}
 \theoremstyle{definition}
 \newtheorem*{mfgdef}{Définition}
 \theoremstyle{remark}
@@ -447,7 +448,7 @@ de~$\lambda\mathcal{F}$.
 pas étudiée dans ce document. Si le rapport des axes est une constante $b\neq1$,
 la forme symbolique en~$A$ est l'ellipse de centre~$O_\infty$ de demi-axes $1$
 sur~$(OA)$ et~$b$, la même pour tout triangle à rotation près~; d'après le
-point~(4) du théorème de la section~3,
+le corollaire de la section~3,
 $\lim_{\lambda\to+\infty}\lambda\mathcal{F}=\frac1b\lim_{\lambda\to+\infty}\lambda\mathcal{S}$.
 \end{indraft}
 
@@ -524,37 +525,18 @@ Par compatibilité avec les permutations circulaires, l'aire symbolique en~$B$ e
 $a(B,C,A)$ et l'aire symbolique en~$C$ est $a(C,A,B)$~; (H) et (E) s'entendent
 pour tout triangle.
 
-\begin{theorem}
-\begin{enumerate}
-\item \emph{Limite.} Pour toute construction vérifiant~(H) et tout
+\begin{theorem}[Limite]
+Pour toute construction vérifiant~(H) et tout
 triangle~$T$,
 \[
 \lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(T,\lambda)
 =\frac{\lvert\sin 2B\rvert}{2a(A,B,C)}+\frac{\lvert\sin 2C\rvert}{2a(B,C,A)}
 +\frac{\lvert\sin 2A\rvert}{2a(C,A,B)} .
 \]
-\item \emph{Caractérisation.} Pour une construction vérifiant~(H), la
-condition~(P) est satisfaite avec la constante~$\rho$ si et seulement si~(E)
-l'est avec cette constante.
-\item \emph{Solutions de~(E).} Les fonctions $a>0$ vérifiant~(E) sont
-exactement les fonctions $a=\pi/(\rho+u)$ telles que $\rho+u>0$, où
-\[
-u(A,B,C)=v(A,B,C)-\lvert\sin 2B\rvert\,
-\frac{\lvert\sin 2B\rvert\,v(A,B,C)+\lvert\sin 2C\rvert\,v(B,C,A)
-+\lvert\sin 2A\rvert\,v(C,A,B)}{\sin^2 2A+\sin^2 2B+\sin^2 2C}
-\]
-et $v$ est une fonction quelconque des angles. Chacune de ces fonctions~$a$
-est l'aire symbolique d'au moins une construction.
-\item \emph{Aire constante.} Toute construction par un convexe~$K_0$ orientée
-par $(OX)$ vérifie~(H) avec $a\equiv\operatorname{Aire}(K_0)$, et vérifie~(P)
-avec $\rho=\pi/\operatorname{Aire}(K_0)$.
-\item \emph{(P) n'est pas toujours vérifiée.} Les constructions des
-sous-sections~2.1 et~2.2 vérifient~(H) mais pas~(P).
-\end{enumerate}
 \end{theorem}
 
 \begin{proof}
-(1) On traite le sommet~$A$~; $B$ et $C$ s'en déduisent par permutation
+On traite le sommet~$A$~; $B$ et $C$ s'en déduisent par permutation
 circulaire. L'aire radiale vaut
 $\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$. Comme
 $K_A(\lambda)/\lambda$ est l'image de $K_A(\lambda)$ par l'homothétie de
@@ -571,15 +553,35 @@ $\mathcal{C}_A(\lambda)=\lambda^2\bigl(a(A,B,C)+o(1)\bigr)$, d'où
 =\frac{\lambda(\lambda-1)\lvert\sin 2B\rvert}{2\lambda^2\bigl(a(A,B,C)+o(1)\bigr)}
 \longrightarrow\frac{\lvert\sin 2B\rvert}{2a(A,B,C)} .
 \]
+\end{proof}
 
-(2) D'après le document~2, $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}
+\begin{theorem}[Caractérisation]
+Pour une construction vérifiant~(H)~:
+\begin{enumerate}
+\item Pour une construction vérifiant~(H), la
+condition~(P) est satisfaite avec la constante~$\rho$ si et seulement si~(E)
+l'est avec cette constante.
+\item Les fonctions $a>0$ vérifiant~(E) sont
+exactement les fonctions $a=\pi/(\rho+u)$ telles que $\rho+u>0$, où
+\[
+u(A,B,C)=v(A,B,C)-\lvert\sin 2B\rvert\,
+\frac{\lvert\sin 2B\rvert\,v(A,B,C)+\lvert\sin 2C\rvert\,v(B,C,A)
++\lvert\sin 2A\rvert\,v(C,A,B)}{\sin^2 2A+\sin^2 2B+\sin^2 2C}
+\]
+et $v$ est une fonction quelconque des angles. Chacune de ces fonctions~$a$
+est l'aire symbolique d'au moins une construction.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) D'après le document~2, $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}
 \bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$~;
 cette limite est strictement positive, car les trois sinus ne peuvent pas
 s'annuler ensemble pour un triangle. Donc
 $\mathcal{F}/\mathcal{S}=\lambda\mathcal{F}/\lambda\mathcal{S}$ tend vers
 $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$, et (P) est satisfaite avec la
 constante~$\rho$ si et seulement si, pour tout triangle,
-$\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. D'après~(1), cela s'écrit
+$\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. D'après le théorème~1, cela s'écrit
 \[
 \frac{\lvert\sin 2B\rvert}{a(A,B,C)}+\frac{\lvert\sin 2C\rvert}{a(B,C,A)}
 +\frac{\lvert\sin 2A\rvert}{a(C,A,B)}
@@ -587,7 +589,7 @@ $\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. D'après~(1), cela s'écrit
 \]
 c'est-à-dire~(E) après substitution de $1/a=(\rho+u)/\pi$.
 
-(3) Soient $N$ le numérateur et $\Sigma=\sin^2 2A+\sin^2 2B+\sin^2 2C$ le
+(2) Soient $N$ le numérateur et $\Sigma=\sin^2 2A+\sin^2 2B+\sin^2 2C$ le
 dénominateur de la fraction, et $Q=N/\Sigma$~; $\Sigma$ ne s'annule pas pour
 un triangle. $N$ et $\Sigma$ sont invariants par permutation circulaire, donc
 $Q$ aussi, et $u(B,C,A)=v(B,C,A)-\lvert\sin 2C\rvert\,Q$,
@@ -609,10 +611,18 @@ $(OA)$ vaut $r(\lambda)$ avec $r(\lambda)^2=(\lambda+c_1)^2+c_2^2/b^2$. Comme
 $\langle A,B\rangle=\cos 2C$ et $\langle A,C\rangle=\cos 2B$,
 $c_1+1=\langle A-A_0,A\rangle=1-\tfrac12(\cos 2B+\cos 2C)>0$, donc $r$ est
 croissant et les ellipses sont emboîtées. Enfin $r(\lambda)/\lambda\to1$ et,
-comme en~(4) ci-dessous, $K_A(\lambda)/\lambda$ converge vers l'ellipse de
+comme dans la démonstration du corollaire ci-dessous, $K_A(\lambda)/\lambda$ converge vers l'ellipse de
 centre~$O$ de demi-axes $1$ selon $(OA)$ et $b$, d'aire $\pi b=a$.
+\end{proof}
 
-(4) La jauge~$g$ est continue et positivement homogène de degré~$1$. Comme
+\begin{corollary}[Aire constante]
+Toute construction par un convexe~$K_0$ orientée
+par $(OX)$ vérifie~(H) avec $a\equiv\operatorname{Aire}(K_0)$, et vérifie~(P)
+avec $\rho=\pi/\operatorname{Aire}(K_0)$.
+\end{corollary}
+
+\begin{proof}
+La jauge~$g$ est continue et positivement homogène de degré~$1$. Comme
 $(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
 \[
 \frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
@@ -628,14 +638,16 @@ $\pi/\operatorname{Aire}(K_0)-\rho$~; pour une constante~$u$, le membre de
 gauche de~(E) vaut
 $u\,(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert)$, qui
 s'annule si et seulement si $u=0$, c'est-à-dire
-$\rho=\pi/\operatorname{Aire}(K_0)$. On conclut par~(2).
+$\rho=\pi/\operatorname{Aire}(K_0)$. On conclut par le théorème~2.
+\end{proof}
 
-(5) Les deux constructions vérifient~(H) (sous-sections~2.1 et~2.2). Pour
-chacune, le rapport $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$, calculé
-exactement sur la somme complète, prend des valeurs différentes pour le
+\begin{remarque}[(P) n'est pas toujours vérifiée]
+Les constructions des sous-sections~2.1 et~2.2 vérifient~(H) mais pas~(P). En
+effet, pour chacune, le rapport $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$,
+calculé exactement sur la somme complète, prend des valeurs différentes pour le
 triangle équilatéral et pour le triangle $(5\pi/12,\pi/3,\pi/4)$~; il n'est
 donc pas constant.
-\end{proof}
+\end{remarque}
 
 \begin{qabox}{Comment résoudre (E)~?}
 Notons $t=(x,y,z)$ pour $(A,B,C)$, $\sigma(x,y,z)=(y,z,x)$,
@@ -646,7 +658,7 @@ p(t)\,f(t)+p(\sigma t)\,f(\sigma t)+p(\sigma^2 t)\,f(\sigma^2 t)=0 .
 Pour un triangle~$t$ fixé, elle ne porte que sur le triplet
 $\bigl(f(t),f(\sigma t),f(\sigma^2 t)\bigr)$, qui doit appartenir au plan de
 $\mathbb{R}^3$ orthogonal à $\bigl(p(t),p(\sigma t),p(\sigma^2 t)\bigr)$~; la formule
-du point~(3) est la projection orthogonale de
+du point~(2) du théorème~2 est la projection orthogonale de
 $\bigl(v(t),v(\sigma t),v(\sigma^2 t)\bigr)$ sur ce plan
 (figure~\ref{fig:E-orbit}).
 
