@@ -96,7 +96,7 @@ symbolique indépendante du triangle.
 \section{Exemples}
 
 \begin{indraft}
-Les quatre constructions de cette section sont définies dans le document~0,
+Les trois constructions de cette section sont définies dans le document~0,
 section~2 (\emph{Exemples de constructions}), avec le repère $(A_0;u,v)$ et les
 coordonnées $x(\lambda)$, $y(\lambda)$ de $A'-A_0$ qui y sont introduits~; $O$
 est pris pour origine. Pour toute construction, l'aire radiale vaut
@@ -157,120 +157,10 @@ $\pi/2$ fois celle de la construction circulaire.
 
 \end{indraft}
 
-\subsection{Ellipses orientées par \texorpdfstring{$(OA)$}{(OA)} à aires compensées}
-
 \begin{indraft}
-La construction est définie dans le document~0, sous-section~2.4 (définition, figure et emboîtement).
-
-\begin{qabox}{Quel est le lien entre $b$ et l'allongement des ellipses~?}
-Le rapport du demi-axe perpendiculaire à $(OA)$ au demi-axe porté par $(OA)$
-vaut~$b$~: l'ellipse est allongée perpendiculairement à $(OA)$ si $b>1$, selon
-$(OA)$ si $b<1$, et c'est un disque si $b=1$. Comme $1/b=1+h$, on a $b=1$ si
-et seulement si $h=0$, c'est-à-dire $A=B$ ou un angle droit en $A$ ou en~$C$~;
-sinon, $b>1$ si et seulement si $A<B$. L'allongement $\max(b,1/b)$ est
-contrôlé par~$\lvert h\rvert$~: dans un triangle aigu, $\lvert A-B\rvert<\pi/2$,
-donc $\lvert h\rvert<\varepsilon\pi/2$ et l'allongement est inférieur à
-$1/(1-\varepsilon\pi/2)\approx1{,}46$~; dans un triangle obtus, il ne reste que
-$\lvert h\rvert<\varepsilon\pi$, ce qui donne
-$1/(1-\varepsilon\pi)\approx2{,}69$. Numériquement, sur une grille de pas
-$1^\circ$, l'allongement maximal vaut environ $1{,}20$ pour les triangles aigus
-($B$ proche d'un angle droit) et environ $1{,}47$ pour les triangles obtus
-(triangles presque aplatis)~; c'est pourquoi la figure du document~0, sous-section~2.4, utilise un
-triangle obtus. Pour le triangle aigu scalène $(2\pi/9,4\pi/9,\pi/3)$,
-$b\approx1{,}135$ (figure~\ref{fig:ellipses-compensation-acute}).
-
-\begin{center}
-\IfFileExists{figures/questions/fig_ellipses_compensation_acute.pdf}{%
-  \includegraphics[width=0.55\linewidth]{questions/fig_ellipses_compensation_acute.pdf}%
-}{%
-  \fbox{\parbox{0.55\linewidth}{\centering\small
-    Figure \texttt{fig\_ellipses\_compensation\_acute.pdf} non encore générée.}}%
-}
-\captionof{figure}{Même construction pour le triangle aigu scalène $(2\pi/9,4\pi/9,\pi/3)$, avec $b(A,B,C)\approx1{,}135$ et $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/questions/fig_ellipses_compensation_acute.ipynb}{open in Colab}.}
-\label{fig:ellipses-compensation-acute}
-\end{center}
-\end{qabox}
-
-
-\textbf{Limite.} $r(\lambda)/\lambda\to1$, donc $K_A(\lambda)/\lambda$ converge
-vers l'ellipse de centre~$O$ de demi-axes $1$ selon $(OA)$ et~$b$, d'aire
-$\pi b(A,B,C)=\pi/(1+h(A,B,C))$. Les aires symboliques dépendent du triangle et
-du sommet~: pour le triangle $(\pi/6,23\pi/36,7\pi/36)$, les rapports en $A$,
-$B$, $C$ valent environ $1{,}318$, $0{,}844$ et $0{,}988$. Pourtant,
-\[
-\lvert\sin 2B\rvert\,h(A,B,C)+\lvert\sin 2C\rvert\,h(B,C,A)+\lvert\sin 2A\rvert\,h(C,A,B)
-=\varepsilon P\bigl[(A-B)+(B-C)+(C-A)\bigr]=0,
-\]
-avec $P=\lvert\sin 2A\sin 2B\sin 2C\rvert$, de sorte que
-\[
-\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}
-=\frac{1}{2\pi}\bigl(\lvert\sin 2B\rvert(1+h(A,B,C))+\lvert\sin 2C\rvert(1+h(B,C,A))
-+\lvert\sin 2A\rvert(1+h(C,A,B))\bigr)
-=\lim_{\lambda\to+\infty}\lambda\,\mathcal{S}.
-\]
-La limite est exactement celle de la construction circulaire, bien que les
-aires symboliques ne soient pas constantes~: les écarts aux trois sommets se
-compensent.
-
-\begin{qabox}{Comment rendre les formes symboliques plus distinctes aux trois sommets~?}
-Pour le triangle $(2\pi/9,4\pi/9,\pi/3)$, les rapports $b(B,C,A)$ et $b(C,A,B)$
-sont proches de~$1$~: en~$B$ et en~$C$, les formes symboliques se distinguent à
-peine du disque unité (sous-section~2.5). La compensation n'utilise que le fait
-que les trois différences $A-B$, $B-C$, $C-A$ ont une somme nulle. Elle est donc
-conservée si l'on remplace $A-B$ par $g(A)-g(B)$, pour toute fonction~$g$ sur
-$[0,\pi]$~:
-\[
-h_g(A,B,C)=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,\bigl(g(A)-g(B)\bigr),\qquad
-b_g(A,B,C)=\frac{1}{1+h_g(A,B,C)},
-\]
-puisque
-$\lvert\sin 2B\rvert\,h_g(A,B,C)+\lvert\sin 2C\rvert\,h_g(B,C,A)+\lvert\sin 2A\rvert\,h_g(C,A,B)
-=\varepsilon P\bigl[(g(A)-g(B))+(g(B)-g(C))+(g(C)-g(A))\bigr]=0$.
-Avec $g(x)=x$, on retrouve le rapport~$b$ ci-dessus. Une fonction qui varie vite
-autour de~$\pi/3$, jointe à un $\varepsilon$ plus grand, éloigne davantage les
-rapports de~$1$~; on prend
-\[
-g(x)=\sin\Bigl(\tfrac32\bigl(x-\tfrac\pi3\bigr)\Bigr)=-\cos\tfrac{3x}{2},\qquad
-\varepsilon=0{,}6 .
-\]
-Pour le triangle $(2\pi/9,4\pi/9,\pi/3)$, $g(2\pi/9)=-\tfrac12$, $g(\pi/3)=0$,
-$g(4\pi/9)=\tfrac12$, donc
-\[
-b_g(A,B,C)=\frac{1}{1-\varepsilon\frac{\sqrt3}{2}\sin\frac{4\pi}{9}},\qquad
-b_g(B,C,A)=\frac{1}{1+\frac{\varepsilon}{2}\sin\frac{\pi}{9}\sin\frac{4\pi}{9}},\qquad
-b_g(C,A,B)=\frac{1}{1+\varepsilon\frac{\sqrt3}{4}\sin\frac{\pi}{9}}.
-\]
-
-\textbf{Le rapport $b_g$ est défini.} Montrons que $1+h_g(A,B,C)>0$~; les autres
-sommets s'en déduisent par permutation circulaire. Si $g(A)\ge g(B)$, alors
-$h_g\ge0$. Sinon, comme $\lvert\sin 2C\rvert\le1$ et $g(B)\le1$,
-$g(B)-g(A)\le1+\cos\tfrac{3A}{2}=2\cos^2\tfrac{3A}{4}$, donc
-$h_g(A,B,C)\ge-\varepsilon f(A)$ avec $f(A)=2\lvert\sin 2A\rvert\cos^2\tfrac{3A}{4}$.
-Sur $[0,\pi/4]$, $\sin 2A$ croît et $\cos^2\tfrac{3A}{4}$ décroît~; sur un
-intervalle $[a,b]\subset[0,\pi/4]$, on a donc $f\le2\sin 2b\,\cos^2\tfrac{3a}{4}$~;
-sur $[\pi/4,\pi/2]$, $f\le2\cos^2\tfrac{3\pi}{16}$~; sur $[\pi/2,\pi]$,
-$\cos^2\tfrac{3A}{4}\le\tfrac12$, donc $f\le1$~:
-\begin{center}
-\begin{tabular}{lll}
-intervalle & majorant & valeur\\\hline
-$[0\,;\,0{,}4]$ & $2\sin 0{,}8$ & $1{,}435$\\
-$[0{,}4\,;\,0{,}5]$ & $2\sin 1\,\cos^2 0{,}3$ & $1{,}536$\\
-$[0{,}5\,;\,0{,}6]$ & $2\sin 1{,}2\,\cos^2 0{,}375$ & $1{,}614$\\
-$[0{,}6\,;\,\pi/4]$ & $2\cos^2 0{,}45$ & $1{,}622$\\
-$[\pi/4\,;\,\pi/2]$ & $2\cos^2\frac{3\pi}{16}$ & $1{,}383$\\
-$[\pi/2\,;\,\pi]$ & $1$ & $1$
-\end{tabular}
-\end{center}
-Donc $f\le1{,}622$ et $h_g\ge-0{,}6\times1{,}622=-0{,}973>-1$. Numériquement, la
-condition $1+h_g>0$ reste vraie jusqu'à $\varepsilon\approx0{,}697$.
-
-Ce rapport $b_g$ est utilisé pour la figure et l'animation de ces ellipses dans
-la sous-section~2.5.
-\end{qabox}
-
 \textbf{Conclusion des exemples.} La limite peut être proportionnelle ou non
 à celle de la construction circulaire, y compris avec des aires symboliques
-variables (sous-section~2.4). D'après le théorème de la section~3, seules
+variables (encadré qui suit le théorème~2, section~3). D'après les théorèmes de la section~3, seules
 comptent les aires des formes symboliques, à travers l'équation~(E).
 \end{indraft}
 
@@ -428,9 +318,9 @@ tailles varient.
 \label{fig:sym-ellipses-fixed}
 \end{figure}
 
-\textbf{Ellipses orientées par $(OA)$ à aires compensées (sous-section~2.4).}
+\textbf{Ellipses orientées par $(OA)$ à aires compensées (l'encadré qui suit le théorème~2).}
 Pour cette figure et son animation, le rapport~$b$ est remplacé par le
-rapport~$b_g$ de l'encadré de la sous-section~2.4, avec
+rapport~$b_g$ de l'encadré qui suit le théorème~2, avec
 $g(x)=\sin\bigl(\tfrac32(x-\tfrac\pi3)\bigr)$ et $\varepsilon=0{,}6$, ce qui rend les
 trois formes symboliques plus distinctes. La forme symbolique en~$A$ est
 l'ellipse de centre~$O_\infty$ de demi-axes $1$ sur~$(OA)$ et $b_g(A,B,C)$~; les
@@ -444,7 +334,7 @@ de~$\lambda\mathcal{F}$.
   \fbox{\parbox{0.9\textwidth}{\centering\small
     Figure \texttt{fig\_sym\_ellipses\_compensation.pdf} not yet generated.}}%
 }
-\caption{Ellipses orientées par $(OA)$ à aires compensées, rapport~$b_g$ de l'encadré de la sous-section~2.4, triangle $(2\pi/9,4\pi/9,\pi/3)$~: $\lambda=1{,}4$ (à gauche), formes symboliques (à droite). Notebook (animation)~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_ellipses_compensation.ipynb}{open in Colab}.}
+\caption{Ellipses orientées par $(OA)$ à aires compensées, rapport~$b_g$ de l'encadré qui suit le théorème~2, triangle $(2\pi/9,4\pi/9,\pi/3)$~: $\lambda=1{,}4$ (à gauche), formes symboliques (à droite). Notebook (animation)~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_ellipses_compensation.ipynb}{open in Colab}.}
 \label{fig:sym-ellipses-compensation}
 \end{figure}
 
@@ -619,6 +509,145 @@ comme dans la démonstration du corollaire ci-dessous, $K_A(\lambda)/\lambda$ co
 centre~$O$ de demi-axes $1$ selon $(OA)$ et $b$, d'aire $\pi b=a$.
 \end{proof}
 
+\begin{qabox}{(P) peut-elle être vérifiée avec des aires symboliques non constantes~?}
+Oui. La construction suivante réalise le théorème~2 avec une aire symbolique qui dépend du triangle et du sommet~; $O$ est pris pour origine, avec le repère $(A_0;u,v)$ du document~0, section~2.
+
+\textbf{Construction.} Soient $\varepsilon=0{,}2$ et
+\[
+b(A,B,C)=\frac{1}{1+h(A,B,C)},\qquad
+h(A,B,C)=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,(A-B).
+\]
+$K_A(\lambda)$ est l'ellipse de centre~$A_0$, d'axe porté par $(OA)$, de
+demi-axes dans le rapport $b(A,B,C)$ (le second perpendiculaire à $(OA)$),
+dont le bord passe par~$A'$ (figure~\ref{fig:ellipses-compensation})~; $K_B$ et
+$K_C$ sont définis de même avec $b(B,C,A)$ et $b(C,A,B)$. Comme
+$\lvert h\rvert\le\varepsilon\pi<1$, le rapport $b$ est compris entre
+$1/(1+\varepsilon\pi)\approx0{,}61$ et $1/(1-\varepsilon\pi)\approx2{,}69$. Les
+ellipses sont symétriques par rapport à $(OA)$ et $b$ ne dépend que des
+angles, donc la construction est compatible avec les similitudes.
+
+\begin{center}
+\IfFileExists{figures/fig_ellipses_compensation.pdf}{%
+  \includegraphics[width=0.55\linewidth]{fig_ellipses_compensation.pdf}%
+}{%
+  \fbox{\parbox{0.55\linewidth}{\centering\small
+    Figure \texttt{fig\_ellipses\_compensation.pdf} non encore générée.}}%
+}
+\captionof{figure}{Ellipses de centre $A_0$, d'axe porté par $(OA)$, d'axes dans le rapport $b(A,B,C)\approx1{,}318$, passant par $A$ et par $A'$, pour le triangle $(\pi/6,23\pi/36,7\pi/36)$ et $\lambda=1{,}4$. Notebook~: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/fig_ellipses_compensation.ipynb}{ouvrir dans Colab}.}
+\label{fig:ellipses-compensation}
+\end{center}
+
+\textbf{Emboîtement.} Avec les notations du document~0, sous-section~2.3, le demi-axe
+porté par $(OA)$ vaut $r(\lambda)$ avec $r(\lambda)^2=(\lambda+c_1)^2+c_2^2/b^2$~;
+comme $c_1+1>0$, $r$ est croissant, et les ellipses sont emboîtées pour tout
+triangle.
+
+\textbf{Limite.} $r(\lambda)/\lambda\to1$, donc $K_A(\lambda)/\lambda$ converge
+vers l'ellipse de centre~$O$ de demi-axes $1$ selon $(OA)$ et~$b$, d'aire
+$\pi b(A,B,C)=\pi/(1+h(A,B,C))$. Les aires symboliques dépendent du triangle et
+du sommet~: pour le triangle $(\pi/6,23\pi/36,7\pi/36)$, les rapports en $A$,
+$B$, $C$ valent environ $1{,}318$, $0{,}844$ et $0{,}988$. Pourtant,
+\[
+\lvert\sin 2B\rvert\,h(A,B,C)+\lvert\sin 2C\rvert\,h(B,C,A)+\lvert\sin 2A\rvert\,h(C,A,B)
+=\varepsilon P\bigl[(A-B)+(B-C)+(C-A)\bigr]=0,
+\]
+avec $P=\lvert\sin 2A\sin 2B\sin 2C\rvert$, de sorte que
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}
+=\frac{1}{2\pi}\bigl(\lvert\sin 2B\rvert(1+h(A,B,C))+\lvert\sin 2C\rvert(1+h(B,C,A))
++\lvert\sin 2A\rvert(1+h(C,A,B))\bigr)
+=\lim_{\lambda\to+\infty}\lambda\,\mathcal{S}.
+\]
+La limite est exactement celle de la construction circulaire, bien que les
+aires symboliques ne soient pas constantes~: les écarts aux trois sommets se
+compensent.
+\end{qabox}
+
+\begin{qabox}{Quel est le lien entre $b$ et l'allongement des ellipses~?}
+Le rapport du demi-axe perpendiculaire à $(OA)$ au demi-axe porté par $(OA)$
+vaut~$b$~: l'ellipse est allongée perpendiculairement à $(OA)$ si $b>1$, selon
+$(OA)$ si $b<1$, et c'est un disque si $b=1$. Comme $1/b=1+h$, on a $b=1$ si
+et seulement si $h=0$, c'est-à-dire $A=B$ ou un angle droit en $A$ ou en~$C$~;
+sinon, $b>1$ si et seulement si $A<B$. L'allongement $\max(b,1/b)$ est
+contrôlé par~$\lvert h\rvert$~: dans un triangle aigu, $\lvert A-B\rvert<\pi/2$,
+donc $\lvert h\rvert<\varepsilon\pi/2$ et l'allongement est inférieur à
+$1/(1-\varepsilon\pi/2)\approx1{,}46$~; dans un triangle obtus, il ne reste que
+$\lvert h\rvert<\varepsilon\pi$, ce qui donne
+$1/(1-\varepsilon\pi)\approx2{,}69$. Numériquement, sur une grille de pas
+$1^\circ$, l'allongement maximal vaut environ $1{,}20$ pour les triangles aigus
+($B$ proche d'un angle droit) et environ $1{,}47$ pour les triangles obtus
+(triangles presque aplatis)~; c'est pourquoi la figure~\ref{fig:ellipses-compensation} utilise un
+triangle obtus. Pour le triangle aigu scalène $(2\pi/9,4\pi/9,\pi/3)$,
+$b\approx1{,}135$ (figure~\ref{fig:ellipses-compensation-acute}).
+
+\begin{center}
+\IfFileExists{figures/questions/fig_ellipses_compensation_acute.pdf}{%
+  \includegraphics[width=0.55\linewidth]{questions/fig_ellipses_compensation_acute.pdf}%
+}{%
+  \fbox{\parbox{0.55\linewidth}{\centering\small
+    Figure \texttt{fig\_ellipses\_compensation\_acute.pdf} non encore générée.}}%
+}
+\captionof{figure}{Même construction pour le triangle aigu scalène $(2\pi/9,4\pi/9,\pi/3)$, avec $b(A,B,C)\approx1{,}135$ et $\lambda=1{,}4$. Notebook: \href{https://colab.research.google.com/github/StarFrizzy/MFG-docfigures/blob/main/4-asymptotic-theorem/notebooks/questions/fig_ellipses_compensation_acute.ipynb}{open in Colab}.}
+\label{fig:ellipses-compensation-acute}
+\end{center}
+\end{qabox}
+
+\begin{qabox}{Comment rendre les formes symboliques plus distinctes aux trois sommets~?}
+Pour le triangle $(2\pi/9,4\pi/9,\pi/3)$, les rapports $b(B,C,A)$ et $b(C,A,B)$
+sont proches de~$1$~: en~$B$ et en~$C$, les formes symboliques se distinguent à
+peine du disque unité (sous-section~2.4). La compensation n'utilise que le fait
+que les trois différences $A-B$, $B-C$, $C-A$ ont une somme nulle. Elle est donc
+conservée si l'on remplace $A-B$ par $g(A)-g(B)$, pour toute fonction~$g$ sur
+$[0,\pi]$~:
+\[
+h_g(A,B,C)=\varepsilon\,\lvert\sin 2A\,\sin 2C\rvert\,\bigl(g(A)-g(B)\bigr),\qquad
+b_g(A,B,C)=\frac{1}{1+h_g(A,B,C)},
+\]
+puisque
+$\lvert\sin 2B\rvert\,h_g(A,B,C)+\lvert\sin 2C\rvert\,h_g(B,C,A)+\lvert\sin 2A\rvert\,h_g(C,A,B)
+=\varepsilon P\bigl[(g(A)-g(B))+(g(B)-g(C))+(g(C)-g(A))\bigr]=0$.
+Avec $g(x)=x$, on retrouve le rapport~$b$ ci-dessus. Une fonction qui varie vite
+autour de~$\pi/3$, jointe à un $\varepsilon$ plus grand, éloigne davantage les
+rapports de~$1$~; on prend
+\[
+g(x)=\sin\Bigl(\tfrac32\bigl(x-\tfrac\pi3\bigr)\Bigr)=-\cos\tfrac{3x}{2},\qquad
+\varepsilon=0{,}6 .
+\]
+Pour le triangle $(2\pi/9,4\pi/9,\pi/3)$, $g(2\pi/9)=-\tfrac12$, $g(\pi/3)=0$,
+$g(4\pi/9)=\tfrac12$, donc
+\[
+b_g(A,B,C)=\frac{1}{1-\varepsilon\frac{\sqrt3}{2}\sin\frac{4\pi}{9}},\qquad
+b_g(B,C,A)=\frac{1}{1+\frac{\varepsilon}{2}\sin\frac{\pi}{9}\sin\frac{4\pi}{9}},\qquad
+b_g(C,A,B)=\frac{1}{1+\varepsilon\frac{\sqrt3}{4}\sin\frac{\pi}{9}}.
+\]
+
+\textbf{Le rapport $b_g$ est défini.} Montrons que $1+h_g(A,B,C)>0$~; les autres
+sommets s'en déduisent par permutation circulaire. Si $g(A)\ge g(B)$, alors
+$h_g\ge0$. Sinon, comme $\lvert\sin 2C\rvert\le1$ et $g(B)\le1$,
+$g(B)-g(A)\le1+\cos\tfrac{3A}{2}=2\cos^2\tfrac{3A}{4}$, donc
+$h_g(A,B,C)\ge-\varepsilon f(A)$ avec $f(A)=2\lvert\sin 2A\rvert\cos^2\tfrac{3A}{4}$.
+Sur $[0,\pi/4]$, $\sin 2A$ croît et $\cos^2\tfrac{3A}{4}$ décroît~; sur un
+intervalle $[a,b]\subset[0,\pi/4]$, on a donc $f\le2\sin 2b\,\cos^2\tfrac{3a}{4}$~;
+sur $[\pi/4,\pi/2]$, $f\le2\cos^2\tfrac{3\pi}{16}$~; sur $[\pi/2,\pi]$,
+$\cos^2\tfrac{3A}{4}\le\tfrac12$, donc $f\le1$~:
+\begin{center}
+\begin{tabular}{lll}
+intervalle & majorant & valeur\\\hline
+$[0\,;\,0{,}4]$ & $2\sin 0{,}8$ & $1{,}435$\\
+$[0{,}4\,;\,0{,}5]$ & $2\sin 1\,\cos^2 0{,}3$ & $1{,}536$\\
+$[0{,}5\,;\,0{,}6]$ & $2\sin 1{,}2\,\cos^2 0{,}375$ & $1{,}614$\\
+$[0{,}6\,;\,\pi/4]$ & $2\cos^2 0{,}45$ & $1{,}622$\\
+$[\pi/4\,;\,\pi/2]$ & $2\cos^2\frac{3\pi}{16}$ & $1{,}383$\\
+$[\pi/2\,;\,\pi]$ & $1$ & $1$
+\end{tabular}
+\end{center}
+Donc $f\le1{,}622$ et $h_g\ge-0{,}6\times1{,}622=-0{,}973>-1$. Numériquement, la
+condition $1+h_g>0$ reste vraie jusqu'à $\varepsilon\approx0{,}697$.
+
+Ce rapport $b_g$ est utilisé pour la figure et l'animation de ces ellipses dans
+la sous-section~2.4.
+\end{qabox}
+
 \begin{corollary}[Aire constante]
 Toute construction par un convexe~$K_0$ orientée
 par $(OX)$ vérifie~(H) avec $a\equiv\operatorname{Aire}(K_0)$, et vérifie~(P)
@@ -688,7 +717,7 @@ signifie qu'une forme symbolique plus petite que $\pi/\rho$ en un sommet ($u>0$)
 équilibrée par des formes plus grandes aux autres ($u<0$), en proportion de ces
 aires. Deux choix de~$v$ illustrent la formule. Avec
 $v=\varepsilon\,\lvert\sin 2x\,\sin 2z\rvert\,(x-y)$, $v$ vérifie déjà~(E), la
-fraction est nulle et $f=v$~: c'est la solution de la sous-section~2.4
+fraction est nulle et $f=v$~: c'est la solution de l'encadré qui suit le théorème~2
 (figure~\ref{fig:E-compensation}). Elle s'annule sur les droites $x=y$,
 $x=\pi/2$ et $z=\pi/2$, mais pas sur la droite $y=\pi/2$, et prend ses plus
 grandes valeurs près des triangles très obtus.
@@ -713,7 +742,7 @@ f=x-\lvert\sin 2y\rvert\,\frac{x\,\lvert\sin 2y\rvert+y\,\lvert\sin 2z\rvert+z\,
 $f=v=x$~; au triangle équilatéral, $f=0$, comme l'impose~(E)~; près des formes
 dégénérées où les trois sinus s'annulent ensemble, comme $(\pi/2,\pi/2,0)$, le
 dénominateur devient petit et $f$ varie brutalement. Un $v$ quelconque donne donc
-une solution bien moins régulière que celle de la sous-section~2.4, qui est un
+une solution bien moins régulière que celle de l'encadré qui suit le théorème~2, qui est un
 choix particulièrement simple puisque $v$ y vérifiait déjà~(E).
 
 \begin{center}
