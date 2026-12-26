@@ -1,7 +1,7 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  18 DEC 2026 13:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  26 DEC 2026 18:52
 entering extended mode
-**mfg_4_asymptotic_theorem_fr.tex
-(./mfg_4_asymptotic_theorem_fr.tex
+**mfc_4_asymptotic_theorem_fr.tex
+(./mfc_4_asymptotic_theorem_fr.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
@@ -20,7 +20,7 @@ File: size10.clo 2023/05/17 v1.4n Standard LaTeX file (size option)
 \abovecaptionskip=\skip48
 \belowcaptionskip=\skip49
 \bibindent=\dimen140
-) (./mfg_preamble.tex
+) (./mfc_preamble.tex
 (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
 Package: geometry 2020/01/02 v5.9 Page Geometry
 
@@ -669,7 +669,7 @@ Package: changebar 2024/01/09 v3.7d Indicate changes with marginal bars
 \cb@even@right=\dimen279
 \cb@writexy=\write4
 \cb@readxy=\read3
-\openout4 = `mfg_4_asymptotic_theorem_fr.cb2'.
+\openout4 = `mfc_4_asymptotic_theorem_fr.cb2'.
 
 \changebarwidth=\skip58
 \deletebarwidth=\skip59
@@ -677,7 +677,7 @@ Package: changebar 2024/01/09 v3.7d Indicate changes with marginal bars
 \c@changebargrey=\count322
 \cb@write=\write5
 \cb@read=\read4
-\openout5 = `mfg_4_asymptotic_theorem_fr.cb'.
+\openout5 = `mfc_4_asymptotic_theorem_fr.cb'.
 
 )
 (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
@@ -742,7 +742,7 @@ Package: marginnote 2018/08/09 1.4b non floating margin notes for LaTeX
 )
 \c@mfgeditnote=\count327
 )
-(./mfg_draft.tex (/usr/share/texlive/texmf-dist/tex/latex/psnfss/pifont.sty
+(./mfc_draft.tex (/usr/share/texlive/texmf-dist/tex/latex/psnfss/pifont.sty
 Package: pifont 2020/03/25 PSNFSS-v9.3 Pi font support (SPQR) 
 LaTeX Font Info:    Trying to load font information for U+pzd on input line 63.
 
@@ -756,7 +756,8 @@ LaTeX Font Info:    Trying to load font information for U+psy on input line 64.
 (/usr/share/texlive/texmf-dist/tex/latex/psnfss/upsy.fd
 File: upsy.fd 2001/06/04 font definitions for U/psy.
 )))
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 33
+\c@theorem=\count328
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 34
 .
 
 (/usr/share/texmf/tex/latex/lm/t1lmr.fd
@@ -764,30 +765,30 @@ File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count328
+\l__color_backend_stack_int=\count329
 \l__pdf_internal_box=\box79
 )
-(./mfg_4_asymptotic_theorem_fr.aux)
-\openout1 = `mfg_4_asymptotic_theorem_fr.aux'.
+(./mfc_4_asymptotic_theorem_fr.aux)
+\openout1 = `mfc_4_asymptotic_theorem_fr.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 33.
-LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -825,16 +826,16 @@ LaTeX Font Info:    ... okay on input line 33.
 
 (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count329
+\scratchcounter=\count330
 \scratchdimen=\dimen281
 \scratchbox=\box80
-\nofMPsegments=\count330
-\nofMParguments=\count331
+\nofMPsegments=\count331
+\nofMParguments=\count332
 \everyMPshowfont=\toks46
-\MPscratchCnt=\count332
+\MPscratchCnt=\count333
 \MPscratchDim=\dimen282
-\MPnumerator=\count333
-\makeMPintoPDFobject=\count334
+\MPnumerator=\count334
+\makeMPintoPDFobject=\count335
 \everyMPtoPDFconversion=\toks47
 ) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
@@ -845,179 +846,270 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring ON on input line 33.
+Package hyperref Info: Link coloring ON on input line 34.
 
-(./mfg_4_asymptotic_theorem_fr.out) (./mfg_4_asymptotic_theorem_fr.out)
+(./mfc_4_asymptotic_theorem_fr.out) (./mfc_4_asymptotic_theorem_fr.out)
 \@outlinefile=\write6
-\openout6 = `mfg_4_asymptotic_theorem_fr.out'.
+\openout6 = `mfc_4_asymptotic_theorem_fr.out'.
 
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 3
-6.
+7.
 
 (/usr/share/texmf/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OML+lmm on input line 3
-6.
+7.
 
 (/usr/share/texmf/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-36.
+37.
 
 (/usr/share/texmf/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-36.
+37.
 
 (/usr/share/texmf/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 36.
+(Font)              <12> on input line 37.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 36.
+(Font)              <8> on input line 37.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 36.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 36.
+(Font)              <6> on input line 37.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 37.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 36.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 37.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 40.
+(Font)              <9> on input line 41.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 40.
+(Font)              <5> on input line 41.
  [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
-dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}]
-LaTeX Font Info:    Trying to load font information for T1+lmss on input line 5
-8.
+dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/sha
+re/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/
+lm-rm.enc}]
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 6
+3.
 
 (/usr/share/texmf/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 60.
+(Font)              <10> on input line 65.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 60.
+(Font)              <7> on input line 65.
+Package marginnote Info: Margin note 2.1 is on absolute page 2 on input line 10
+2.
+Package marginnote Info: right page because not two side mode on input line 102
+.
+Package marginnote Info: xpos seems to be 378.98935pt on input line 102.
  [2
 
 
-{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/
-dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 7
-8.
+{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}] [3
+
+]
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 2
+23.
  (/usr/share/texmf/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-<figures/fig_squares_side.pdf, id=62, 433.62pt x 433.62pt>
-File: figures/fig_squares_side.pdf Graphic file (type pdf)
-<use figures/fig_squares_side.pdf>
-Package pdftex.def Info: figures/fig_squares_side.pdf  used on input line 113.
-(pdftex.def)             Requested size: 266.03474pt x 266.04945pt.
+<figures/fig_path.pdf, id=77, 303.534pt x 433.62pt>
+File: figures/fig_path.pdf Graphic file (type pdf)
+<use figures/fig_path.pdf>
+Package pdftex.def Info: figures/fig_path.pdf  used on input line 258.
+(pdftex.def)             Requested size: 193.47578pt x 276.39105pt.
+ [4{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}]
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 2
+65.
+ (/usr/share/texmf/tex/latex/lm/t1lmtt.fd
+File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+<figures/fig_sym_circle.pdf, id=88, 693.792pt x 346.89601pt>
+File: figures/fig_sym_circle.pdf Graphic file (type pdf)
+<use figures/fig_sym_circle.pdf>
+Package pdftex.def Info: figures/fig_sym_circle.pdf  used on input line 289.
+(pdftex.def)             Requested size: 483.69687pt x 241.8463pt.
 
-[3
-
-{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc} <./figures/fig_squares_side.pd
-f>]
-<figures/fig_ellipses_fixed.pdf, id=99, 433.62pt x 433.62pt>
-File: figures/fig_ellipses_fixed.pdf Graphic file (type pdf)
-<use figures/fig_ellipses_fixed.pdf>
-Package pdftex.def Info: figures/fig_ellipses_fixed.pdf  used on input line 160
+[5 <./figures/fig_path.pdf>]
+<figures/fig_sym_elliptic.pdf, id=118, 693.792pt x 346.89601pt>
+File: figures/fig_sym_elliptic.pdf Graphic file (type pdf)
+<use figures/fig_sym_elliptic.pdf>
+Package pdftex.def Info: figures/fig_sym_elliptic.pdf  used on input line 307.
+(pdftex.def)             Requested size: 483.69687pt x 241.8463pt.
+<figures/fig_sym_squares_side.pdf, id=121, 693.792pt x 346.89601pt>
+File: figures/fig_sym_squares_side.pdf Graphic file (type pdf)
+<use figures/fig_sym_squares_side.pdf>
+Package pdftex.def Info: figures/fig_sym_squares_side.pdf  used on input line 3
+25.
+(pdftex.def)             Requested size: 483.69687pt x 241.8463pt.
+ [6 <./figures/fig_sym_circle.pdf> <./figures/fig_sym_elliptic.pdf>]
+<figures/fig_sym_squares_oa.pdf, id=168, 693.792pt x 346.89601pt>
+File: figures/fig_sym_squares_oa.pdf Graphic file (type pdf)
+<use figures/fig_sym_squares_oa.pdf>
+Package pdftex.def Info: figures/fig_sym_squares_oa.pdf  used on input line 341
 .
-(pdftex.def)             Requested size: 266.03474pt x 266.04945pt.
-<figures/fig_squares_oa.pdf, id=103, 433.62pt x 433.62pt>
-File: figures/fig_squares_oa.pdf Graphic file (type pdf)
-<use figures/fig_squares_oa.pdf>
-Package pdftex.def Info: figures/fig_squares_oa.pdf  used on input line 209.
-(pdftex.def)             Requested size: 266.03474pt x 266.04945pt.
- [4 <./figures/fig_ellipses_fixed.pdf>]
-<figures/fig_ellipses_compensation.pdf, id=139, 433.62pt x 433.62pt>
+(pdftex.def)             Requested size: 483.69687pt x 241.8463pt.
+<figures/fig_sym_ellipses_fixed.pdf, id=171, 693.792pt x 346.89601pt>
+File: figures/fig_sym_ellipses_fixed.pdf Graphic file (type pdf)
+<use figures/fig_sym_ellipses_fixed.pdf>
+Package pdftex.def Info: figures/fig_sym_ellipses_fixed.pdf  used on input line
+ 358.
+(pdftex.def)             Requested size: 483.69687pt x 241.8463pt.
+ [7 <./figures/fig_sym_squares_side.pdf> <./figures/fig_sym_squares_oa.pdf>]
+<figures/fig_sym_ellipses_compensation.pdf, id=220, 693.792pt x 346.89601pt>
+File: figures/fig_sym_ellipses_compensation.pdf Graphic file (type pdf)
+<use figures/fig_sym_ellipses_compensation.pdf>
+Package pdftex.def Info: figures/fig_sym_ellipses_compensation.pdf  used on inp
+ut line 378.
+(pdftex.def)             Requested size: 483.69687pt x 241.8463pt.
+ [8 <./figures/fig_sym_ellipses_fixed.pdf> <./figures/fig_sym_ellipses_compensa
+tion.pdf>]
+Package marginnote Info: Margin note 9.1 is on absolute page 9 on input line 39
+5.
+Package marginnote Info: right page because not two side mode on input line 395
+.
+Package marginnote Info: xpos seems to be 114.25478pt on input line 395.
+ [9
+
+]
+<figures/fig_ellipses_compensation.pdf, id=278, 433.62pt x 433.62pt>
 File: figures/fig_ellipses_compensation.pdf Graphic file (type pdf)
 <use figures/fig_ellipses_compensation.pdf>
 Package pdftex.def Info: figures/fig_ellipses_compensation.pdf  used on input l
-ine 250.
-(pdftex.def)             Requested size: 266.03474pt x 266.04945pt.
- [5 <./figures/fig_squares_oa.pdf>]
-<figures/questions/fig_ellipses_compensation_acute.pdf, id=173, 433.62pt x 433.
+ine 577.
+(pdftex.def)             Requested size: 210.87834pt x 210.88107pt.
+
+Overfull \hbox (35.20288pt too wide) detected at line 595
+\OMS/lmsy/m/n/10 j[] \OT1/lmr/m/n/10 2\OML/lmm/m/it/10 B\OMS/lmsy/m/n/10 j \OML
+/lmm/m/it/10 h\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 A; B; C\OT1/lmr/m/n/10 ) + \OMS
+/lmsy/m/n/10 j[] \OT1/lmr/m/n/10 2\OML/lmm/m/it/10 C\OMS/lmsy/m/n/10 j \OML/lmm
+/m/it/10 h\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 B; C; A\OT1/lmr/m/n/10 ) + \OMS/lms
+y/m/n/10 j[] \OT1/lmr/m/n/10 2\OML/lmm/m/it/10 A\OMS/lmsy/m/n/10 j \OML/lmm/m/i
+t/10 h\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 C; A; B\OT1/lmr/m/n/10 ) = \OML/lmm/m/i
+t/10 "P[]\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 A \OMS/lmsy/m/n/10 ^^@ \OML/lmm/m/it
+/10 B\OT1/lmr/m/n/10 ) + (\OML/lmm/m/it/10 B \OMS/lmsy/m/n/10 ^^@ \OML/lmm/m/it
+/10 C\OT1/lmr/m/n/10 ) + (\OML/lmm/m/it/10 C \OMS/lmsy/m/n/10 ^^@ \OML/lmm/m/it
+/10 A\OT1/lmr/m/n/10 )[] = 0\OML/lmm/m/it/10 ;
+ []
+
+
+Overfull \hbox (66.5415pt too wide) detected at line 602
+[] \OML/lmm/m/it/10 ^^U \OMS/lmsy/m/n/10 F \OT1/lmr/m/n/10 = [][]\OMS/lmsy/m/n/
+10 j[] \OT1/lmr/m/n/10 2\OML/lmm/m/it/10 B\OMS/lmsy/m/n/10 j\OT1/lmr/m/n/10 (1 
++ \OML/lmm/m/it/10 h\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 A; B; C\OT1/lmr/m/n/10 ))
+ + \OMS/lmsy/m/n/10 j[] \OT1/lmr/m/n/10 2\OML/lmm/m/it/10 C\OMS/lmsy/m/n/10 j\O
+T1/lmr/m/n/10 (1 + \OML/lmm/m/it/10 h\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 B; C; A\
+OT1/lmr/m/n/10 )) + \OMS/lmsy/m/n/10 j[] \OT1/lmr/m/n/10 2\OML/lmm/m/it/10 A\OM
+S/lmsy/m/n/10 j\OT1/lmr/m/n/10 (1 + \OML/lmm/m/it/10 h\OT1/lmr/m/n/10 (\OML/lmm
+/m/it/10 C; A; B\OT1/lmr/m/n/10 ))[] = [] \OML/lmm/m/it/10 ^^U \OMS/lmsy/m/n/10
+ S\OML/lmm/m/it/10 :
+ []
+
+[10]
+<figures/questions/fig_ellipses_compensation_acute.pdf, id=289, 433.62pt x 433.
 62pt>
 File: figures/questions/fig_ellipses_compensation_acute.pdf Graphic file (type 
 pdf)
 <use figures/questions/fig_ellipses_compensation_acute.pdf>
 Package pdftex.def Info: figures/questions/fig_ellipses_compensation_acute.pdf 
- used on input line 278.
+ used on input line 631.
 (pdftex.def)             Requested size: 210.87834pt x 210.88107pt.
-[6 <./figures/fig_ellipses_compensation.pdf> <./figures/questions/fig_ellipses_
-compensation_acute.pdf>] [7] [8
+ [11 <./figures/fig_ellipses_compensation.pdf>]
+Overfull \hbox (54.82816pt too wide) detected at line 664
+\OML/lmm/m/it/10 b[]\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 A; B; C\OT1/lmr/m/n/10 ) 
+= []\OML/lmm/m/it/10 ;  b[]\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 B; C; A\OT1/lmr/m/
+n/10 ) = []\OML/lmm/m/it/10 ;  b[]\OT1/lmr/m/n/10 (\OML/lmm/m/it/10 C; A; B\OT1
+/lmr/m/n/10 ) = []\OML/lmm/m/it/10 :
+ []
 
-]
-<figures/questions/fig_E_orbit.pdf, id=246, 505.89pt x 469.755pt>
+[12 <./figures/questions/fig_ellipses_compensation_acute.pdf>]
+<figures/questions/fig_E_orbit.pdf, id=351, 505.89pt x 469.755pt>
 File: figures/questions/fig_E_orbit.pdf Graphic file (type pdf)
 <use figures/questions/fig_E_orbit.pdf>
 Package pdftex.def Info: figures/questions/fig_E_orbit.pdf  used on input line 
-533.
+746.
 (pdftex.def)             Requested size: 210.87834pt x 195.81917pt.
- [9]
-<figures/questions/fig_E_compensation.pdf, id=258, 476.98201pt x 433.62pt>
+<figures/questions/fig_E_compensation.pdf, id=355, 476.98201pt x 433.62pt>
 File: figures/questions/fig_E_compensation.pdf Graphic file (type pdf)
 <use figures/questions/fig_E_compensation.pdf>
 Package pdftex.def Info: figures/questions/fig_E_compensation.pdf  used on inpu
-t line 560.
+t line 773.
 (pdftex.def)             Requested size: 210.87834pt x 191.70647pt.
-<figures/questions/fig_E_projection.pdf, id=262, 903.375pt x 404.712pt>
+<figures/questions/fig_E_projection.pdf, id=359, 903.375pt x 404.712pt>
 File: figures/questions/fig_E_projection.pdf Graphic file (type pdf)
 <use figures/questions/fig_E_projection.pdf>
 Package pdftex.def Info: figures/questions/fig_E_projection.pdf  used on input 
-line 583.
+line 796.
 (pdftex.def)             Requested size: 364.24123pt x 163.18494pt.
- [10 <./figures/questions/fig_E_orbit.pdf> <./figures/questions/fig_E_compensat
-ion.pdf>] [11 <./figures/questions/fig_E_projection.pdf>] [12
+ [13 <./figures/questions/fig_E_orbit.pdf>] [14 <./figures/questions/fig_E_comp
+ensation.pdf> <./figures/questions/fig_E_projection.pdf>] [15] [16
 
-] (./mfg_4_asymptotic_theorem_fr.aux)
+] [17
+
+] [18
+
+
+]
+(./mfc_4_asymptotic_theorem_fr.toc)
+\tf@toc=\write7
+\openout7 = `mfc_4_asymptotic_theorem_fr.toc'.
+
+ [19
+
+
+] (./mfc_4_asymptotic_theorem_fr.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
-Package rerunfilecheck Info: File `mfg_4_asymptotic_theorem_fr.out' has not cha
+Package rerunfilecheck Info: File `mfc_4_asymptotic_theorem_fr.out' has not cha
 nged.
-(rerunfilecheck)             Checksum: EB67DE1F29147467F778C0F2B65F8FE6;1269.
+(rerunfilecheck)             Checksum: 721A9BAA110DC2124ACA6A74EAEBD41E;1329.
  ) 
 Here is how much of TeX's memory you used:
- 25592 strings out of 476106
- 507254 string characters out of 5793933
- 1951975 words of memory out of 5000000
- 47093 multiletter control sequences out of 15000+600000
- 631324 words of font info for 91 fonts, out of 8000000 for 9000
+ 25750 strings out of 476106
+ 510706 string characters out of 5793933
+ 1947975 words of memory out of 5000000
+ 47231 multiletter control sequences out of 15000+600000
+ 631643 words of font info for 92 fonts, out of 8000000 for 9000
  59 hyphenation exceptions out of 8191
- 104i,12n,104p,564b,1079s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 104i,12n,104p,687b,1079s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/ty
 pe1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx9.pfb></us
 r/share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/pu
 blic/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi12.pfb></usr/sha
-re/texmf/fonts/type1/public/lm/lmmi7.pfb></usr/share/texmf/fonts/type1/public/l
-m/lmmi9.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf
-/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr17.
-pfb></usr/share/texmf/fonts/type1/public/lm/lmr7.pfb></usr/share/texmf/fonts/ty
-pe1/public/lm/lmr9.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr
-/share/texmf/fonts/type1/public/lm/lmssbx10.pfb></usr/share/texmf/fonts/type1/p
-ublic/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy7.pfb></usr/sha
-re/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/urw/zapfding/uzdr.pfb>
-Output written on mfg_4_asymptotic_theorem_fr.pdf (12 pages, 577269 bytes).
+re/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/share/texmf/fonts/type1/public/l
+m/lmmi7.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi9.pfb></usr/share/texmf
+/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.
+pfb></usr/share/texmf/fonts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/t
+ype1/public/lm/lmr7.pfb></usr/share/texmf/fonts/type1/public/lm/lmr9.pfb></usr/
+share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/publ
+ic/lm/lmssbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/sha
+re/texmf/fonts/type1/public/lm/lmsy7.pfb></usr/share/texmf/fonts/type1/public/l
+m/lmsy9.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texl
+ive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/urw/zapfding/uzdr.pfb>
+Output written on mfc_4_asymptotic_theorem_fr.pdf (19 pages, 703029 bytes).
 PDF statistics:
- 496 PDF objects out of 1000 (max. 8388607)
- 292 compressed objects within 3 object streams
- 36 named destinations out of 1000 (max. 500000)
- 109 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 644 PDF objects out of 1000 (max. 8388607)
+ 377 compressed objects within 4 object streams
+ 49 named destinations out of 1000 (max. 500000)
+ 137 words of extra memory for PDF output out of 10000 (max. 10000000)
 
