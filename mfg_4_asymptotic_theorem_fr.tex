@@ -137,6 +137,38 @@ $9\sqrt3=13$, ce qui est faux. La limite n'est donc pas proportionnelle à celle
 de la construction circulaire.
 \end{indraft}
 
+
+\begin{qabox}{Cette limite distingue-t-elle un triangle aigu de son correspondant obtus~?}
+Soit $ABC$ un triangle dont les angles $B$ et~$C$ sont aigus, et $H$ son
+orthocentre. Le triangle $HBC$ a pour angles $(\pi-A,\ \pi/2-C,\ \pi/2-B)$, et
+il est obtus si et seulement si $ABC$ est aigu. Son image par une réflexion a
+pour angles, dans l'ordre des sommets,
+\[
+(A',B',C')=(\pi-A,\ \pi/2-B,\ \pi/2-C).
+\]
+On a $s_A=s(B-C)$, $s_B=s(C-A)$, $s_C=s(A-B)$, où la fonction
+$s(x)=\max\bigl(\lvert\sin x\rvert,\lvert\cos x\rvert\bigr)$ est paire et de
+période~$\pi/2$~; de plus, $\lvert\sin 2x\rvert$ ne change pas quand on
+remplace $x$ par $\pi-x$ ou par $\pi/2-x$. Comme
+\[
+B'-C'=C-B,\qquad C'-A'=(A-C)-\pi/2,\qquad A'-B'=\pi/2-(A-B),
+\]
+les trois termes de la limite sont égaux un à un, et
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A',B',C')
+=\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A,B,C).
+\]
+La limite ne distingue donc pas $ABC$ de l'image de son correspondant
+obtus par une réflexion, bien qu'elle ne soit pas proportionnelle à celle de
+la construction circulaire. Le même calcul vaut pour toute limite de la forme
+$\sum\lvert\sin 2B\rvert\,g(B-C)$, où $g$ est paire et de période~$\pi/2$.
+Pour les ellipses de forme fixe (sous-section suivante), $g$ est de
+période~$\pi$ mais pas~$\pi/2$, et la propriété est fausse~: pour
+$ABC=(70^\circ,60^\circ,50^\circ)$, la limite vaut environ $0{,}672$, alors
+que pour $HBC=(110^\circ,40^\circ,30^\circ)$ elle vaut environ $0{,}391$ ou
+$0{,}414$ selon le nommage des sommets.
+\end{qabox}
+
 \subsection{Ellipses de forme fixe}
 
 \begin{indraft}

@@ -141,6 +141,38 @@ $9\sqrt3=13$, which is false. The limit is therefore not proportional to that
 of the circular construction.
 \end{indraft}
 
+
+\begin{qabox}{Does this limit distinguish an acute triangle from its obtuse counterpart?}
+Let $ABC$ be a triangle whose angles $B$ and~$C$ are acute, and $H$ its
+orthocentre. The triangle $HBC$ has angles $(\pi-A,\ \pi/2-C,\ \pi/2-B)$, and
+it is obtuse if and only if $ABC$ is acute. Its image under a reflection has
+angles, in the order of the vertices,
+\[
+(A',B',C')=(\pi-A,\ \pi/2-B,\ \pi/2-C).
+\]
+We have $s_A=s(B-C)$, $s_B=s(C-A)$, $s_C=s(A-B)$, where the function
+$s(x)=\max\bigl(\lvert\sin x\rvert,\lvert\cos x\rvert\bigr)$ is even and has
+period~$\pi/2$; moreover, $\lvert\sin 2x\rvert$ does not change when $x$ is
+replaced by $\pi-x$ or by $\pi/2-x$. Since
+\[
+B'-C'=C-B,\qquad C'-A'=(A-C)-\pi/2,\qquad A'-B'=\pi/2-(A-B),
+\]
+the three terms of the limit are equal one by one, and
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A',B',C')
+=\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A,B,C).
+\]
+The limit therefore does not distinguish $ABC$ from the image of its obtuse
+counterpart under a reflection, although it is not proportional to that of the
+circular construction. The same computation holds for every limit of the form
+$\sum\lvert\sin 2B\rvert\,g(B-C)$, where $g$ is even and has period~$\pi/2$.
+For ellipses of fixed shape (next subsection), $g$ has period~$\pi$ but
+not~$\pi/2$, and the property fails: for $ABC=(70^\circ,60^\circ,50^\circ)$,
+the limit is approximately $0.672$, whereas for
+$HBC=(110^\circ,40^\circ,30^\circ)$ it is approximately $0.391$ or $0.414$,
+depending on how the vertices are named.
+\end{qabox}
+
 \subsection{Ellipses of fixed shape}
 
 \begin{indraft}
