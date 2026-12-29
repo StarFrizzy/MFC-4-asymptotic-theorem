@@ -717,6 +717,15 @@ ayant un sommet en~$A$, d'aire~$2$ quel que soit le triangle~; la limite vaut
 $\pi/2$ fois celle de la construction circulaire.
 \end{qabox}
 
+\begin{qabox}{Que vaut la limite pour les ellipses orientées par $(OA)$ de forme fixe~?}
+La construction est définie dans le document~0, sous-section~2.7 (définition, figure et emboîtement).
+
+\textbf{Limite.} D'après la proposition «~Forme symbolique~», $K_A(\lambda)/\lambda$
+converge vers l'ellipse de centre~$O$, de demi-axes $1$ selon~$(OA)$ et $b$
+selon la direction perpendiculaire, d'aire~$\pi b$ quel que soit le triangle~;
+la limite vaut $1/b$ fois celle de la construction circulaire.
+\end{qabox}
+
 \textbf{Conclusion des exemples.} La limite peut être proportionnelle ou non
 à celle de la construction circulaire, y compris avec des aires symboliques
 variables (encadré qui suit le théorème~2, sous-section~2.2.2). D'après les théorèmes de la section~2, seules
@@ -941,6 +950,23 @@ sommets~: la forme symbolique est la même pour tout triangle, à rotation près
 }
 \caption{Carrés orientés par $(OA)$, triangle $(2\pi/9,4\pi/9,\pi/3)$~: $\lambda=1{,}4$ (à gauche), formes symboliques (à droite). Notebook (animation)~: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_squares_oa.ipynb}{open in Colab}.}
 \label{fig:sym-squares-oa}
+\end{figure}
+
+\textbf{Ellipses orientées par $(OA)$ de forme fixe (sous-section~2.2.3).} La
+forme symbolique en~$A$ est l'ellipse de centre~$O_\infty$, de demi-axes $1$
+selon~$(OA)$ et $b$ selon la direction perpendiculaire. Le long du parcours, les
+trois ellipses ne font que tourner avec les sommets~: la forme symbolique est la
+même pour tout triangle, à rotation près.
+\begin{figure}[H]
+\centering
+\IfFileExists{figures/fig_sym_ellipses_oa.pdf}{%
+  \includegraphics[width=\textwidth]{fig_sym_ellipses_oa.pdf}%
+}{%
+  \fbox{\parbox{0.9\textwidth}{\centering\small
+    Figure \texttt{fig\_sym\_ellipses\_oa.pdf} non encore générée.}}%
+}
+\caption{Ellipses orientées par $(OA)$ de forme fixe, $b=0{,}5$, triangle $(2\pi/9,4\pi/9,\pi/3)$~: $\lambda=1{,}4$ (à gauche), formes symboliques (à droite). Notebook (animation)~: \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_ellipses_oa.ipynb}{open in Colab}.}
+\label{fig:sym-ellipses-oa}
 \end{figure}
 
 \textbf{Ellipses de forme fixe (sous-section~2.2.2).} La forme symbolique en~$A$
