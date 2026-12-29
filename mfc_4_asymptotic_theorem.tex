@@ -107,110 +107,74 @@ $K_B^\infty$, $K_C^\infty$.}
 
 \end{indraft}
 
-\section{Examples}
+\section{Asymptotic theorems}
+
+\subsection{Theorems related to the axiomatics of constructions}
+
+\subsubsection{Symbolic shapes}
 
 \begin{indraft}
-The three constructions of this section are defined in Document~0, Section~2
-(\emph{Examples of constructions}), with the frame $(A_0;u,v)$ and the
-coordinates $x(\lambda)$, $y(\lambda)$ of $A'-A_0$ introduced there; $O$ is
-taken as origin. For every construction, the radial area is
-$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$: its
-computation in Document~2 involves only $O$, $A$, $A'$ and~$C$, not the
-shapes~$K$. The same holds at $B$ and $C$ by circular permutation.
+\begin{mfgdef}
+\editnote{Definition to be reviewed with the author: the gauge~$g$ of~$K_0$ was introduced without prior discussion; to be explained or rewritten, possibly without the gauge.}
+Let $K_0$ be a compact convex set with non-empty interior, symmetric with
+respect to the origin and to a line $\mathbb{R}e$, where $e$ is a unit vector
+on the boundary of~$K_0$; let $g$ be its gauge,
+$g(z)=\inf\{t>0\mid z\in tK_0\}$. Given a rule~$f$, the \emph{construction by
+$K_0$ oriented by $(OX)$} is defined, for a vertex~$X$ followed by $Y$ and~$Z$,
+by
+\[
+K_X(\lambda)=X_0+r_X(\lambda)\,\rho_X(K_0),\qquad
+X_0=f(Y,Z,O),\qquad r_X(\lambda)=g\bigl(\rho_X^{-1}(X'-X_0)\bigr),
+\]
+where $\rho_X$ is the rotation that maps $e$ to $X-O$; we assume these shapes
+nested in~$\lambda$.
+\end{mfgdef}
+
+\begin{lemma}
+Let $K$ be a compact convex set containing a disc $c+rD$, where $D$ is the
+closed unit disc and $r>0$, and let $L$ be a compact convex set with
+$d_H(K,L)\le\varepsilon<r$. Then, with $t=\varepsilon/r$,
+\[
+(1-t)^2\operatorname{Area}(K)\le\operatorname{Area}(L)\le(1+t)^2\operatorname{Area}(K).
+\]
+\end{lemma}
+
+\begin{proof}
+The hypothesis means $L\subset K+\varepsilon D$ and $K\subset L+\varepsilon D$.
+
+Upper bound. Let $k\in K$ and $b\in D$. Since $c+rb\in K$,
+\[
+k+\varepsilon b-c=(1+t)\Bigl(\tfrac{1}{1+t}(k-c)+\tfrac{t}{1+t}\,rb\Bigr),
+\]
+and the bracket is a convex combination of two points of $K-c$. Hence
+$L\subset K+\varepsilon D\subset c+(1+t)(K-c)$.
+
+Lower bound. Let $K_{-\varepsilon}=\{x\mid x+\varepsilon D\subset K\}$. First,
+$c+(1-t)(K-c)\subset K_{-\varepsilon}$: for $k\in K$ and $b\in D$,
+$c+(1-t)(k-c)+\varepsilon b=(1-t)k+t(c+rb)\in K$. Next,
+$K_{-\varepsilon}\subset L$: if $x\in K_{-\varepsilon}\setminus L$, since $L$ is
+compact and convex there is a unit vector~$u$ with $\langle y,u\rangle<\langle
+x,u\rangle$ for every $y\in L$; the point $z=x+\varepsilon u$ lies in~$K$, hence
+$z=y+w$ with $y\in L$ and $\lvert w\rvert\le\varepsilon$, and
+$\langle z,u\rangle\le\langle y,u\rangle+\varepsilon<\langle x,u\rangle+\varepsilon
+=\langle z,u\rangle$, a contradiction. Hence $c+(1-t)(K-c)\subset L$.
+
+A homothety of ratio~$s$ multiplies areas by~$s^2$, which gives both
+inequalities.
+\end{proof}
+
+For a construction and a triangle $T$, we consider the following condition.
+\begin{itemize}
+\item[(H)] For each vertex~$X$, $K_X(\lambda)/\lambda$ converges in Hausdorff
+distance, as $\lambda\to+\infty$, to a compact convex set~$K_X^\infty$ with
+non-empty interior, the symbolic shape at~$X$.
+\end{itemize}
+We write $a(A,B,C)=\operatorname{Area}(K_A^\infty)$. By compatibility with circular permutations, the symbolic area at~$B$ is
+$a(B,C,A)$ and the symbolic area at~$C$ is $a(C,A,B)$; (H) is
+understood for every triangle.
 \end{indraft}
 
-\subsection{Squares parallel to the opposite side}
-
-\begin{indraft}
-The construction is defined in Document~0, Subsection~2.1 (definition, figure and nestedness).
-
-\textbf{Limit.} $s(\lambda)=\lambda\,s_A+O(1)$ with
-$s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)\ge1/\sqrt2$,
-so the crown equals $4\bigl(s(\lambda)^2-s(1)^2\bigr)=4\lambda^2s_A^2+O(\lambda)$
-and
-\[
-\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}
-=\frac18\left(\frac{\lvert\sin 2B\rvert}{s_A^2}+\frac{\lvert\sin 2C\rvert}{s_B^2}
-+\frac{\lvert\sin 2A\rvert}{s_C^2}\right),
-\]
-where $s_B$, $s_C$ are defined from $C-A$ and $A-B$. The limit ratio to the
-circular construction equals $\pi/4$ for the equilateral triangle and
-$\frac{\pi(3\sqrt3-1)}{3(3+\sqrt3)}$ for the triangle
-$(5\pi/12,\pi/3,\pi/4)$; these two numbers are equal if and only if
-$9\sqrt3=13$, which is false. The limit is therefore not proportional to that
-of the circular construction.
-\end{indraft}
-
-
-\begin{qabox}{Does this limit distinguish an acute triangle from its obtuse counterpart?}
-Let $ABC$ be a triangle whose angles $B$ and~$C$ are acute, and $H$ its
-orthocentre. The triangle $HBC$ has angles $(\pi-A,\ \pi/2-C,\ \pi/2-B)$, and
-it is obtuse if and only if $ABC$ is acute. Its image under a reflection has
-angles, in the order of the vertices,
-\[
-(A',B',C')=(\pi-A,\ \pi/2-B,\ \pi/2-C).
-\]
-We have $s_A=s(B-C)$, $s_B=s(C-A)$, $s_C=s(A-B)$, where the function
-$s(x)=\max\bigl(\lvert\sin x\rvert,\lvert\cos x\rvert\bigr)$ is even and has
-period~$\pi/2$; moreover, $\lvert\sin 2x\rvert$ does not change when $x$ is
-replaced by $\pi-x$ or by $\pi/2-x$. Since
-\[
-B'-C'=C-B,\qquad C'-A'=(A-C)-\pi/2,\qquad A'-B'=\pi/2-(A-B),
-\]
-the three terms of the limit are equal one by one, and
-\[
-\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A',B',C')
-=\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A,B,C).
-\]
-The limit therefore does not distinguish $ABC$ from the image of its obtuse
-counterpart under a reflection, although it is not proportional to that of the
-circular construction. The same computation holds for every limit of the form
-$\sum\lvert\sin 2B\rvert\,g(B-C)$, where $g$ is even and has period~$\pi/2$.
-For ellipses of fixed shape (next subsection), $g$ has period~$\pi$ but
-not~$\pi/2$, and the property fails: for $ABC=(70^\circ,60^\circ,50^\circ)$,
-the limit is approximately $0.672$, whereas for
-$HBC=(110^\circ,40^\circ,30^\circ)$ it is approximately $0.391$ or $0.414$,
-depending on how the vertices are named.
-\end{qabox}
-
-\subsection{Ellipses of fixed shape}
-
-\begin{indraft}
-The construction is defined in Document~0, Subsection~2.2 (definition, figure and nestedness).
-
-\textbf{Limit.} $b(\lambda)^2=\lambda^2b_A^2+O(\lambda)$ with
-$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, and the symbolic shape is an ellipse of area
-$2\pi b_A^2$. The limit ratio to the circular construction is
-\[
-\rho(T)=\frac{\dfrac{\lvert\sin 2B\rvert}{2b_A^2}+\dfrac{\lvert\sin 2C\rvert}{2b_B^2}
-+\dfrac{\lvert\sin 2A\rvert}{2b_C^2}}{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}.
-\]
-It equals $2$ for the equilateral triangle and
-$\frac{2}{3+\sqrt3}\bigl(\frac{76+52\sqrt3}{73}+\frac87\bigr)$ for
-$(5\pi/12,\pi/3,\pi/4)$; equality would mean $-417=147\sqrt3$. The limit is
-therefore not proportional to that of the circular construction, although the
-boundary is smooth.
-\end{indraft}
-
-\subsection{Squares oriented by \texorpdfstring{$(OA)$}{(OA)}}
-
-\begin{indraft}
-The construction is defined in Document~0, Subsection~2.3 (definition, figure and nestedness).
-
-\textbf{Limit.} $K_A(\lambda)/\lambda$ converges to the square of centre~$O$
-with a vertex at~$A$, of area~$2$ whatever the triangle; the limit is
-$\pi/2$ times that of the circular construction.
-
-\end{indraft}
-
-\begin{indraft}
-\textbf{Conclusion of the examples.} The limit may or may not be proportional
-to that of the circular construction, including with symbolic areas that vary
-(box following Theorem~2 in Section~3). By the theorems of Section~3, only the areas of the symbolic
-shapes matter, through equation~(E).
-\end{indraft}
-
-\subsection{Visualizations of the symbolic shapes}
+\paragraph{Visualizations of the symbolic shapes}
 
 \begin{indraft}
 For each construction, an animation shows how the shapes $K_X(\lambda)$ and the
@@ -310,7 +274,7 @@ to~$1$).
 \label{fig:sym-elliptic}
 \end{figure}
 
-\textbf{Squares parallel to the opposite side (Subsection~2.1).} The symbolic
+\textbf{Squares parallel to the opposite side (Subsection~2.2.1).} The symbolic
 shape at~$A$ is the square of centre~$O_\infty$ with sides parallel and
 perpendicular to~$(BC)$ and half-side
 $s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)$. Along the
@@ -328,7 +292,7 @@ change.
 \label{fig:sym-squares-side}
 \end{figure}
 
-\textbf{Squares oriented by $(OA)$ (Subsection~2.3).} The symbolic shape at~$A$
+\textbf{Squares oriented by $(OA)$ (Subsection~2.2.3).} The symbolic shape at~$A$
 is the square of centre~$O_\infty$ and half-diagonal~$1$ with a vertex at~$A$.
 Along the path, the three squares only turn with the vertices: the symbolic
 shape is the same for every triangle, up to rotation.
@@ -344,7 +308,7 @@ shape is the same for every triangle, up to rotation.
 \label{fig:sym-squares-oa}
 \end{figure}
 
-\textbf{Ellipses of fixed shape (Subsection~2.2).} The symbolic shape at~$A$ is
+\textbf{Ellipses of fixed shape (Subsection~2.2.2).} The symbolic shape at~$A$ is
 the ellipse of centre~$O_\infty$, with major axis perpendicular to~$(BC)$ and
 semi-axes $b_A$ and~$2b_A$, where
 $b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$. Along the path, the three ellipses turn
@@ -384,81 +348,37 @@ from the unit disc still compensate in the limit of~$\lambda\mathcal{F}$.
 studied in this document. If the ratio of the axes is a constant $b\neq1$, the
 symbolic shape at~$A$ is the ellipse of centre~$O_\infty$ with semi-axes $1$
 along~$(OA)$ and~$b$, the same for every triangle up to rotation; by the corollary
-of Section~3,
+of Subsection~2.2.3,
 $\lim_{\lambda\to+\infty}\lambda\mathcal{F}=\frac1b\lim_{\lambda\to+\infty}\lambda\mathcal{S}$.
 \end{indraft}
 
-\section{The asymptotic theorem}
+\subsubsection{Symmetry and common disc}
+
+\begin{inprogress}
+To be written.
+\end{inprogress}
+
+\subsubsection{Area of the union of the annuli}
+
+\begin{inprogress}
+To be written.
+\end{inprogress}
+
+\subsection{Theorems related to the functionals}
 
 \begin{indraft}
-\begin{mfgdef}
-\editnote{Definition to be reviewed with the author: the gauge~$g$ of~$K_0$ was introduced without prior discussion; to be explained or rewritten, possibly without the gauge.}
-Let $K_0$ be a compact convex set with non-empty interior, symmetric with
-respect to the origin and to a line $\mathbb{R}e$, where $e$ is a unit vector
-on the boundary of~$K_0$; let $g$ be its gauge,
-$g(z)=\inf\{t>0\mid z\in tK_0\}$. Given a rule~$f$, the \emph{construction by
-$K_0$ oriented by $(OX)$} is defined, for a vertex~$X$ followed by $Y$ and~$Z$,
-by
-\[
-K_X(\lambda)=X_0+r_X(\lambda)\,\rho_X(K_0),\qquad
-X_0=f(Y,Z,O),\qquad r_X(\lambda)=g\bigl(\rho_X^{-1}(X'-X_0)\bigr),
-\]
-where $\rho_X$ is the rotation that maps $e$ to $X-O$; we assume these shapes
-nested in~$\lambda$.
-\end{mfgdef}
+The three constructions of the boxes of this subsection are defined in Document~0, Section~2
+(\emph{Examples of constructions}), with the frame $(A_0;u,v)$ and the
+coordinates $x(\lambda)$, $y(\lambda)$ of $A'-A_0$ introduced there; $O$ is
+taken as origin. For every construction, the radial area is
+$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$: its
+computation in Document~2 involves only $O$, $A$, $A'$ and~$C$, not the
+shapes~$K$. The same holds at $B$ and $C$ by circular permutation.
+\end{indraft}
 
-\begin{lemma}
-Let $K$ be a compact convex set containing a disc $c+rD$, where $D$ is the
-closed unit disc and $r>0$, and let $L$ be a compact convex set with
-$d_H(K,L)\le\varepsilon<r$. Then, with $t=\varepsilon/r$,
-\[
-(1-t)^2\operatorname{Area}(K)\le\operatorname{Area}(L)\le(1+t)^2\operatorname{Area}(K).
-\]
-\end{lemma}
+\subsubsection{Limit}
 
-\begin{proof}
-The hypothesis means $L\subset K+\varepsilon D$ and $K\subset L+\varepsilon D$.
-
-Upper bound. Let $k\in K$ and $b\in D$. Since $c+rb\in K$,
-\[
-k+\varepsilon b-c=(1+t)\Bigl(\tfrac{1}{1+t}(k-c)+\tfrac{t}{1+t}\,rb\Bigr),
-\]
-and the bracket is a convex combination of two points of $K-c$. Hence
-$L\subset K+\varepsilon D\subset c+(1+t)(K-c)$.
-
-Lower bound. Let $K_{-\varepsilon}=\{x\mid x+\varepsilon D\subset K\}$. First,
-$c+(1-t)(K-c)\subset K_{-\varepsilon}$: for $k\in K$ and $b\in D$,
-$c+(1-t)(k-c)+\varepsilon b=(1-t)k+t(c+rb)\in K$. Next,
-$K_{-\varepsilon}\subset L$: if $x\in K_{-\varepsilon}\setminus L$, since $L$ is
-compact and convex there is a unit vector~$u$ with $\langle y,u\rangle<\langle
-x,u\rangle$ for every $y\in L$; the point $z=x+\varepsilon u$ lies in~$K$, hence
-$z=y+w$ with $y\in L$ and $\lvert w\rvert\le\varepsilon$, and
-$\langle z,u\rangle\le\langle y,u\rangle+\varepsilon<\langle x,u\rangle+\varepsilon
-=\langle z,u\rangle$, a contradiction. Hence $c+(1-t)(K-c)\subset L$.
-
-A homothety of ratio~$s$ multiplies areas by~$s^2$, which gives both
-inequalities.
-\end{proof}
-
-For a construction and a triangle $T$, we consider the following conditions.
-\begin{itemize}
-\item[(H)] For each vertex~$X$, $K_X(\lambda)/\lambda$ converges in Hausdorff
-distance, as $\lambda\to+\infty$, to a compact convex set~$K_X^\infty$ with
-non-empty interior, the symbolic shape at~$X$.
-\item[(P)] There exists a constant $\rho>0$, the same for all triangles, such
-that $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ as
-$\lambda\to+\infty$.
-\item[(E)] With $a(A,B,C)=\operatorname{Area}(K_A^\infty)$ and $u=\pi/a-\rho$,
-for every triangle,
-\[
-\lvert\sin 2B\rvert\,u(A,B,C)+\lvert\sin 2C\rvert\,u(B,C,A)
-+\lvert\sin 2A\rvert\,u(C,A,B)=0 .
-\]
-\end{itemize}
-By compatibility with circular permutations, the symbolic area at~$B$ is
-$a(B,C,A)$ and the symbolic area at~$C$ is $a(C,A,B)$; (H) and (E) are
-understood for every triangle.
-
+\begin{indraft}
 \begin{theorem}[Limit]
 For every construction satisfying~(H) and every
 triangle~$T$,
@@ -487,6 +407,75 @@ $\mathcal{C}_A(\lambda)=\lambda^2\bigl(a(A,B,C)+o(1)\bigr)$, hence
 \longrightarrow\frac{\lvert\sin 2B\rvert}{2a(A,B,C)} .
 \]
 \end{proof}
+
+\begin{qabox}{What is the limit for squares parallel to the opposite side?}
+The construction is defined in Document~0, Subsection~2.1 (definition, figure and nestedness).
+
+\textbf{Limit.} $s(\lambda)=\lambda\,s_A+O(1)$ with
+$s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)\ge1/\sqrt2$,
+so the crown equals $4\bigl(s(\lambda)^2-s(1)^2\bigr)=4\lambda^2s_A^2+O(\lambda)$
+and
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}
+=\frac18\left(\frac{\lvert\sin 2B\rvert}{s_A^2}+\frac{\lvert\sin 2C\rvert}{s_B^2}
++\frac{\lvert\sin 2A\rvert}{s_C^2}\right),
+\]
+where $s_B$, $s_C$ are defined from $C-A$ and $A-B$. The limit ratio to the
+circular construction equals $\pi/4$ for the equilateral triangle and
+$\frac{\pi(3\sqrt3-1)}{3(3+\sqrt3)}$ for the triangle
+$(5\pi/12,\pi/3,\pi/4)$; these two numbers are equal if and only if
+$9\sqrt3=13$, which is false. The limit is therefore not proportional to that
+of the circular construction.
+\end{qabox}
+\end{indraft}
+
+\begin{qabox}{Does this limit distinguish an acute triangle from its obtuse counterpart?}
+Let $ABC$ be a triangle whose angles $B$ and~$C$ are acute, and $H$ its
+orthocentre. The triangle $HBC$ has angles $(\pi-A,\ \pi/2-C,\ \pi/2-B)$, and
+it is obtuse if and only if $ABC$ is acute. Its image under a reflection has
+angles, in the order of the vertices,
+\[
+(A',B',C')=(\pi-A,\ \pi/2-B,\ \pi/2-C).
+\]
+We have $s_A=s(B-C)$, $s_B=s(C-A)$, $s_C=s(A-B)$, where the function
+$s(x)=\max\bigl(\lvert\sin x\rvert,\lvert\cos x\rvert\bigr)$ is even and has
+period~$\pi/2$; moreover, $\lvert\sin 2x\rvert$ does not change when $x$ is
+replaced by $\pi-x$ or by $\pi/2-x$. Since
+\[
+B'-C'=C-B,\qquad C'-A'=(A-C)-\pi/2,\qquad A'-B'=\pi/2-(A-B),
+\]
+the three terms of the limit are equal one by one, and
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A',B',C')
+=\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A,B,C).
+\]
+The limit therefore does not distinguish $ABC$ from the image of its obtuse
+counterpart under a reflection, although it is not proportional to that of the
+circular construction. The same computation holds for every limit of the form
+$\sum\lvert\sin 2B\rvert\,g(B-C)$, where $g$ is even and has period~$\pi/2$.
+For ellipses of fixed shape (Subsection~2.2.2), $g$ has period~$\pi$ but
+not~$\pi/2$, and the property fails: for $ABC=(70^\circ,60^\circ,50^\circ)$,
+the limit is approximately $0.672$, whereas for
+$HBC=(110^\circ,40^\circ,30^\circ)$ it is approximately $0.391$ or $0.414$,
+depending on how the vertices are named.
+\end{qabox}
+
+\subsubsection{Characterization}
+
+\begin{indraft}
+For a construction satisfying~(H) and a triangle $T$, we consider the
+following conditions.
+\begin{itemize}
+\item[(P)] There exists a constant $\rho>0$, the same for all triangles, such
+that $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ as
+$\lambda\to+\infty$.
+\item[(E)] With $u=\pi/a-\rho$,
+for every triangle,
+\[
+\lvert\sin 2B\rvert\,u(A,B,C)+\lvert\sin 2C\rvert\,u(B,C,A)
++\lvert\sin 2A\rvert\,u(C,A,B)=0 .
+\]
+\end{itemize}
 
 \begin{theorem}[Characterization]
 For a construction satisfying~(H):
@@ -631,7 +620,7 @@ acute scalene triangle $(2\pi/9,4\pi/9,\pi/3)$, $b\approx1.135$
 \begin{qabox}{How can the symbolic shapes be made more distinct at the three vertices?}
 For the triangle $(2\pi/9,4\pi/9,\pi/3)$, the ratios $b(B,C,A)$ and $b(C,A,B)$
 are close to~$1$: at~$B$ and at~$C$, the symbolic shapes can hardly be told
-apart from the unit disc (Subsection~2.4). The compensation only uses the fact
+apart from the unit disc (paragraph \emph{Visualizations of the symbolic shapes}, Subsection~2.1.1). The compensation only uses the fact
 that the three differences $A-B$, $B-C$, $C-A$ add up to zero. It is therefore
 kept if $A-B$ is replaced by $g(A)-g(B)$, for any function~$g$ on $[0,\pi]$:
 \[
@@ -680,40 +669,8 @@ Hence $f\le1.622$ and $h_g\ge-0.6\times1.622=-0.973>-1$. Numerically, the
 condition $1+h_g>0$ holds up to $\varepsilon\approx0.697$.
 
 This ratio $b_g$ is used for the figure and the animation of these ellipses in
-Subsection~2.4.
+the paragraph \emph{Visualizations of the symbolic shapes}, Subsection~2.1.1.
 \end{qabox}
-
-\begin{corollary}[Constant area]
-Every construction by a convex set~$K_0$ oriented by
-$(OX)$ satisfies~(H) with $a\equiv\operatorname{Area}(K_0)$, and satisfies~(P)
-with $\rho=\pi/\operatorname{Area}(K_0)$.
-\end{corollary}
-
-\begin{proof}
-The gauge~$g$ is continuous and positively homogeneous of degree~$1$. Since
-$(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
-\[
-\frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
-\longrightarrow g(e)=1 .
-\]
-Then $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, and
-for a compact set~$K$, a vector~$w$ and $s>0$, the Hausdorff distance between
-$w+sK$ and $K$ is at most $\lvert w\rvert+\lvert s-1\rvert\max_{z\in K}\lvert z\rvert$;
-hence $K_X(\lambda)/\lambda\to\rho_X(K_0)$, which is~(H), with
-$a\equiv\operatorname{Area}(K_0)$ since a rotation preserves areas. The
-corresponding $u$ is the constant $\pi/\operatorname{Area}(K_0)-\rho$; for a
-constant~$u$, the left-hand side of~(E) is
-$u\,(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert)$, which
-vanishes if and only if $u=0$, that is $\rho=\pi/\operatorname{Area}(K_0)$. We
-conclude by~(2).
-\end{proof}
-
-\begin{remark}[(P) does not always hold]
-The constructions of Subsections~2.1 and~2.2 satisfy~(H) but not~(P). Indeed,
-for each of them, the ratio $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$,
-computed exactly on the full sum, takes different values for the equilateral
-triangle and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
-\end{remark}
 
 \begin{qabox}{How to solve (E)?~\cite{bibmath-eq3}}
 Write $t=(x,y,z)$ for $(A,B,C)$, $\sigma(x,y,z)=(y,z,x)$, $p(x,y,z)=\lvert\sin 2y\rvert$
@@ -789,6 +746,59 @@ choice since $v$ already satisfied~(E).
 \end{center}
 \end{qabox}
 
+\begin{qabox}{What is the limit for ellipses of fixed shape?}
+The construction is defined in Document~0, Subsection~2.2 (definition, figure and nestedness).
+
+\textbf{Limit.} $b(\lambda)^2=\lambda^2b_A^2+O(\lambda)$ with
+$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, and the symbolic shape is an ellipse of area
+$2\pi b_A^2$. The limit ratio to the circular construction is
+\[
+\rho(T)=\frac{\dfrac{\lvert\sin 2B\rvert}{2b_A^2}+\dfrac{\lvert\sin 2C\rvert}{2b_B^2}
++\dfrac{\lvert\sin 2A\rvert}{2b_C^2}}{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}.
+\]
+It equals $2$ for the equilateral triangle and
+$\frac{2}{3+\sqrt3}\bigl(\frac{76+52\sqrt3}{73}+\frac87\bigr)$ for
+$(5\pi/12,\pi/3,\pi/4)$; equality would mean $-417=147\sqrt3$. The limit is
+therefore not proportional to that of the circular construction, although the
+boundary is smooth.
+\end{qabox}
+
+\begin{remark}[(P) does not always hold]
+The constructions of the boxes on squares parallel to the opposite side
+(Subsection~2.2.1) and on ellipses of fixed shape (Subsection~2.2.2) satisfy~(H) but not~(P). Indeed,
+for each of them, the ratio $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$,
+computed exactly on the full sum, takes different values for the equilateral
+triangle and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
+\end{remark}
+\end{indraft}
+
+\subsubsection{Constant area}
+
+\begin{indraft}
+\begin{corollary}[Constant area]
+Every construction by a convex set~$K_0$ oriented by
+$(OX)$ satisfies~(H) with $a\equiv\operatorname{Area}(K_0)$, and satisfies~(P)
+with $\rho=\pi/\operatorname{Area}(K_0)$.
+\end{corollary}
+
+\begin{proof}
+The gauge~$g$ is continuous and positively homogeneous of degree~$1$. Since
+$(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
+\[
+\frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
+\longrightarrow g(e)=1 .
+\]
+Then $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, and
+for a compact set~$K$, a vector~$w$ and $s>0$, the Hausdorff distance between
+$w+sK$ and $K$ is at most $\lvert w\rvert+\lvert s-1\rvert\max_{z\in K}\lvert z\rvert$;
+hence $K_X(\lambda)/\lambda\to\rho_X(K_0)$, which is~(H), with
+$a\equiv\operatorname{Area}(K_0)$ since a rotation preserves areas. The
+corresponding $u$ is the constant $\pi/\operatorname{Area}(K_0)-\rho$; for a
+constant~$u$, the left-hand side of~(E) is
+$u\,(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert)$, which
+vanishes if and only if $u=0$, that is $\rho=\pi/\operatorname{Area}(K_0)$. We
+conclude by~(2).
+\end{proof}
 
 \begin{remark}
 Every construction by discs (whatever the rule~$f$) is a construction by the
@@ -797,13 +807,32 @@ of this form, since its ellipses change shape with~$\lambda$, but its symbolic
 shape is also the unit disc (Document~3), so that~(1) gives the ratio~$1$ as
 well.
 \end{remark}
+
+\begin{qabox}{What is the limit for squares oriented by $(OA)$?}
+The construction is defined in Document~0, Subsection~2.3 (definition, figure and nestedness).
+
+\textbf{Limit.} $K_A(\lambda)/\lambda$ converges to the square of centre~$O$
+with a vertex at~$A$, of area~$2$ whatever the triangle; the limit is
+$\pi/2$ times that of the circular construction.
+\end{qabox}
+
+\textbf{Conclusion of the examples.} The limit may or may not be proportional
+to that of the circular construction, including with symbolic areas that vary
+(box following Theorem~2 in Subsection~2.2.2). By the theorems of Section~2, only the areas of the symbolic
+shapes matter, through equation~(E).
 \end{indraft}
+
+\subsubsection{Variant with a single denominator}
+
+\begin{inprogress}
+To be written.
+\end{inprogress}
 
 \section{Conclusion}
 
 \begin{inprogress}
 As $\lambda\to+\infty$, the functional of every construction satisfying~(H)
-depends only on the areas of its symbolic shapes. The theorems of Section~3
+depends only on the areas of its symbolic shapes. The theorems of Section~2
 lead to the following classification of the constructions.
 \begin{itemize}
 \item \textbf{(H) does not hold.} The construction is outside the scope of the

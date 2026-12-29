@@ -103,110 +103,76 @@ $K_A(1)$, $K_B(1)$, $K_C(1)$ et les formes symboliques $K_A^\infty$, $K_B^\infty
 
 \end{indraft}
 
-\section{Exemples}
+\section{Théorèmes asymptotiques}
+
+\subsection{Théorèmes liés à l'axiomatique des constructions}
+
+\subsubsection{Formes symboliques}
 
 \begin{indraft}
-Les trois constructions de cette section sont définies dans le document~0,
-section~2 (\emph{Exemples de constructions}), avec le repère $(A_0;u,v)$ et les
-coordonnées $x(\lambda)$, $y(\lambda)$ de $A'-A_0$ qui y sont introduits~; $O$
-est pris pour origine. Pour toute construction, l'aire radiale vaut
-$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$~: son calcul
-dans le document~2 ne fait intervenir que $O$, $A$, $A'$ et~$C$, et non les
-formes~$K$. Il en va de même en $B$ et $C$ par permutation circulaire.
+\begin{mfgdef}
+\editnote{Définition à revoir avec l'auteur~: la jauge~$g$ de~$K_0$ a été introduite sans discussion préalable~; à expliquer ou à réécrire, éventuellement sans la jauge.}
+Soit $K_0$ un convexe compact d'intérieur non vide, symétrique par rapport à
+l'origine et par rapport à une droite $\mathbb{R}e$, où $e$ est un vecteur
+unitaire situé sur le bord de~$K_0$~; soit $g$ sa jauge,
+$g(z)=\inf\{t>0\mid z\in tK_0\}$. Étant donnée une règle~$f$, la
+\emph{construction par $K_0$ orientée par $(OX)$} est définie, pour un
+sommet~$X$ suivi de $Y$ et~$Z$, par
+\[
+K_X(\lambda)=X_0+r_X(\lambda)\,\rho_X(K_0),\qquad
+X_0=f(Y,Z,O),\qquad r_X(\lambda)=g\bigl(\rho_X^{-1}(X'-X_0)\bigr),
+\]
+où $\rho_X$ est la rotation qui envoie $e$ sur $X-O$~; on suppose ces formes
+emboîtées en~$\lambda$.
+\end{mfgdef}
+
+\begin{lemme}
+Soit $K$ un convexe compact contenant un disque $c+rD$, où $D$ est le disque
+unité fermé et $r>0$, et soit $L$ un convexe compact tel que
+$d_H(K,L)\le\varepsilon<r$. Alors, avec $t=\varepsilon/r$,
+\[
+(1-t)^2\operatorname{Aire}(K)\le\operatorname{Aire}(L)\le(1+t)^2\operatorname{Aire}(K).
+\]
+\end{lemme}
+
+\begin{proof}
+L'hypothèse signifie $L\subset K+\varepsilon D$ et $K\subset L+\varepsilon D$.
+
+Majoration. Soient $k\in K$ et $b\in D$. Comme $c+rb\in K$,
+\[
+k+\varepsilon b-c=(1+t)\Bigl(\tfrac{1}{1+t}(k-c)+\tfrac{t}{1+t}\,rb\Bigr),
+\]
+et la parenthèse est une combinaison convexe de deux points de $K-c$. Donc
+$L\subset K+\varepsilon D\subset c+(1+t)(K-c)$.
+
+Minoration. Soit $K_{-\varepsilon}=\{x\mid x+\varepsilon D\subset K\}$.
+D'abord, $c+(1-t)(K-c)\subset K_{-\varepsilon}$~: pour $k\in K$ et $b\in D$,
+$c+(1-t)(k-c)+\varepsilon b=(1-t)k+t(c+rb)\in K$. Ensuite,
+$K_{-\varepsilon}\subset L$~: si $x\in K_{-\varepsilon}\setminus L$, comme $L$
+est convexe compact, il existe un vecteur unitaire~$u$ tel que
+$\langle y,u\rangle<\langle x,u\rangle$ pour tout $y\in L$~; le point
+$z=x+\varepsilon u$ est dans~$K$, donc $z=y+w$ avec $y\in L$ et
+$\lvert w\rvert\le\varepsilon$, et
+$\langle z,u\rangle\le\langle y,u\rangle+\varepsilon<\langle x,u\rangle+\varepsilon
+=\langle z,u\rangle$, ce qui est absurde. Donc $c+(1-t)(K-c)\subset L$.
+
+Une homothétie de rapport~$s$ multiplie les aires par~$s^2$, d'où les deux
+inégalités.
+\end{proof}
+
+Pour une construction et un triangle $T$, on considère la condition
+suivante.
+\begin{itemize}
+\item[(H)] Pour chaque sommet~$X$, $K_X(\lambda)/\lambda$ converge au sens de
+la distance de Hausdorff, quand $\lambda\to+\infty$, vers un convexe
+compact~$K_X^\infty$ d'intérieur non vide, la forme symbolique en~$X$.
+\end{itemize}
+On note $a(A,B,C)=\operatorname{Aire}(K_A^\infty)$. Par compatibilité avec les permutations circulaires, l'aire symbolique en~$B$ est
+$a(B,C,A)$ et l'aire symbolique en~$C$ est $a(C,A,B)$~; (H) s'entend
+pour tout triangle.
 \end{indraft}
 
-\subsection{Carrés parallèles au côté opposé}
-
-\begin{indraft}
-La construction est définie dans le document~0, sous-section~2.1 (définition, figure et emboîtement).
-
-\textbf{Limite.} $s(\lambda)=\lambda\,s_A+O(1)$ avec
-$s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)\ge1/\sqrt2$,
-donc la couronne vaut $4\bigl(s(\lambda)^2-s(1)^2\bigr)=4\lambda^2s_A^2+O(\lambda)$
-et
-\[
-\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}
-=\frac18\left(\frac{\lvert\sin 2B\rvert}{s_A^2}+\frac{\lvert\sin 2C\rvert}{s_B^2}
-+\frac{\lvert\sin 2A\rvert}{s_C^2}\right),
-\]
-où $s_B$ et $s_C$ sont définis à partir de $C-A$ et $A-B$. Le rapport limite à
-la construction circulaire vaut $\pi/4$ pour le triangle équilatéral et
-$\frac{\pi(3\sqrt3-1)}{3(3+\sqrt3)}$ pour le triangle
-$(5\pi/12,\pi/3,\pi/4)$~; ces deux nombres sont égaux si et seulement si
-$9\sqrt3=13$, ce qui est faux. La limite n'est donc pas proportionnelle à celle
-de la construction circulaire.
-\end{indraft}
-
-
-\begin{qabox}{Cette limite distingue-t-elle un triangle aigu de son correspondant obtus~?}
-Soit $ABC$ un triangle dont les angles $B$ et~$C$ sont aigus, et $H$ son
-orthocentre. Le triangle $HBC$ a pour angles $(\pi-A,\ \pi/2-C,\ \pi/2-B)$, et
-il est obtus si et seulement si $ABC$ est aigu. Son image par une réflexion a
-pour angles, dans l'ordre des sommets,
-\[
-(A',B',C')=(\pi-A,\ \pi/2-B,\ \pi/2-C).
-\]
-On a $s_A=s(B-C)$, $s_B=s(C-A)$, $s_C=s(A-B)$, où la fonction
-$s(x)=\max\bigl(\lvert\sin x\rvert,\lvert\cos x\rvert\bigr)$ est paire et de
-période~$\pi/2$~; de plus, $\lvert\sin 2x\rvert$ ne change pas quand on
-remplace $x$ par $\pi-x$ ou par $\pi/2-x$. Comme
-\[
-B'-C'=C-B,\qquad C'-A'=(A-C)-\pi/2,\qquad A'-B'=\pi/2-(A-B),
-\]
-les trois termes de la limite sont égaux un à un, et
-\[
-\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A',B',C')
-=\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A,B,C).
-\]
-La limite ne distingue donc pas $ABC$ de l'image de son correspondant
-obtus par une réflexion, bien qu'elle ne soit pas proportionnelle à celle de
-la construction circulaire. Le même calcul vaut pour toute limite de la forme
-$\sum\lvert\sin 2B\rvert\,g(B-C)$, où $g$ est paire et de période~$\pi/2$.
-Pour les ellipses de forme fixe (sous-section suivante), $g$ est de
-période~$\pi$ mais pas~$\pi/2$, et la propriété est fausse~: pour
-$ABC=(70^\circ,60^\circ,50^\circ)$, la limite vaut environ $0{,}672$, alors
-que pour $HBC=(110^\circ,40^\circ,30^\circ)$ elle vaut environ $0{,}391$ ou
-$0{,}414$ selon le nommage des sommets.
-\end{qabox}
-
-\subsection{Ellipses de forme fixe}
-
-\begin{indraft}
-La construction est définie dans le document~0, sous-section~2.2 (définition, figure et emboîtement).
-
-\textbf{Limite.} $b(\lambda)^2=\lambda^2b_A^2+O(\lambda)$ avec
-$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, et la forme symbolique est une ellipse d'aire
-$2\pi b_A^2$. Le rapport limite à la construction circulaire vaut
-\[
-\rho(T)=\frac{\dfrac{\lvert\sin 2B\rvert}{2b_A^2}+\dfrac{\lvert\sin 2C\rvert}{2b_B^2}
-+\dfrac{\lvert\sin 2A\rvert}{2b_C^2}}{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}.
-\]
-Il vaut $2$ pour le triangle équilatéral et
-$\frac{2}{3+\sqrt3}\bigl(\frac{76+52\sqrt3}{73}+\frac87\bigr)$ pour
-$(5\pi/12,\pi/3,\pi/4)$~; l'égalité signifierait $-417=147\sqrt3$. La limite
-n'est donc pas proportionnelle à celle de la construction circulaire, bien que
-le bord soit lisse.
-\end{indraft}
-
-\subsection{Carrés orientés par \texorpdfstring{$(OA)$}{(OA)}}
-
-\begin{indraft}
-La construction est définie dans le document~0, sous-section~2.3 (définition, figure et emboîtement).
-
-\textbf{Limite.} $K_A(\lambda)/\lambda$ converge vers le carré de centre~$O$
-ayant un sommet en~$A$, d'aire~$2$ quel que soit le triangle~; la limite vaut
-$\pi/2$ fois celle de la construction circulaire.
-
-\end{indraft}
-
-\begin{indraft}
-\textbf{Conclusion des exemples.} La limite peut être proportionnelle ou non
-à celle de la construction circulaire, y compris avec des aires symboliques
-variables (encadré qui suit le théorème~2, section~3). D'après les théorèmes de la section~3, seules
-comptent les aires des formes symboliques, à travers l'équation~(E).
-\end{indraft}
-
-\subsection{Visualisations des formes symboliques}
+\paragraph{Visualisations des formes symboliques}
 
 \begin{indraft}
 Pour chaque construction, une animation montre comment les formes $K_X(\lambda)$
@@ -309,7 +275,7 @@ divisés par~$\lambda$ tendent donc vers~$1$).
 \label{fig:sym-elliptic}
 \end{figure}
 
-\textbf{Carrés parallèles au côté opposé (sous-section~2.1).} La forme
+\textbf{Carrés parallèles au côté opposé (sous-section~2.2.1).} La forme
 symbolique en~$A$ est le carré de centre~$O_\infty$, de côtés parallèles et
 perpendiculaires à~$(BC)$ et de demi-côté
 $s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)$. Le long du
@@ -327,7 +293,7 @@ varient.
 \label{fig:sym-squares-side}
 \end{figure}
 
-\textbf{Carrés orientés par $(OA)$ (sous-section~2.3).} La forme symbolique
+\textbf{Carrés orientés par $(OA)$ (sous-section~2.2.3).} La forme symbolique
 en~$A$ est le carré de centre~$O_\infty$ et de demi-diagonale~$1$ ayant un
 sommet en~$A$. Le long du parcours, les trois carrés ne font que tourner avec les
 sommets~: la forme symbolique est la même pour tout triangle, à rotation près.
@@ -343,7 +309,7 @@ sommets~: la forme symbolique est la même pour tout triangle, à rotation près
 \label{fig:sym-squares-oa}
 \end{figure}
 
-\textbf{Ellipses de forme fixe (sous-section~2.2).} La forme symbolique en~$A$
+\textbf{Ellipses de forme fixe (sous-section~2.2.2).} La forme symbolique en~$A$
 est l'ellipse de centre~$O_\infty$, de grand axe perpendiculaire à~$(BC)$ et de
 demi-axes $b_A$ et~$2b_A$, où $b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$. Le long
 du parcours, les trois ellipses tournent avec les côtés du triangle et leurs
@@ -384,83 +350,37 @@ de~$\lambda\mathcal{F}$.
 pas étudiée dans ce document. Si le rapport des axes est une constante $b\neq1$,
 la forme symbolique en~$A$ est l'ellipse de centre~$O_\infty$ de demi-axes $1$
 sur~$(OA)$ et~$b$, la même pour tout triangle à rotation près~; d'après le
-le corollaire de la section~3,
+le corollaire de la sous-section~2.2.3,
 $\lim_{\lambda\to+\infty}\lambda\mathcal{F}=\frac1b\lim_{\lambda\to+\infty}\lambda\mathcal{S}$.
 \end{indraft}
 
-\section{Le théorème asymptotique}
+\subsubsection{Symétrie et disque commun}
+
+\begin{inprogress}
+À rédiger.
+\end{inprogress}
+
+\subsubsection{Aire de la réunion des couronnes}
+
+\begin{inprogress}
+À rédiger.
+\end{inprogress}
+
+\subsection{Théorèmes liés aux fonctionnelles}
 
 \begin{indraft}
-\begin{mfgdef}
-\editnote{Définition à revoir avec l'auteur~: la jauge~$g$ de~$K_0$ a été introduite sans discussion préalable~; à expliquer ou à réécrire, éventuellement sans la jauge.}
-Soit $K_0$ un convexe compact d'intérieur non vide, symétrique par rapport à
-l'origine et par rapport à une droite $\mathbb{R}e$, où $e$ est un vecteur
-unitaire situé sur le bord de~$K_0$~; soit $g$ sa jauge,
-$g(z)=\inf\{t>0\mid z\in tK_0\}$. Étant donnée une règle~$f$, la
-\emph{construction par $K_0$ orientée par $(OX)$} est définie, pour un
-sommet~$X$ suivi de $Y$ et~$Z$, par
-\[
-K_X(\lambda)=X_0+r_X(\lambda)\,\rho_X(K_0),\qquad
-X_0=f(Y,Z,O),\qquad r_X(\lambda)=g\bigl(\rho_X^{-1}(X'-X_0)\bigr),
-\]
-où $\rho_X$ est la rotation qui envoie $e$ sur $X-O$~; on suppose ces formes
-emboîtées en~$\lambda$.
-\end{mfgdef}
+Les trois constructions des encadrés de cette sous-section sont définies dans le document~0,
+section~2 (\emph{Exemples de constructions}), avec le repère $(A_0;u,v)$ et les
+coordonnées $x(\lambda)$, $y(\lambda)$ de $A'-A_0$ qui y sont introduits~; $O$
+est pris pour origine. Pour toute construction, l'aire radiale vaut
+$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$~: son calcul
+dans le document~2 ne fait intervenir que $O$, $A$, $A'$ et~$C$, et non les
+formes~$K$. Il en va de même en $B$ et $C$ par permutation circulaire.
+\end{indraft}
 
-\begin{lemme}
-Soit $K$ un convexe compact contenant un disque $c+rD$, où $D$ est le disque
-unité fermé et $r>0$, et soit $L$ un convexe compact tel que
-$d_H(K,L)\le\varepsilon<r$. Alors, avec $t=\varepsilon/r$,
-\[
-(1-t)^2\operatorname{Aire}(K)\le\operatorname{Aire}(L)\le(1+t)^2\operatorname{Aire}(K).
-\]
-\end{lemme}
+\subsubsection{Limite}
 
-\begin{proof}
-L'hypothèse signifie $L\subset K+\varepsilon D$ et $K\subset L+\varepsilon D$.
-
-Majoration. Soient $k\in K$ et $b\in D$. Comme $c+rb\in K$,
-\[
-k+\varepsilon b-c=(1+t)\Bigl(\tfrac{1}{1+t}(k-c)+\tfrac{t}{1+t}\,rb\Bigr),
-\]
-et la parenthèse est une combinaison convexe de deux points de $K-c$. Donc
-$L\subset K+\varepsilon D\subset c+(1+t)(K-c)$.
-
-Minoration. Soit $K_{-\varepsilon}=\{x\mid x+\varepsilon D\subset K\}$.
-D'abord, $c+(1-t)(K-c)\subset K_{-\varepsilon}$~: pour $k\in K$ et $b\in D$,
-$c+(1-t)(k-c)+\varepsilon b=(1-t)k+t(c+rb)\in K$. Ensuite,
-$K_{-\varepsilon}\subset L$~: si $x\in K_{-\varepsilon}\setminus L$, comme $L$
-est convexe compact, il existe un vecteur unitaire~$u$ tel que
-$\langle y,u\rangle<\langle x,u\rangle$ pour tout $y\in L$~; le point
-$z=x+\varepsilon u$ est dans~$K$, donc $z=y+w$ avec $y\in L$ et
-$\lvert w\rvert\le\varepsilon$, et
-$\langle z,u\rangle\le\langle y,u\rangle+\varepsilon<\langle x,u\rangle+\varepsilon
-=\langle z,u\rangle$, ce qui est absurde. Donc $c+(1-t)(K-c)\subset L$.
-
-Une homothétie de rapport~$s$ multiplie les aires par~$s^2$, d'où les deux
-inégalités.
-\end{proof}
-
-Pour une construction et un triangle $T$, on considère les conditions
-suivantes.
-\begin{itemize}
-\item[(H)] Pour chaque sommet~$X$, $K_X(\lambda)/\lambda$ converge au sens de
-la distance de Hausdorff, quand $\lambda\to+\infty$, vers un convexe
-compact~$K_X^\infty$ d'intérieur non vide, la forme symbolique en~$X$.
-\item[(P)] Il existe une constante $\rho>0$, la même pour tous les triangles,
-telle que $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ quand
-$\lambda\to+\infty$.
-\item[(E)] Avec $a(A,B,C)=\operatorname{Aire}(K_A^\infty)$ et $u=\pi/a-\rho$,
-pour tout triangle,
-\[
-\lvert\sin 2B\rvert\,u(A,B,C)+\lvert\sin 2C\rvert\,u(B,C,A)
-+\lvert\sin 2A\rvert\,u(C,A,B)=0 .
-\]
-\end{itemize}
-Par compatibilité avec les permutations circulaires, l'aire symbolique en~$B$ est
-$a(B,C,A)$ et l'aire symbolique en~$C$ est $a(C,A,B)$~; (H) et (E) s'entendent
-pour tout triangle.
-
+\begin{indraft}
 \begin{theorem}[Limite]
 Pour toute construction vérifiant~(H) et tout
 triangle~$T$,
@@ -490,6 +410,75 @@ $\mathcal{C}_A(\lambda)=\lambda^2\bigl(a(A,B,C)+o(1)\bigr)$, d'où
 \longrightarrow\frac{\lvert\sin 2B\rvert}{2a(A,B,C)} .
 \]
 \end{proof}
+
+\begin{qabox}{Que vaut la limite pour les carrés parallèles au côté opposé~?}
+La construction est définie dans le document~0, sous-section~2.1 (définition, figure et emboîtement).
+
+\textbf{Limite.} $s(\lambda)=\lambda\,s_A+O(1)$ avec
+$s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)\ge1/\sqrt2$,
+donc la couronne vaut $4\bigl(s(\lambda)^2-s(1)^2\bigr)=4\lambda^2s_A^2+O(\lambda)$
+et
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}
+=\frac18\left(\frac{\lvert\sin 2B\rvert}{s_A^2}+\frac{\lvert\sin 2C\rvert}{s_B^2}
++\frac{\lvert\sin 2A\rvert}{s_C^2}\right),
+\]
+où $s_B$ et $s_C$ sont définis à partir de $C-A$ et $A-B$. Le rapport limite à
+la construction circulaire vaut $\pi/4$ pour le triangle équilatéral et
+$\frac{\pi(3\sqrt3-1)}{3(3+\sqrt3)}$ pour le triangle
+$(5\pi/12,\pi/3,\pi/4)$~; ces deux nombres sont égaux si et seulement si
+$9\sqrt3=13$, ce qui est faux. La limite n'est donc pas proportionnelle à celle
+de la construction circulaire.
+\end{qabox}
+\end{indraft}
+
+\begin{qabox}{Cette limite distingue-t-elle un triangle aigu de son correspondant obtus~?}
+Soit $ABC$ un triangle dont les angles $B$ et~$C$ sont aigus, et $H$ son
+orthocentre. Le triangle $HBC$ a pour angles $(\pi-A,\ \pi/2-C,\ \pi/2-B)$, et
+il est obtus si et seulement si $ABC$ est aigu. Son image par une réflexion a
+pour angles, dans l'ordre des sommets,
+\[
+(A',B',C')=(\pi-A,\ \pi/2-B,\ \pi/2-C).
+\]
+On a $s_A=s(B-C)$, $s_B=s(C-A)$, $s_C=s(A-B)$, où la fonction
+$s(x)=\max\bigl(\lvert\sin x\rvert,\lvert\cos x\rvert\bigr)$ est paire et de
+période~$\pi/2$~; de plus, $\lvert\sin 2x\rvert$ ne change pas quand on
+remplace $x$ par $\pi-x$ ou par $\pi/2-x$. Comme
+\[
+B'-C'=C-B,\qquad C'-A'=(A-C)-\pi/2,\qquad A'-B'=\pi/2-(A-B),
+\]
+les trois termes de la limite sont égaux un à un, et
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A',B',C')
+=\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}(A,B,C).
+\]
+La limite ne distingue donc pas $ABC$ de l'image de son correspondant
+obtus par une réflexion, bien qu'elle ne soit pas proportionnelle à celle de
+la construction circulaire. Le même calcul vaut pour toute limite de la forme
+$\sum\lvert\sin 2B\rvert\,g(B-C)$, où $g$ est paire et de période~$\pi/2$.
+Pour les ellipses de forme fixe (sous-section~2.2.2), $g$ est de
+période~$\pi$ mais pas~$\pi/2$, et la propriété est fausse~: pour
+$ABC=(70^\circ,60^\circ,50^\circ)$, la limite vaut environ $0{,}672$, alors
+que pour $HBC=(110^\circ,40^\circ,30^\circ)$ elle vaut environ $0{,}391$ ou
+$0{,}414$ selon le nommage des sommets.
+\end{qabox}
+
+\subsubsection{Caractérisation}
+
+\begin{indraft}
+Pour une construction vérifiant~(H) et un triangle $T$, on considère les
+conditions suivantes.
+\begin{itemize}
+\item[(P)] Il existe une constante $\rho>0$, la même pour tous les triangles,
+telle que $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ quand
+$\lambda\to+\infty$.
+\item[(E)] Avec $u=\pi/a-\rho$,
+pour tout triangle,
+\[
+\lvert\sin 2B\rvert\,u(A,B,C)+\lvert\sin 2C\rvert\,u(B,C,A)
++\lvert\sin 2A\rvert\,u(C,A,B)=0 .
+\]
+\end{itemize}
 
 \begin{theorem}[Caractérisation]
 Pour une construction vérifiant~(H)~:
@@ -637,7 +626,7 @@ $b\approx1{,}135$ (figure~\ref{fig:ellipses-compensation-acute}).
 \begin{qabox}{Comment rendre les formes symboliques plus distinctes aux trois sommets~?}
 Pour le triangle $(2\pi/9,4\pi/9,\pi/3)$, les rapports $b(B,C,A)$ et $b(C,A,B)$
 sont proches de~$1$~: en~$B$ et en~$C$, les formes symboliques se distinguent à
-peine du disque unité (sous-section~2.4). La compensation n'utilise que le fait
+peine du disque unité (paragraphe «~Visualisations des formes symboliques~», sous-section~2.1.1). La compensation n'utilise que le fait
 que les trois différences $A-B$, $B-C$, $C-A$ ont une somme nulle. Elle est donc
 conservée si l'on remplace $A-B$ par $g(A)-g(B)$, pour toute fonction~$g$ sur
 $[0,\pi]$~:
@@ -687,42 +676,8 @@ Donc $f\le1{,}622$ et $h_g\ge-0{,}6\times1{,}622=-0{,}973>-1$. Numériquement, l
 condition $1+h_g>0$ reste vraie jusqu'à $\varepsilon\approx0{,}697$.
 
 Ce rapport $b_g$ est utilisé pour la figure et l'animation de ces ellipses dans
-la sous-section~2.4.
+le paragraphe «~Visualisations des formes symboliques~», sous-section~2.1.1.
 \end{qabox}
-
-\begin{corollary}[Aire constante]
-Toute construction par un convexe~$K_0$ orientée
-par $(OX)$ vérifie~(H) avec $a\equiv\operatorname{Aire}(K_0)$, et vérifie~(P)
-avec $\rho=\pi/\operatorname{Aire}(K_0)$.
-\end{corollary}
-
-\begin{proof}
-La jauge~$g$ est continue et positivement homogène de degré~$1$. Comme
-$(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
-\[
-\frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
-\longrightarrow g(e)=1 .
-\]
-Alors $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, et,
-pour un compact~$K$, un vecteur~$w$ et $s>0$, la distance de Hausdorff entre
-$w+sK$ et $K$ est au plus $\lvert w\rvert+\lvert s-1\rvert\max_{z\in K}\lvert z\rvert$~;
-donc $K_X(\lambda)/\lambda\to\rho_X(K_0)$, ce qui est~(H), avec
-$a\equiv\operatorname{Aire}(K_0)$ puisqu'une rotation conserve les aires. La
-fonction $u$ correspondante est la constante
-$\pi/\operatorname{Aire}(K_0)-\rho$~; pour une constante~$u$, le membre de
-gauche de~(E) vaut
-$u\,(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert)$, qui
-s'annule si et seulement si $u=0$, c'est-à-dire
-$\rho=\pi/\operatorname{Aire}(K_0)$. On conclut par le théorème~2.
-\end{proof}
-
-\begin{remarque}[(P) n'est pas toujours vérifiée]
-Les constructions des sous-sections~2.1 et~2.2 vérifient~(H) mais pas~(P). En
-effet, pour chacune, le rapport $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$,
-calculé exactement sur la somme complète, prend des valeurs différentes pour le
-triangle équilatéral et pour le triangle $(5\pi/12,\pi/3,\pi/4)$~; il n'est
-donc pas constant.
-\end{remarque}
 
 \begin{qabox}{Comment résoudre (E)~?~\cite{bibmath-eq3}}
 Notons $t=(x,y,z)$ pour $(A,B,C)$, $\sigma(x,y,z)=(y,z,x)$,
@@ -799,6 +754,61 @@ choix particulièrement simple puisque $v$ y vérifiait déjà~(E).
 \end{center}
 \end{qabox}
 
+\begin{qabox}{Que vaut la limite pour les ellipses de forme fixe~?}
+La construction est définie dans le document~0, sous-section~2.2 (définition, figure et emboîtement).
+
+\textbf{Limite.} $b(\lambda)^2=\lambda^2b_A^2+O(\lambda)$ avec
+$b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$, et la forme symbolique est une ellipse d'aire
+$2\pi b_A^2$. Le rapport limite à la construction circulaire vaut
+\[
+\rho(T)=\frac{\dfrac{\lvert\sin 2B\rvert}{2b_A^2}+\dfrac{\lvert\sin 2C\rvert}{2b_B^2}
++\dfrac{\lvert\sin 2A\rvert}{2b_C^2}}{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}.
+\]
+Il vaut $2$ pour le triangle équilatéral et
+$\frac{2}{3+\sqrt3}\bigl(\frac{76+52\sqrt3}{73}+\frac87\bigr)$ pour
+$(5\pi/12,\pi/3,\pi/4)$~; l'égalité signifierait $-417=147\sqrt3$. La limite
+n'est donc pas proportionnelle à celle de la construction circulaire, bien que
+le bord soit lisse.
+\end{qabox}
+
+\begin{remarque}[(P) n'est pas toujours vérifiée]
+Les constructions des encadrés sur les carrés parallèles au côté opposé
+(sous-section~2.2.1) et sur les ellipses de forme fixe (sous-section~2.2.2) vérifient~(H) mais pas~(P). En
+effet, pour chacune, le rapport $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$,
+calculé exactement sur la somme complète, prend des valeurs différentes pour le
+triangle équilatéral et pour le triangle $(5\pi/12,\pi/3,\pi/4)$~; il n'est
+donc pas constant.
+\end{remarque}
+\end{indraft}
+
+\subsubsection{Aire constante}
+
+\begin{indraft}
+\begin{corollary}[Aire constante]
+Toute construction par un convexe~$K_0$ orientée
+par $(OX)$ vérifie~(H) avec $a\equiv\operatorname{Aire}(K_0)$, et vérifie~(P)
+avec $\rho=\pi/\operatorname{Aire}(K_0)$.
+\end{corollary}
+
+\begin{proof}
+La jauge~$g$ est continue et positivement homogène de degré~$1$. Comme
+$(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
+\[
+\frac{r_X(\lambda)}{\lambda}=g\Bigl(\rho_X^{-1}\Bigl(\frac{X'-X_0}{\lambda}\Bigr)\Bigr)
+\longrightarrow g(e)=1 .
+\]
+Alors $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, et,
+pour un compact~$K$, un vecteur~$w$ et $s>0$, la distance de Hausdorff entre
+$w+sK$ et $K$ est au plus $\lvert w\rvert+\lvert s-1\rvert\max_{z\in K}\lvert z\rvert$~;
+donc $K_X(\lambda)/\lambda\to\rho_X(K_0)$, ce qui est~(H), avec
+$a\equiv\operatorname{Aire}(K_0)$ puisqu'une rotation conserve les aires. La
+fonction $u$ correspondante est la constante
+$\pi/\operatorname{Aire}(K_0)-\rho$~; pour une constante~$u$, le membre de
+gauche de~(E) vaut
+$u\,(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert)$, qui
+s'annule si et seulement si $u=0$, c'est-à-dire
+$\rho=\pi/\operatorname{Aire}(K_0)$. On conclut par le théorème~2.
+\end{proof}
 
 \begin{remarque}
 Toute construction par disques (quelle que soit la règle~$f$) est une
@@ -807,14 +817,33 @@ construction elliptique n'est pas de cette forme, car ses ellipses changent de
 forme avec~$\lambda$, mais sa forme symbolique est aussi le disque unité
 (document~3), de sorte que~(1) donne aussi le rapport~$1$.
 \end{remarque}
+
+\begin{qabox}{Que vaut la limite pour les carrés orientés par $(OA)$~?}
+La construction est définie dans le document~0, sous-section~2.3 (définition, figure et emboîtement).
+
+\textbf{Limite.} $K_A(\lambda)/\lambda$ converge vers le carré de centre~$O$
+ayant un sommet en~$A$, d'aire~$2$ quel que soit le triangle~; la limite vaut
+$\pi/2$ fois celle de la construction circulaire.
+\end{qabox}
+
+\textbf{Conclusion des exemples.} La limite peut être proportionnelle ou non
+à celle de la construction circulaire, y compris avec des aires symboliques
+variables (encadré qui suit le théorème~2, sous-section~2.2.2). D'après les théorèmes de la section~2, seules
+comptent les aires des formes symboliques, à travers l'équation~(E).
 \end{indraft}
+
+\subsubsection{Variante à dénominateur unique}
+
+\begin{inprogress}
+À rédiger.
+\end{inprogress}
 
 \section{Conclusion}
 
 \begin{inprogress}
 Quand $\lambda\to+\infty$, la fonctionnelle de toute construction vérifiant~(H)
 ne dépend plus que des aires de ses formes symboliques. Les théorèmes de la
-section~3 conduisent à la classification suivante des constructions.
+section~2 conduisent à la classification suivante des constructions.
 \begin{itemize}
 \item \textbf{(H) n'est pas vérifiée.} La construction sort du cadre des
 théorèmes~; la question reste ouverte.
