@@ -658,13 +658,14 @@ donc pas constant.
 \subsubsection{Aire constante}
 
 \begin{indraft}
-\begin{corollary}[Aire constante]
-Toute construction par un convexe~$K_0$ orientée
-par $(OX)$ vérifie~(H) avec $a\equiv\operatorname{Aire}(K_0)$, et vérifie~(P)
-avec $\rho=\pi/\operatorname{Aire}(K_0)$.
-\end{corollary}
+\begin{proposition}[Forme symbolique]
+Toute construction par un convexe~$K_0(A,B,C)$ orientée par~$(OX)$ (document~0,
+sous-section~2.6) vérifie~(H), avec $K_A^\infty=\rho_A\bigl(K_0(A,B,C)\bigr)$ et
+$a(A,B,C)=\operatorname{Aire}\bigl(K_0(A,B,C)\bigr)$.
+\end{proposition}
 
 \begin{proof}
+Le triangle étant fixé, $K_0=K_0(A,B,C)$, $e$ et $g$ ne dépendent pas de~$\lambda$.
 La jauge~$g$ est continue et positivement homogène de degré~$1$. Comme
 $(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
 \[
@@ -674,8 +675,19 @@ $(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
 Alors $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, et,
 pour un compact~$K$, un vecteur~$w$ et $s>0$, la distance de Hausdorff entre
 $w+sK$ et $K$ est au plus $\lvert w\rvert+\lvert s-1\rvert\max_{z\in K}\lvert z\rvert$~;
-donc $K_X(\lambda)/\lambda\to\rho_X(K_0)$, ce qui est~(H), avec
-$a\equiv\operatorname{Aire}(K_0)$ puisqu'une rotation conserve les aires. La
+donc $K_X(\lambda)/\lambda\to\rho_X(K_0)$, ce qui est~(H), et
+$a(A,B,C)=\operatorname{Aire}(K_0)$ puisqu'une rotation conserve les aires.
+\end{proof}
+
+\begin{corollary}[Aire constante]
+Toute construction par un convexe~$K_0$ fixe orientée
+par $(OX)$ vérifie~(H) avec $a\equiv\operatorname{Aire}(K_0)$, et vérifie~(P)
+avec $\rho=\pi/\operatorname{Aire}(K_0)$.
+\end{corollary}
+
+\begin{proof}
+D'après la proposition précédente, (H) est vérifiée avec
+$a\equiv\operatorname{Aire}(K_0)$, puisque $K_0$ ne dépend pas des angles. La
 fonction $u$ correspondante est la constante
 $\pi/\operatorname{Aire}(K_0)-\rho$~; pour une constante~$u$, le membre de
 gauche de~(E) vaut

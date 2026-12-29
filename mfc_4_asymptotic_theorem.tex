@@ -652,13 +652,14 @@ triangle and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
 \subsubsection{Constant area}
 
 \begin{indraft}
-\begin{corollary}[Constant area]
-Every construction by a convex set~$K_0$ oriented by
-$(OX)$ satisfies~(H) with $a\equiv\operatorname{Area}(K_0)$, and satisfies~(P)
-with $\rho=\pi/\operatorname{Area}(K_0)$.
-\end{corollary}
+\begin{proposition}[Symbolic shape]
+Every construction by a convex set~$K_0(A,B,C)$ oriented by~$(OX)$ (Document~0,
+Subsection~2.6) satisfies~(H), with $K_A^\infty=\rho_A\bigl(K_0(A,B,C)\bigr)$ and
+$a(A,B,C)=\operatorname{Area}\bigl(K_0(A,B,C)\bigr)$.
+\end{proposition}
 
 \begin{proof}
+The triangle being fixed, $K_0=K_0(A,B,C)$, $e$ and $g$ do not depend on~$\lambda$.
 The gauge~$g$ is continuous and positively homogeneous of degree~$1$. Since
 $(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
 \[
@@ -668,8 +669,19 @@ $(X'-X_0)/\lambda=(X-O)+(O-X_0)/\lambda\to X-O=\rho_X(e)$,
 Then $K_X(\lambda)/\lambda=X_0/\lambda+(r_X(\lambda)/\lambda)\,\rho_X(K_0)$, and
 for a compact set~$K$, a vector~$w$ and $s>0$, the Hausdorff distance between
 $w+sK$ and $K$ is at most $\lvert w\rvert+\lvert s-1\rvert\max_{z\in K}\lvert z\rvert$;
-hence $K_X(\lambda)/\lambda\to\rho_X(K_0)$, which is~(H), with
-$a\equiv\operatorname{Area}(K_0)$ since a rotation preserves areas. The
+hence $K_X(\lambda)/\lambda\to\rho_X(K_0)$, which is~(H), and
+$a(A,B,C)=\operatorname{Area}(K_0)$ since a rotation preserves areas.
+\end{proof}
+
+\begin{corollary}[Constant area]
+Every construction by a fixed convex set~$K_0$ oriented by
+$(OX)$ satisfies~(H) with $a\equiv\operatorname{Area}(K_0)$, and satisfies~(P)
+with $\rho=\pi/\operatorname{Area}(K_0)$.
+\end{corollary}
+
+\begin{proof}
+By the previous proposition, (H) holds with
+$a\equiv\operatorname{Area}(K_0)$, since $K_0$ does not depend on the angles. The
 corresponding $u$ is the constant $\pi/\operatorname{Area}(K_0)-\rho$; for a
 constant~$u$, the left-hand side of~(E) is
 $u\,(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert)$, which
