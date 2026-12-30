@@ -61,7 +61,7 @@ convergence des aires.
 
 \clearpage
 
-\section{Prolegomena}
+\section{Prolegomena: Symbolic shapes}
 
 \begin{indraft}
 The circular construction (Document~2) and the elliptic construction
@@ -106,8 +106,6 @@ initial shapes $K_A(1)$, $K_B(1)$, $K_C(1)$ and the symbolic shapes $K_A^\infty$
 $K_B^\infty$, $K_C^\infty$.}
 
 \end{indraft}
-
-\subsection{Symbolic shapes}
 
 \begin{indraft}
 Constructions by a convex set~$K_0$ oriented by~$(OX)$ are defined in
@@ -159,6 +157,8 @@ understood for every triangle.
 
 The symbolic shapes of the constructions studied in this document are shown in the appendix.
 
+\section{Variant with a single denominator}
+
 \subsection{Symmetry and common disc}
 
 \begin{indraft}
@@ -199,19 +199,19 @@ For every construction satisfying~(H), as $\lambda\to+\infty$,
 \]
 the union being taken over the three vertices, and
 $\operatorname{Area}(K_A^\infty\cup K_B^\infty\cup K_C^\infty)\ge\pi r^2>0$, with the $r$ of
-Subsection~1.2.
+Subsection~2.1.
 \end{proposition}
 
 \begin{proof}
 Take $O$ as origin and write $L_X=K_X(\lambda)/\lambda$ and
-$U^\infty=K_A^\infty\cup K_B^\infty\cup K_C^\infty$. The proof of the lemma of Subsection~1.1 establishes
+$U^\infty=K_A^\infty\cup K_B^\infty\cup K_C^\infty$. The proof of the lemma of Section~1 establishes
 the following: if a compact convex set~$K$ contains $c+rD$ and $L$ is a compact
 convex set with $d_H(K,L)\le\varepsilon<r$, then, with $t=\varepsilon/r$,
 \[
 c+(1-t)(K-c)\subset L\subset c+(1+t)(K-c).
 \]
 We apply it with $c=O$ and $K=K_X^\infty$, which contains~$rD$
-(Subsection~1.2), for the three vertices at once. Let
+(Subsection~2.1), for the three vertices at once. Let
 $\varepsilon_\lambda=\max_X d_H(L_X,K_X^\infty)$, which tends to~$0$ by~(H),
 and $t_\lambda=\varepsilon_\lambda/r$. For $\lambda$ large enough,
 $(1-t_\lambda)K_X^\infty\subset L_X\subset(1+t_\lambda)K_X^\infty$ for each
@@ -233,6 +233,53 @@ Finally
 and $\bigcup_X K_X(1)$ does not depend on~$\lambda$: the areas of the three
 sets differ by at most $\operatorname{Area}\bigl(\bigcup_X K_X(1)\bigr)$, which
 gives the result. The lower bound comes from $rD\subset U^\infty$.
+\end{proof}
+\end{indraft}
+
+\subsection{The functional $\mathcal{F}'$}
+
+\begin{indraft}
+We consider the functional with a single denominator
+\[
+\mathcal{F}'(T,\lambda)=\frac{\mathcal{A}_A(\lambda)+\mathcal{A}_B(\lambda)+\mathcal{A}_C(\lambda)}
+{\operatorname{Area}\Bigl(\bigcup_X\bigl(K_X(\lambda)\setminus K_X(1)\bigr)\Bigr)},
+\]
+where the radial areas are those of~$\mathcal{F}$, with
+$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$. In the
+denominator, a part of the plane common to several annuli is counted only once.
+For the circular construction, the three annuli coincide and have area
+$\pi(\lambda^2-1)$, so $\mathcal{F}'=\mathcal{S}$.
+
+\begin{proposition}
+For every construction satisfying~(H) and every triangle~$T$,
+\[
+\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}'(T,\lambda)
+=\frac{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}{2\operatorname{Area}\bigl(K_A^\infty\cup K_B^\infty\cup K_C^\infty\bigr)},
+\qquad
+\frac{\mathcal{F}'}{\mathcal{S}}\longrightarrow
+\frac{\pi}{\operatorname{Area}\bigl(K_A^\infty\cup K_B^\infty\cup K_C^\infty\bigr)} .
+\]
+In particular, property~(P), with $\mathcal{F}'$ in place of~$\mathcal{F}$,
+holds with the constant~$\rho$ if and only if
+$\operatorname{Area}(K_A^\infty\cup K_B^\infty\cup K_C^\infty)=\pi/\rho$ for every triangle.
+\end{proposition}
+
+\begin{proof}
+The numerator equals $\tfrac12(\lambda-1)\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$. By
+Subsection~2.2, the denominator equals
+$\lambda^2\bigl(\operatorname{Area}(U^\infty)+o(1)\bigr)$, with
+$U^\infty=K_A^\infty\cup K_B^\infty\cup K_C^\infty$ and $\operatorname{Area}(U^\infty)>0$. Hence
+\[
+\lambda\,\mathcal{F}'=\frac{\lambda(\lambda-1)\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)}
+{2\lambda^2\bigl(\operatorname{Area}(U^\infty)+o(1)\bigr)}
+\longrightarrow\frac{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}{2\operatorname{Area}(U^\infty)} .
+\]
+By Document~2,
+$\lambda\,\mathcal{S}\to\frac{1}{2\pi}\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$, which is
+positive, since the three sines cannot vanish together for a triangle. Hence
+$\mathcal{F}'/\mathcal{S}=\lambda\mathcal{F}'/\lambda\mathcal{S}$ tends to
+$\pi/\operatorname{Area}(U^\infty)$, and (P) for~$\mathcal{F}'$ means that this
+limit equals~$\rho$ for every triangle.
 \end{proof}
 \end{indraft}
 
@@ -325,7 +372,7 @@ The limit therefore does not distinguish $ABC$ from the image of its obtuse
 counterpart under a reflection, although it is not proportional to that of the
 circular construction. The same computation holds for every limit of the form
 $\sum\lvert\sin 2B\rvert\,g(B-C)$, where $g$ is even and has period~$\pi/2$.
-For ellipses of fixed shape (Subsection~2.2), $g$ has period~$\pi$ but
+For ellipses of fixed shape (Subsection~3.2), $g$ has period~$\pi$ but
 not~$\pi/2$, and the property fails: for $ABC=(70^\circ,60^\circ,50^\circ)$,
 the limit is approximately $0.672$, whereas for
 $HBC=(110^\circ,40^\circ,30^\circ)$ it is approximately $0.391$ or $0.414$,
@@ -428,7 +475,7 @@ This is a construction by a convex set~$K_0(A,B,C)$ oriented by~$(OX)$
 (Document~0, Subsection~2.6), with $K_0(A,B,C)$ the ellipse with semi-axes $1$
 and $b(A,B,C)$, and $f$ the midpoint rule; since $b$ changes from one vertex to
 another, $K_0$ depends on the vertex, and the proposition \emph{Symbolic shape}
-(Subsection~2.3) directly gives the limit obtained below.
+(Subsection~3.3) directly gives the limit obtained below.
 
 \begin{center}
 \IfFileExists{figures/fig_ellipses_compensation.pdf}{%
@@ -643,7 +690,7 @@ boundary is smooth.
 
 \begin{remark}[(P) does not always hold]
 The constructions of the boxes on squares parallel to the opposite side
-(Subsection~2.1) and on ellipses of fixed shape (Subsection~2.2) satisfy~(H) but not~(P). Indeed,
+(Subsection~3.1) and on ellipses of fixed shape (Subsection~3.2) satisfy~(H) but not~(P). Indeed,
 for each of them, the ratio $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$,
 computed exactly on the full sum, takes different values for the equilateral
 triangle and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
@@ -717,62 +764,15 @@ is $1/b$ times that of the circular construction.
 
 \textbf{Conclusion of the examples.} The limit may or may not be proportional
 to that of the circular construction, including with symbolic areas that vary
-(box following Theorem~2 in Subsection~2.2). By the theorems of Section~2, only the areas of the symbolic
+(box following Theorem~2 in Subsection~3.2). By the theorems of Section~3, only the areas of the symbolic
 shapes matter, through equation~(E).
-\end{indraft}
-
-\subsection{Variant with a single denominator}
-
-\begin{indraft}
-We consider the functional with a single denominator
-\[
-\mathcal{F}'(T,\lambda)=\frac{\mathcal{A}_A(\lambda)+\mathcal{A}_B(\lambda)+\mathcal{A}_C(\lambda)}
-{\operatorname{Area}\Bigl(\bigcup_X\bigl(K_X(\lambda)\setminus K_X(1)\bigr)\Bigr)},
-\]
-where the radial areas are those of~$\mathcal{F}$, with
-$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$. In the
-denominator, a part of the plane common to several annuli is counted only once.
-For the circular construction, the three annuli coincide and have area
-$\pi(\lambda^2-1)$, so $\mathcal{F}'=\mathcal{S}$.
-
-\begin{proposition}
-For every construction satisfying~(H) and every triangle~$T$,
-\[
-\lim_{\lambda\to+\infty}\lambda\,\mathcal{F}'(T,\lambda)
-=\frac{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}{2\operatorname{Area}\bigl(K_A^\infty\cup K_B^\infty\cup K_C^\infty\bigr)},
-\qquad
-\frac{\mathcal{F}'}{\mathcal{S}}\longrightarrow
-\frac{\pi}{\operatorname{Area}\bigl(K_A^\infty\cup K_B^\infty\cup K_C^\infty\bigr)} .
-\]
-In particular, property~(P), with $\mathcal{F}'$ in place of~$\mathcal{F}$,
-holds with the constant~$\rho$ if and only if
-$\operatorname{Area}(K_A^\infty\cup K_B^\infty\cup K_C^\infty)=\pi/\rho$ for every triangle.
-\end{proposition}
-
-\begin{proof}
-The numerator equals $\tfrac12(\lambda-1)\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$. By
-Subsection~1.3, the denominator equals
-$\lambda^2\bigl(\operatorname{Area}(U^\infty)+o(1)\bigr)$, with
-$U^\infty=K_A^\infty\cup K_B^\infty\cup K_C^\infty$ and $\operatorname{Area}(U^\infty)>0$. Hence
-\[
-\lambda\,\mathcal{F}'=\frac{\lambda(\lambda-1)\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)}
-{2\lambda^2\bigl(\operatorname{Area}(U^\infty)+o(1)\bigr)}
-\longrightarrow\frac{\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert}{2\operatorname{Area}(U^\infty)} .
-\]
-By Document~2,
-$\lambda\,\mathcal{S}\to\frac{1}{2\pi}\bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$, which is
-positive, since the three sines cannot vanish together for a triangle. Hence
-$\mathcal{F}'/\mathcal{S}=\lambda\mathcal{F}'/\lambda\mathcal{S}$ tends to
-$\pi/\operatorname{Area}(U^\infty)$, and (P) for~$\mathcal{F}'$ means that this
-limit equals~$\rho$ for every triangle.
-\end{proof}
 \end{indraft}
 
 \section{Conclusion}
 
 \begin{inprogress}
 As $\lambda\to+\infty$, the functional of every construction satisfying~(H)
-depends only on the areas of its symbolic shapes. The theorems of Section~2
+depends only on the areas of its symbolic shapes. The theorems of Section~3
 lead to the following classification of the constructions.
 \begin{itemize}
 \item \textbf{(H) does not hold.} The construction is outside the scope of the
@@ -787,7 +787,7 @@ $\rho=\pi/\operatorname{Area}(K_0)$ (corollary).
 proportional to~$\mathcal{S}$ through compensation (Theorem~2 and the box of
 the compensating ellipses).
 \item \emph{Varying symbolic area, not a solution of~(E)}: the construction
-is not proportional to~$\mathcal{S}$ (remark, Subsections~2.1 and~2.2).
+is not proportional to~$\mathcal{S}$ (remark, Subsections~3.1 and~3.2).
 \end{itemize}
 \end{itemize}
 Every construction proportional to~$\mathcal{S}$ inherits, in the limit, the
@@ -904,7 +904,7 @@ to~$1$).
 \label{fig:sym-elliptic}
 \end{figure}
 
-\textbf{Squares parallel to the opposite side (Subsection~2.1).} The symbolic
+\textbf{Squares parallel to the opposite side (Subsection~3.1).} The symbolic
 shape at~$A$ is the square of centre~$O_\infty$ with sides parallel and
 perpendicular to~$(BC)$ and half-side
 $s_A=\max\bigl(\lvert\sin(B-C)\rvert,\lvert\cos(B-C)\rvert\bigr)$. Along the
@@ -922,7 +922,7 @@ change.
 \label{fig:sym-squares-side}
 \end{figure}
 
-\textbf{Squares oriented by $(OA)$ (Subsection~2.3).} The symbolic shape at~$A$
+\textbf{Squares oriented by $(OA)$ (Subsection~3.3).} The symbolic shape at~$A$
 is the square of centre~$O_\infty$ and half-diagonal~$1$ with a vertex at~$A$.
 Along the path, the three squares only turn with the vertices: the symbolic
 shape is the same for every triangle, up to rotation.
@@ -938,7 +938,7 @@ shape is the same for every triangle, up to rotation.
 \label{fig:sym-squares-oa}
 \end{figure}
 
-\textbf{Ellipses oriented by $(OA)$ of fixed shape (Subsection~2.3).} The
+\textbf{Ellipses oriented by $(OA)$ of fixed shape (Subsection~3.3).} The
 symbolic shape at~$A$ is the ellipse of centre~$O_\infty$ with semi-axes $1$
 along~$(OA)$ and $b$ in the perpendicular direction. Along the path, the three
 ellipses only rotate with the vertices: the symbolic shape is the same for every
@@ -955,7 +955,7 @@ triangle, up to rotation.
 \label{fig:sym-ellipses-oa}
 \end{figure}
 
-\textbf{Ellipses of fixed shape (Subsection~2.2).} The symbolic shape at~$A$ is
+\textbf{Ellipses of fixed shape (Subsection~3.2).} The symbolic shape at~$A$ is
 the ellipse of centre~$O_\infty$, with major axis perpendicular to~$(BC)$ and
 semi-axes $b_A$ and~$2b_A$, where
 $b_A^2=\sin^2(B-C)+\tfrac14\cos^2(B-C)$. Along the path, the three ellipses turn
