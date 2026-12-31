@@ -97,7 +97,7 @@ $K_X^\infty$ has centre~$O_\infty$, its boundary passes through~$X$, and its
 directions are those given by the rule of the construction (for instance, for
 the squares oriented by~$(OA)$, diagonals parallel and perpendicular
 to~$(OA)$). The ``up to rotation'' above refers only to what the area
-determines. The orientation plays no role in Theorem~1, which uses only the
+determines. The orientation plays no role in Theorem~2, which uses only the
 area.
 \editnote{Direction to study, interest not established: an operator between the
 initial shapes $K_A(1)$, $K_B(1)$, $K_C(1)$ and the symbolic shapes $K_A^\infty$,
@@ -109,6 +109,67 @@ $K_B^\infty$, $K_C^\infty$.}
 Constructions by a convex set~$K_0$ oriented by~$(OX)$ are defined in
 Document~0, Subsection~2.6.
 
+For a construction and a triangle $T$, we consider the following condition.
+\begin{itemize}
+\item[(H)] For each vertex~$X$, $K_X(\lambda)/\lambda$ converges in Hausdorff
+distance, as $\lambda\to+\infty$, to a compact convex set~$K_X^\infty$ with
+non-empty interior, the symbolic shape at~$X$.
+\end{itemize}
+We write $a(A,B,C)=\operatorname{Area}(K_A^\infty)$. By compatibility with circular permutations, the symbolic area at~$B$ is
+$a(B,C,A)$ and the symbolic area at~$C$ is $a(C,A,B)$; (H) is
+understood for every triangle.
+\end{indraft}
+
+The symbolic shapes of the constructions studied in this document are shown in the appendix.
+
+\section{Asymptotic theorems}
+
+\begin{indraft}
+The three constructions of the boxes of this section are defined in Document~0, Section~2
+(\emph{Examples of constructions}), with the frame $(A_0;u,v)$ and the
+coordinates $x(\lambda)$, $y(\lambda)$ of $A'-A_0$ introduced there; $O$ is
+taken as origin. For every construction, the radial area is
+$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$: its
+computation in Document~2 involves only $O$, $A$, $A'$ and~$C$, not the
+shapes~$K$. The same holds at $B$ and $C$ by circular permutation.
+\end{indraft}
+
+\begin{indraft}
+For a construction satisfying~(H) and a triangle $T$, we consider the
+following conditions.
+\begin{itemize}
+\item[(P)] There exists a constant $\rho>0$, the same for all triangles, such
+that $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ as
+$\lambda\to+\infty$.
+\item[(E)] With $u=\pi/a-\rho$,
+for every triangle,
+\[
+\lvert\sin 2B\rvert\,u(A,B,C)+\lvert\sin 2C\rvert\,u(B,C,A)
++\lvert\sin 2A\rvert\,u(C,A,B)=0 .
+\]
+\end{itemize}
+
+\begin{theorem}[Main theorem]
+For a construction satisfying~(H):
+\begin{enumerate}
+\item For a construction satisfying~(H), condition~(P)
+holds with the constant~$\rho$ if and only if~(E) holds with this constant.
+\item The functions $a>0$ satisfying~(E) are exactly
+the functions $a=\pi/(\rho+u)$ with $\rho+u>0$, where
+\[
+u(A,B,C)=v(A,B,C)-\lvert\sin 2B\rvert\,
+\frac{\lvert\sin 2B\rvert\,v(A,B,C)+\lvert\sin 2C\rvert\,v(B,C,A)
++\lvert\sin 2A\rvert\,v(C,A,B)}{\sin^2 2A+\sin^2 2B+\sin^2 2C}
+\]
+and $v$ is an arbitrary function of the angles. Each of these functions~$a$ is
+the symbolic area of at least one construction.
+\end{enumerate}
+\end{theorem}
+\end{indraft}
+
+\subsection{Limit}
+
+\begin{indraft}
 \begin{lemma}
 Let $K$ be a compact convex set containing a disc $c+rD$, where $D$ is the
 closed unit disc and $r>0$, and let $L$ be a compact convex set with
@@ -142,34 +203,6 @@ A homothety of ratio~$s$ multiplies areas by~$s^2$, which gives both
 inequalities.
 \end{proof}
 
-For a construction and a triangle $T$, we consider the following condition.
-\begin{itemize}
-\item[(H)] For each vertex~$X$, $K_X(\lambda)/\lambda$ converges in Hausdorff
-distance, as $\lambda\to+\infty$, to a compact convex set~$K_X^\infty$ with
-non-empty interior, the symbolic shape at~$X$.
-\end{itemize}
-We write $a(A,B,C)=\operatorname{Area}(K_A^\infty)$. By compatibility with circular permutations, the symbolic area at~$B$ is
-$a(B,C,A)$ and the symbolic area at~$C$ is $a(C,A,B)$; (H) is
-understood for every triangle.
-\end{indraft}
-
-The symbolic shapes of the constructions studied in this document are shown in the appendix.
-
-\section{Asymptotic theorems}
-
-\begin{indraft}
-The three constructions of the boxes of this section are defined in Document~0, Section~2
-(\emph{Examples of constructions}), with the frame $(A_0;u,v)$ and the
-coordinates $x(\lambda)$, $y(\lambda)$ of $A'-A_0$ introduced there; $O$ is
-taken as origin. For every construction, the radial area is
-$\mathcal{A}_A(\lambda)=\tfrac12(\lambda-1)\lvert\sin 2B\rvert$: its
-computation in Document~2 involves only $O$, $A$, $A'$ and~$C$, not the
-shapes~$K$. The same holds at $B$ and $C$ by circular permutation.
-\end{indraft}
-
-\subsection{Limit}
-
-\begin{indraft}
 \begin{theorem}[Limit]
 For every construction satisfying~(H) and every
 triangle~$T$,
@@ -254,45 +287,14 @@ depending on how the vertices are named.
 \subsection{Characterization}
 
 \begin{indraft}
-For a construction satisfying~(H) and a triangle $T$, we consider the
-following conditions.
-\begin{itemize}
-\item[(P)] There exists a constant $\rho>0$, the same for all triangles, such
-that $\mathcal{F}(T,\lambda)/\mathcal{S}(T,\lambda)\to\rho$ as
-$\lambda\to+\infty$.
-\item[(E)] With $u=\pi/a-\rho$,
-for every triangle,
-\[
-\lvert\sin 2B\rvert\,u(A,B,C)+\lvert\sin 2C\rvert\,u(B,C,A)
-+\lvert\sin 2A\rvert\,u(C,A,B)=0 .
-\]
-\end{itemize}
-
-\begin{theorem}[Characterization]
-For a construction satisfying~(H):
-\begin{enumerate}
-\item For a construction satisfying~(H), condition~(P)
-holds with the constant~$\rho$ if and only if~(E) holds with this constant.
-\item The functions $a>0$ satisfying~(E) are exactly
-the functions $a=\pi/(\rho+u)$ with $\rho+u>0$, where
-\[
-u(A,B,C)=v(A,B,C)-\lvert\sin 2B\rvert\,
-\frac{\lvert\sin 2B\rvert\,v(A,B,C)+\lvert\sin 2C\rvert\,v(B,C,A)
-+\lvert\sin 2A\rvert\,v(C,A,B)}{\sin^2 2A+\sin^2 2B+\sin^2 2C}
-\]
-and $v$ is an arbitrary function of the angles. Each of these functions~$a$ is
-the symbolic area of at least one construction.
-\end{enumerate}
-\end{theorem}
-
-\begin{proof}
+\begin{proof}[Proof of Theorem~1]
 (1) By Document~2, $\lambda\,\mathcal{S}(T,\lambda)\to\frac{1}{2\pi}
 \bigl(\lvert\sin 2A\rvert+\lvert\sin 2B\rvert+\lvert\sin 2C\rvert\bigr)$; this
 limit is positive, since the three sines cannot vanish together for a
 triangle. Hence $\mathcal{F}/\mathcal{S}=\lambda\mathcal{F}/\lambda\mathcal{S}$
 tends to $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$, and (P) holds with
 the constant~$\rho$ if and only if, for every triangle,
-$\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. By Theorem~1, this reads
+$\lim\lambda\mathcal{F}=\rho\lim\lambda\mathcal{S}$. By Theorem~2, this reads
 \[
 \frac{\lvert\sin 2B\rvert}{a(A,B,C)}+\frac{\lvert\sin 2C\rvert}{a(B,C,A)}
 +\frac{\lvert\sin 2A\rvert}{a(C,A,B)}
@@ -328,7 +330,7 @@ with semi-axes $1$ along $(OA)$ and $b$, whose area is $\pi b=a$.
 \end{proof}
 
 \begin{qabox}{Can (P) hold with symbolic areas that are not constant?}
-Yes. The following construction realizes Theorem~2 with a symbolic area that depends on the triangle and on the vertex; $O$ is taken as origin, with the frame $(A_0;u,v)$ of Document~0, Section~2.
+Yes. The following construction realizes Theorem~1 with a symbolic area that depends on the triangle and on the vertex; $O$ is taken as origin, with the frame $(A_0;u,v)$ of Document~0, Section~2.
 
 \textbf{Construction.} Let $\varepsilon=0.2$ and
 \[
@@ -478,7 +480,7 @@ p(t)\,f(t)+p(\sigma t)\,f(\sigma t)+p(\sigma^2 t)\,f(\sigma^2 t)=0 .
 For a fixed triangle~$t$, it only involves the triplet
 $\bigl(f(t),f(\sigma t),f(\sigma^2 t)\bigr)$, which must lie in the plane of
 $\mathbb{R}^3$ orthogonal to $\bigl(p(t),p(\sigma t),p(\sigma^2 t)\bigr)$; the formula
-of point~(2) of Theorem~2 is the orthogonal projection of $\bigl(v(t),v(\sigma t),v(\sigma^2 t)\bigr)$
+of point~(2) of Theorem~1 is the orthogonal projection of $\bigl(v(t),v(\sigma t),v(\sigma^2 t)\bigr)$
 onto this plane (Figure~\ref{fig:E-orbit}).
 
 \begin{center}
@@ -503,7 +505,7 @@ compensation means that a symbolic shape smaller than $\pi/\rho$ at one vertex
 ($u>0$) is balanced by larger ones at the others ($u<0$), in proportion to these
 areas. Two choices of~$v$ illustrate the formula. With
 $v=\varepsilon\,\lvert\sin 2x\,\sin 2z\rvert\,(x-y)$, $v$ already satisfies~(E), the
-fraction vanishes and $f=v$: this is the solution of the box following Theorem~2
+fraction vanishes and $f=v$: this is the solution of the box following Theorem~1
 (Figure~\ref{fig:E-compensation}). It vanishes on the lines $x=y$, $x=\pi/2$ and
 $z=\pi/2$, but not on the line $y=\pi/2$, and takes its largest values near very
 obtuse triangles.
@@ -528,7 +530,7 @@ f=x-\lvert\sin 2y\rvert\,\frac{x\,\lvert\sin 2y\rvert+y\,\lvert\sin 2z\rvert+z\,
 at the equilateral triangle, $f=0$, as (E) requires; near the degenerate shapes
 where the three sines vanish together, such as $(\pi/2,\pi/2,0)$, the denominator
 becomes small and $f$ varies sharply. A generic~$v$ thus gives a solution much
-less regular than the one of the box following Theorem~2, which is a particularly simple
+less regular than the one of the box following Theorem~1, which is a particularly simple
 choice since $v$ already satisfied~(E).
 
 \begin{center}
@@ -636,7 +638,7 @@ is $1/b$ times that of the circular construction.
 
 \textbf{Conclusion of the examples.} The limit may or may not be proportional
 to that of the circular construction, including with symbolic areas that vary
-(box following Theorem~2 in Subsection~2.2). By the theorems of Section~2, only the areas of the symbolic
+(box following Theorem~1 in Subsection~2.2). By the theorems of Section~2, only the areas of the symbolic
 shapes matter, through equation~(E).
 \end{indraft}
 
@@ -650,13 +652,13 @@ lead to the following classification of the constructions.
 \item \textbf{(H) does not hold.} The construction is outside the scope of the
 theorems; the question remains open.
 \item \textbf{(H) holds.} The limit of $\lambda\mathcal{F}$ depends only on the
-symbolic areas (Theorem~1).
+symbolic areas (Theorem~2).
 \begin{itemize}
 \item \emph{Constant symbolic area}, for instance a fixed shape oriented
 by~$(OX)$: the construction is proportional to~$\mathcal{S}$, with
 $\rho=\pi/\operatorname{Area}(K_0)$ (corollary).
 \item \emph{Varying symbolic area, solution of~(E)}: the construction is
-proportional to~$\mathcal{S}$ through compensation (Theorem~2 and the box of
+proportional to~$\mathcal{S}$ through compensation (Theorem~1 and the box of
 the compensating ellipses).
 \item \emph{Varying symbolic area, not a solution of~(E)}: the construction
 is not proportional to~$\mathcal{S}$ (remark, Subsections~2.1 and~2.2).
@@ -844,9 +846,9 @@ with the sides of the triangle and their sizes change.
 \label{fig:sym-ellipses-fixed}
 \end{figure}
 
-\textbf{Ellipses oriented by $(OA)$ with compensating areas (the box following Theorem~2).}
+\textbf{Ellipses oriented by $(OA)$ with compensating areas (the box following Theorem~1).}
 For this figure and its animation, the ratio~$b$ is replaced by the ratio~$b_g$
-of the question box following Theorem~2, with
+of the question box following Theorem~1, with
 $g(x)=\sin\bigl(\tfrac32(x-\tfrac\pi3)\bigr)$ and $\varepsilon=0.6$, which makes the
 three symbolic shapes more distinct. The symbolic shape at~$A$ is the ellipse of
 centre~$O_\infty$ with semi-axes $1$ along~$(OA)$ and $b_g(A,B,C)$; the deviations
@@ -859,7 +861,7 @@ from the unit disc still compensate in the limit of~$\lambda\mathcal{F}$.
   \fbox{\parbox{0.9\textwidth}{\centering\small
     Figure \texttt{fig\_sym\_ellipses\_compensation.pdf} not yet generated.}}%
 }
-\caption{Ellipses oriented by $(OA)$ with compensating areas, ratio~$b_g$ of the question box following Theorem~2, triangle $(2\pi/9,4\pi/9,\pi/3)$: $\lambda=1.4$ (left), symbolic shapes (right). Notebook (animation): \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_ellipses_compensation.ipynb}{open in Colab}.}
+\caption{Ellipses oriented by $(OA)$ with compensating areas, ratio~$b_g$ of the question box following Theorem~1, triangle $(2\pi/9,4\pi/9,\pi/3)$: $\lambda=1.4$ (left), symbolic shapes (right). Notebook (animation): \href{https://colab.research.google.com/github/StarFrizzy/MFC-docfigures/blob/main/4-asymptotic-theorem/notebooks/animations/anim_sym_ellipses_compensation.ipynb}{open in Colab}.}
 \label{fig:sym-ellipses-compensation}
 \end{figure}
 \end{indraft}
