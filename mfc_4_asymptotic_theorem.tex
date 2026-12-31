@@ -6,7 +6,7 @@
 
 
 \theoremstyle{plain}
-\newtheorem*{theorem}{Theorem}
+\newtheorem*{theorem}{Characterization theorem}
 \newtheorem*{corollary}{Corollary}
 \theoremstyle{definition}
 \newtheorem*{mfgdef}{Definition}
@@ -122,7 +122,7 @@ understood for every triangle.
 
 The symbolic shapes of the constructions studied in this document are shown in the appendix.
 
-\section{Asymptotic theorems}
+\section{Characterization}
 
 \begin{indraft}
 The three constructions of the boxes of this section are defined in Document~0, Section~2
@@ -268,7 +268,7 @@ $HBC=(110^\circ,40^\circ,30^\circ)$ it is approximately $0.391$ or $0.414$,
 depending on how the vertices are named.
 \end{qabox}
 
-\subsection{Characterization}
+\subsection{The characterization theorem}
 
 \begin{indraft}
 \begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,arc=0pt]
@@ -352,7 +352,7 @@ This is a construction by a convex set~$K_0(A,B,C)$ oriented by~$(OX)$
 (Document~0, Subsection~2.6), with $K_0(A,B,C)$ the ellipse with semi-axes $1$
 and $b(A,B,C)$, and $f$ the midpoint rule; since $b$ changes from one vertex to
 another, $K_0$ depends on the vertex, and the proposition \emph{Symbolic shape}
-(Subsection~2.3) directly gives the limit obtained below.
+(box on the constant area, Subsection~2.2) directly gives the limit obtained below.
 
 \begin{center}
 \IfFileExists{figures/fig_ellipses_compensation.pdf}{%
@@ -572,11 +572,8 @@ for each of them, the ratio $\lim\lambda\mathcal{F}/\lim\lambda\mathcal{S}$,
 computed exactly on the full sum, takes different values for the equilateral
 triangle and for the triangle $(5\pi/12,\pi/3,\pi/4)$, so it is not constant.
 \end{remark}
-\end{indraft}
 
-\subsection{Constant area}
-
-\begin{indraft}
+\begin{qabox}{What happens when the symbolic area is constant?}
 \begin{proposition}[Symbolic shape]
 Every construction by a convex set~$K_0(A,B,C)$ oriented by~$(OX)$ (Document~0,
 Subsection~2.6) satisfies~(H), with $K_A^\infty=\rho_A\bigl(K_0(A,B,C)\bigr)$ and
@@ -622,6 +619,12 @@ shape is also the unit disc (Document~3), so that~(1) gives the ratio~$1$ as
 well.
 \end{remark}
 
+\textbf{Conclusion of the examples.} The limit may or may not be proportional
+to that of the circular construction, including with symbolic areas that vary
+(box following the theorem in Subsection~2.2). By the theorems of Section~2, only the areas of the symbolic
+shapes matter, through equation~(E).
+\end{qabox}
+
 \begin{qabox}{What is the limit for squares oriented by $(OA)$?}
 The construction is defined in Document~0, Subsection~2.5 (definition, figure and nestedness).
 
@@ -638,11 +641,6 @@ converges to the ellipse of centre~$O$ with semi-axes $1$ along~$(OA)$ and $b$
 in the perpendicular direction, of area~$\pi b$ whatever the triangle; the limit
 is $1/b$ times that of the circular construction.
 \end{qabox}
-
-\textbf{Conclusion of the examples.} The limit may or may not be proportional
-to that of the circular construction, including with symbolic areas that vary
-(box following the theorem in Subsection~2.2). By the theorems of Section~2, only the areas of the symbolic
-shapes matter, through equation~(E).
 \end{indraft}
 
 \section{Conclusion}
@@ -799,7 +797,7 @@ change.
 \label{fig:sym-squares-side}
 \end{figure}
 
-\textbf{Squares oriented by $(OA)$ (Subsection~2.3).} The symbolic shape at~$A$
+\textbf{Squares oriented by $(OA)$ (box on the constant area, Subsection~2.2).} The symbolic shape at~$A$
 is the square of centre~$O_\infty$ and half-diagonal~$1$ with a vertex at~$A$.
 Along the path, the three squares only turn with the vertices: the symbolic
 shape is the same for every triangle, up to rotation.
@@ -815,7 +813,7 @@ shape is the same for every triangle, up to rotation.
 \label{fig:sym-squares-oa}
 \end{figure}
 
-\textbf{Ellipses oriented by $(OA)$ of fixed shape (Subsection~2.3).} The
+\textbf{Ellipses oriented by $(OA)$ of fixed shape (box on the constant area, Subsection~2.2).} The
 symbolic shape at~$A$ is the ellipse of centre~$O_\infty$ with semi-axes $1$
 along~$(OA)$ and $b$ in the perpendicular direction. Along the path, the three
 ellipses only rotate with the vertices: the symbolic shape is the same for every
